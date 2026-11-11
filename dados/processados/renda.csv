@@ -1,0 +1,169 @@
+ano,unidade,experiencia,n,p05,q1,mediana,q3,p95
+2025,Ambientaly,Com experiência,43,0.101,0.225,0.329,0.45,0.818
+2025,Ambientaly,Sem experiência,201,0.082,0.165,0.264,0.412,0.741
+2025,Banrisul,Com experiência,68,0.112,0.165,0.26,0.465,0.787
+2025,Banrisul,Sem experiência,319,0.089,0.167,0.247,0.41,0.744
+2025,CJT ESA,Com experiência,37,0.088,0.198,0.329,0.461,0.711
+2025,CJT ESA,Sem experiência,113,0.083,0.165,0.247,0.362,0.708
+2025,CJT TRT4,Com experiência,51,0.066,0.187,0.303,0.474,0.675
+2025,CJT TRT4,Sem experiência,138,0.094,0.191,0.306,0.445,0.998
+2025,Consórcio Cruz Alta,Com experiência,17,0.105,0.243,0.329,0.487,0.659
+2025,Consórcio Cruz Alta,Sem experiência,84,0.066,0.163,0.236,0.395,0.649
+2025,Consórcio Tupanciretã,Com experiência,7,0.166,0.247,0.329,0.373,0.464
+2025,Consórcio Tupanciretã,Sem experiência,46,0.089,0.136,0.24,0.401,0.768
+2025,Fundação Francisco Xavier Kunst,Com experiência,12,0.0,0.264,0.362,0.662,0.982
+2025,Fundação Francisco Xavier Kunst,Sem experiência,54,0.05,0.248,0.439,0.659,1.056
+2025,Grupo Fleury,Com experiência,85,0.059,0.165,0.282,0.395,0.646
+2025,Grupo Fleury,Sem experiência,202,0.075,0.165,0.264,0.439,1.051
+2025,Grupo Navegantes,Com experiência,26,0.092,0.202,0.28,0.365,0.911
+2025,Grupo Navegantes,Sem experiência,155,0.07,0.145,0.233,0.329,0.659
+2025,Grupo Panvel,Com experiência,9,0.145,0.237,0.329,0.494,0.758
+2025,Grupo Panvel,Sem experiência,83,0.108,0.22,0.329,0.494,0.903
+2025,Ilha da Pintada,Com experiência,61,0.099,0.165,0.264,0.395,0.725
+2025,Ilha da Pintada,Sem experiência,232,0.069,0.14,0.236,0.395,0.659
+2025,InBetta,Com experiência,26,0.091,0.227,0.348,0.562,1.076
+2025,InBetta,Sem experiência,124,0.076,0.154,0.281,0.507,1.081
+2025,Instituto Lojas Renner,Com experiência,89,0.096,0.198,0.264,0.351,0.594
+2025,Instituto Lojas Renner,Sem experiência,284,0.082,0.156,0.247,0.395,0.659
+2025,Kaizen,Com experiência,19,0.087,0.139,0.214,0.329,0.514
+2025,Kaizen,Sem experiência,35,0.122,0.17,0.237,0.494,0.834
+2025,Linck Máquinas,Com experiência,8,0.074,0.124,0.153,0.22,0.551
+2025,Linck Máquinas,Sem experiência,75,0.089,0.165,0.264,0.425,0.669
+2025,Midea Carrier,Com experiência,86,0.066,0.16,0.329,0.456,0.853
+2025,Midea Carrier,Sem experiência,172,0.084,0.165,0.281,0.399,0.772
+2025,Paróquia São José,Com experiência,49,0.05,0.192,0.395,0.56,0.756
+2025,Paróquia São José,Sem experiência,82,0.086,0.207,0.329,0.568,0.988
+2025,Procempa,Com experiência,55,0.082,0.211,0.312,0.434,0.659
+2025,Procempa,Sem experiência,241,0.066,0.156,0.247,0.395,0.741
+2025,Refinaria de Petróleo,Com experiência,113,0.125,0.211,0.307,0.494,0.944
+2025,Refinaria de Petróleo,Sem experiência,130,0.082,0.165,0.247,0.395,0.835
+2025,Santa Teresinha,Com experiência,7,0.135,0.176,0.266,0.337,0.577
+2025,Santa Teresinha,Sem experiência,38,0.094,0.178,0.264,0.395,0.646
+2025,Soul,Com experiência,57,0.068,0.133,0.231,0.395,0.922
+2025,Soul,Sem experiência,436,0.082,0.171,0.264,0.362,0.659
+2025,Sulgás,Com experiência,25,0.072,0.132,0.235,0.351,0.679
+2025,Sulgás,Sem experiência,130,0.099,0.198,0.303,0.491,0.659
+2025,Tribunal de Justiça,Com experiência,26,0.165,0.198,0.257,0.392,0.585
+2025,Tribunal de Justiça,Sem experiência,193,0.078,0.173,0.296,0.461,1.032
+2025,Unicred,Com experiência,10,0.109,0.17,0.339,0.53,0.786
+2025,Unicred,Sem experiência,62,0.121,0.16,0.231,0.393,0.709
+2025,Unimed,Com experiência,111,0.083,0.198,0.351,0.563,0.955
+2025,Unimed,Sem experiência,251,0.115,0.231,0.379,0.585,1.263
+2025,Yara,Com experiência,166,0.102,0.231,0.347,0.59,0.878
+2025,Yara,Sem experiência,215,0.083,0.177,0.264,0.439,0.997
+2025,Todas,Com experiência,1263,0.075,0.188,0.308,0.465,0.823
+2025,Todas,Sem experiência,4095,0.079,0.167,0.264,0.439,0.823
+2026,Ambientaly,Com experiência,15,0.1,0.2,0.278,0.412,0.509
+2026,Ambientaly,Sem experiência,107,0.069,0.155,0.262,0.434,0.778
+2026,Banrisul,Com experiência,122,0.093,0.195,0.308,0.411,0.822
+2026,Banrisul,Sem experiência,205,0.083,0.154,0.308,0.481,0.876
+2026,CJT ESA,Com experiência,50,0.097,0.199,0.308,0.545,1.141
+2026,CJT ESA,Sem experiência,104,0.072,0.166,0.296,0.463,0.72
+2026,CJT TRT4,Com experiência,88,0.062,0.185,0.308,0.463,1.021
+2026,CJT TRT4,Sem experiência,168,0.062,0.185,0.308,0.423,0.849
+2026,Consórcio Cruz Alta,Com experiência,17,0.098,0.206,0.308,0.463,0.938
+2026,Consórcio Cruz Alta,Sem experiência,81,0.093,0.154,0.247,0.411,0.771
+2026,Consórcio Tupanciretã,Com experiência,19,0.135,0.206,0.247,0.28,0.601
+2026,Consórcio Tupanciretã,Sem experiência,60,0.068,0.154,0.265,0.38,0.735
+2026,Fundação Francisco Xavier Kunst,Com experiência,26,0.154,0.267,0.37,0.545,1.285
+2026,Fundação Francisco Xavier Kunst,Sem experiência,55,0.147,0.259,0.463,0.617,1.337
+2026,Grupo Fleury,Com experiência,78,0.088,0.185,0.308,0.432,0.63
+2026,Grupo Fleury,Sem experiência,191,0.059,0.16,0.257,0.411,0.816
+2026,Grupo Navegantes,Com experiência,99,0.071,0.154,0.231,0.367,0.632
+2026,Grupo Navegantes,Sem experiência,144,0.077,0.154,0.234,0.37,0.771
+2026,Grupo Panvel,Com experiência,52,0.047,0.141,0.226,0.359,0.672
+2026,Grupo Panvel,Sem experiência,133,0.091,0.154,0.231,0.436,0.823
+2026,Hub - Assistente Administrativo,Com experiência,77,0.083,0.148,0.247,0.386,0.995
+2026,Hub - Assistente Administrativo,Sem experiência,141,0.062,0.185,0.308,0.463,0.823
+2026,Hub - Serviços de Comércio,Com experiência,14,0.111,0.203,0.319,0.409,0.68
+2026,Hub - Serviços de Comércio,Sem experiência,41,0.071,0.185,0.26,0.37,0.617
+2026,Ilha da Pintada,Com experiência,37,0.086,0.206,0.308,0.386,0.695
+2026,Ilha da Pintada,Sem experiência,90,0.071,0.185,0.308,0.463,0.856
+2026,InBetta,Com experiência,35,0.117,0.308,0.468,0.797,1.257
+2026,InBetta,Sem experiência,96,0.096,0.166,0.264,0.463,1.028
+2026,Instituto Horizonte,Com experiência,10,0.035,0.203,0.295,0.463,0.736
+2026,Instituto Horizonte,Sem experiência,58,0.069,0.185,0.267,0.514,0.941
+2026,Kaizen,Com experiência,8,0.188,0.311,0.447,0.709,2.437
+2026,Kaizen,Sem experiência,24,0.126,0.187,0.239,0.337,0.776
+2026,Linck Máquinas,Com experiência,26,0.061,0.19,0.272,0.405,1.064
+2026,Linck Máquinas,Sem experiência,56,0.053,0.185,0.253,0.37,0.64
+2026,Midea Carrier,Com experiência,87,0.086,0.185,0.308,0.463,0.966
+2026,Midea Carrier,Sem experiência,142,0.093,0.208,0.308,0.509,0.844
+2026,Paróquia São José,Com experiência,41,0.0,0.206,0.333,0.617,0.925
+2026,Paróquia São José,Sem experiência,94,0.123,0.25,0.378,0.617,1.126
+2026,Procempa,Com experiência,44,0.113,0.185,0.308,0.47,1.08
+2026,Procempa,Sem experiência,137,0.069,0.154,0.262,0.463,0.802
+2026,Soul,Com experiência,61,0.082,0.154,0.278,0.463,0.617
+2026,Soul,Sem experiência,395,0.073,0.159,0.247,0.36,0.606
+2026,Sulgás,Com experiência,85,0.082,0.185,0.288,0.401,0.76
+2026,Sulgás,Sem experiência,155,0.049,0.145,0.247,0.44,0.725
+2026,Tribunal de Justiça,Com experiência,175,0.094,0.206,0.308,0.463,0.808
+2026,Tribunal de Justiça,Sem experiência,327,0.04,0.154,0.308,0.5,1.028
+2026,Unicred,Com experiência,59,0.097,0.154,0.234,0.322,1.028
+2026,Unicred,Sem experiência,136,0.062,0.154,0.274,0.386,0.823
+2026,Unimed,Com experiência,77,0.07,0.22,0.37,0.617,1.16
+2026,Unimed,Sem experiência,176,0.099,0.264,0.386,0.617,1.234
+2026,Yara,Com experiência,127,0.079,0.179,0.308,0.48,0.807
+2026,Yara,Sem experiência,109,0.123,0.197,0.308,0.524,0.925
+2026,Todas,Com experiência,1529,0.077,0.185,0.308,0.463,0.935
+2026,Todas,Sem experiência,3425,0.071,0.171,0.288,0.463,0.925
+Todos,Ambientaly,Com experiência,58,0.099,0.222,0.319,0.439,0.777
+Todos,Ambientaly,Sem experiência,308,0.078,0.165,0.264,0.433,0.77
+Todos,Banrisul,Com experiência,190,0.101,0.185,0.287,0.433,0.823
+Todos,Banrisul,Sem experiência,524,0.085,0.165,0.261,0.461,0.819
+Todos,CJT ESA,Com experiência,87,0.096,0.198,0.313,0.497,0.996
+Todos,CJT ESA,Sem experiência,217,0.081,0.165,0.25,0.411,0.73
+Todos,CJT TRT4,Com experiência,139,0.062,0.185,0.308,0.463,0.996
+Todos,CJT TRT4,Sem experiência,306,0.063,0.185,0.308,0.437,0.925
+Todos,Consórcio Cruz Alta,Com experiência,34,0.094,0.215,0.319,0.481,0.925
+Todos,Consórcio Cruz Alta,Sem experiência,165,0.08,0.154,0.247,0.411,0.734
+Todos,Consórcio Tupanciretã,Com experiência,26,0.135,0.206,0.247,0.341,0.563
+Todos,Consórcio Tupanciretã,Sem experiência,106,0.078,0.148,0.255,0.401,0.798
+Todos,Fundação Francisco Xavier Kunst,Com experiência,38,0.12,0.267,0.37,0.601,1.149
+Todos,Fundação Francisco Xavier Kunst,Sem experiência,109,0.1,0.247,0.463,0.648,1.241
+Todos,Grupo Fleury,Com experiência,163,0.062,0.181,0.296,0.411,0.655
+Todos,Grupo Fleury,Sem experiência,393,0.062,0.165,0.261,0.416,0.925
+Todos,Grupo Navegantes,Com experiência,125,0.072,0.154,0.231,0.376,0.74
+Todos,Grupo Navegantes,Sem experiência,299,0.071,0.151,0.234,0.329,0.714
+Todos,Grupo Panvel,Com experiência,61,0.048,0.145,0.231,0.37,0.74
+Todos,Grupo Panvel,Sem experiência,216,0.098,0.165,0.287,0.461,0.852
+Todos,Hub - Assistente Administrativo,Com experiência,77,0.083,0.148,0.247,0.386,0.995
+Todos,Hub - Assistente Administrativo,Sem experiência,141,0.062,0.185,0.308,0.463,0.823
+Todos,Hub - Serviços de Comércio,Com experiência,14,0.111,0.203,0.319,0.409,0.68
+Todos,Hub - Serviços de Comércio,Sem experiência,41,0.071,0.185,0.26,0.37,0.617
+Todos,Ilha da Pintada,Com experiência,98,0.086,0.179,0.271,0.395,0.748
+Todos,Ilha da Pintada,Sem experiência,322,0.071,0.145,0.247,0.412,0.769
+Todos,InBetta,Com experiência,61,0.103,0.25,0.411,0.725,1.107
+Todos,InBetta,Sem experiência,220,0.077,0.165,0.277,0.496,1.031
+Todos,Instituto Horizonte,Com experiência,10,0.035,0.203,0.295,0.463,0.736
+Todos,Instituto Horizonte,Sem experiência,58,0.069,0.185,0.267,0.514,0.941
+Todos,Instituto Lojas Renner,Com experiência,89,0.096,0.198,0.264,0.351,0.594
+Todos,Instituto Lojas Renner,Sem experiência,284,0.082,0.156,0.247,0.395,0.659
+Todos,Kaizen,Com experiência,27,0.091,0.15,0.305,0.446,1.16
+Todos,Kaizen,Sem experiência,59,0.122,0.18,0.237,0.382,0.833
+Todos,Linck Máquinas,Com experiência,34,0.057,0.161,0.239,0.378,0.86
+Todos,Linck Máquinas,Sem experiência,131,0.074,0.181,0.259,0.395,0.675
+Todos,Midea Carrier,Com experiência,173,0.077,0.185,0.308,0.461,0.916
+Todos,Midea Carrier,Sem experiência,314,0.087,0.19,0.308,0.461,0.791
+Todos,Paróquia São José,Com experiência,90,0.038,0.202,0.354,0.56,0.823
+Todos,Paróquia São José,Sem experiência,176,0.102,0.234,0.366,0.593,1.08
+Todos,Procempa,Com experiência,99,0.097,0.202,0.308,0.439,0.99
+Todos,Procempa,Sem experiência,378,0.066,0.154,0.247,0.4,0.745
+Todos,Refinaria de Petróleo,Com experiência,113,0.125,0.211,0.307,0.494,0.944
+Todos,Refinaria de Petróleo,Sem experiência,130,0.082,0.165,0.247,0.395,0.835
+Todos,Santa Teresinha,Com experiência,7,0.135,0.176,0.266,0.337,0.577
+Todos,Santa Teresinha,Sem experiência,38,0.094,0.178,0.264,0.395,0.646
+Todos,Soul,Com experiência,118,0.081,0.154,0.247,0.457,0.804
+Todos,Soul,Sem experiência,831,0.075,0.165,0.248,0.36,0.659
+Todos,Sulgás,Com experiência,110,0.071,0.168,0.278,0.401,0.759
+Todos,Sulgás,Sem experiência,285,0.071,0.165,0.277,0.461,0.699
+Todos,Tribunal de Justiça,Com experiência,201,0.094,0.206,0.308,0.463,0.802
+Todos,Tribunal de Justiça,Sem experiência,520,0.049,0.165,0.307,0.482,1.031
+Todos,Unicred,Com experiência,69,0.093,0.154,0.248,0.401,0.946
+Todos,Unicred,Sem experiência,198,0.062,0.156,0.256,0.386,0.823
+Todos,Unimed,Com experiência,188,0.073,0.206,0.362,0.617,1.014
+Todos,Unimed,Sem experiência,427,0.111,0.237,0.379,0.616,1.234
+Todos,Yara,Com experiência,293,0.094,0.199,0.329,0.564,0.878
+Todos,Yara,Sem experiência,324,0.095,0.185,0.302,0.462,0.967
+Todos,Todas,Com experiência,2792,0.077,0.185,0.308,0.463,0.895
+Todos,Todas,Sem experiência,7520,0.077,0.167,0.271,0.439,0.878

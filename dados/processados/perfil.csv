@@ -1,0 +1,2954 @@
+ano,unidade,experiencia,categoria,n,variavel
+2025,Ambientaly,Com experiência,15 ou menos,1,faixa_etaria
+2025,Ambientaly,Com experiência,16,10,faixa_etaria
+2025,Ambientaly,Com experiência,17,13,faixa_etaria
+2025,Ambientaly,Com experiência,18,6,faixa_etaria
+2025,Ambientaly,Com experiência,19,9,faixa_etaria
+2025,Ambientaly,Com experiência,20 ou mais,6,faixa_etaria
+2025,Ambientaly,Não informado,16,12,faixa_etaria
+2025,Ambientaly,Não informado,17,7,faixa_etaria
+2025,Ambientaly,Não informado,18,4,faixa_etaria
+2025,Ambientaly,Não informado,20 ou mais,5,faixa_etaria
+2025,Ambientaly,Sem experiência,15 ou menos,40,faixa_etaria
+2025,Ambientaly,Sem experiência,16,87,faixa_etaria
+2025,Ambientaly,Sem experiência,17,47,faixa_etaria
+2025,Ambientaly,Sem experiência,18,23,faixa_etaria
+2025,Ambientaly,Sem experiência,19,6,faixa_etaria
+2025,Ambientaly,Sem experiência,20 ou mais,3,faixa_etaria
+2025,Banrisul,Com experiência,15 ou menos,1,faixa_etaria
+2025,Banrisul,Com experiência,16,12,faixa_etaria
+2025,Banrisul,Com experiência,17,22,faixa_etaria
+2025,Banrisul,Com experiência,18,20,faixa_etaria
+2025,Banrisul,Com experiência,19,12,faixa_etaria
+2025,Banrisul,Com experiência,20 ou mais,1,faixa_etaria
+2025,Banrisul,Não informado,15 ou menos,28,faixa_etaria
+2025,Banrisul,Não informado,16,64,faixa_etaria
+2025,Banrisul,Não informado,17,47,faixa_etaria
+2025,Banrisul,Não informado,18,37,faixa_etaria
+2025,Banrisul,Não informado,19,11,faixa_etaria
+2025,Banrisul,Não informado,20 ou mais,4,faixa_etaria
+2025,Banrisul,Sem experiência,15 ou menos,77,faixa_etaria
+2025,Banrisul,Sem experiência,16,127,faixa_etaria
+2025,Banrisul,Sem experiência,17,78,faixa_etaria
+2025,Banrisul,Sem experiência,18,25,faixa_etaria
+2025,Banrisul,Sem experiência,19,12,faixa_etaria
+2025,Banrisul,Sem experiência,20 ou mais,5,faixa_etaria
+2025,CJT ESA,Com experiência,15 ou menos,2,faixa_etaria
+2025,CJT ESA,Com experiência,16,6,faixa_etaria
+2025,CJT ESA,Com experiência,17,8,faixa_etaria
+2025,CJT ESA,Com experiência,18,10,faixa_etaria
+2025,CJT ESA,Com experiência,19,7,faixa_etaria
+2025,CJT ESA,Com experiência,20 ou mais,5,faixa_etaria
+2025,CJT ESA,Não informado,15 ou menos,3,faixa_etaria
+2025,CJT ESA,Não informado,16,6,faixa_etaria
+2025,CJT ESA,Não informado,17,5,faixa_etaria
+2025,CJT ESA,Não informado,18,1,faixa_etaria
+2025,CJT ESA,Não informado,19,1,faixa_etaria
+2025,CJT ESA,Não informado,20 ou mais,1,faixa_etaria
+2025,CJT ESA,Sem experiência,15 ou menos,37,faixa_etaria
+2025,CJT ESA,Sem experiência,16,49,faixa_etaria
+2025,CJT ESA,Sem experiência,17,19,faixa_etaria
+2025,CJT ESA,Sem experiência,18,8,faixa_etaria
+2025,CJT ESA,Sem experiência,19,2,faixa_etaria
+2025,CJT TRT4,Com experiência,15 ou menos,1,faixa_etaria
+2025,CJT TRT4,Com experiência,16,8,faixa_etaria
+2025,CJT TRT4,Com experiência,17,19,faixa_etaria
+2025,CJT TRT4,Com experiência,18,11,faixa_etaria
+2025,CJT TRT4,Com experiência,19,8,faixa_etaria
+2025,CJT TRT4,Com experiência,20 ou mais,5,faixa_etaria
+2025,CJT TRT4,Não informado,15 ou menos,5,faixa_etaria
+2025,CJT TRT4,Não informado,16,5,faixa_etaria
+2025,CJT TRT4,Não informado,17,6,faixa_etaria
+2025,CJT TRT4,Não informado,18,4,faixa_etaria
+2025,CJT TRT4,Não informado,19,1,faixa_etaria
+2025,CJT TRT4,Sem experiência,15 ou menos,50,faixa_etaria
+2025,CJT TRT4,Sem experiência,16,47,faixa_etaria
+2025,CJT TRT4,Sem experiência,17,27,faixa_etaria
+2025,CJT TRT4,Sem experiência,18,11,faixa_etaria
+2025,CJT TRT4,Sem experiência,19,4,faixa_etaria
+2025,Consórcio Cruz Alta,Com experiência,16,7,faixa_etaria
+2025,Consórcio Cruz Alta,Com experiência,17,6,faixa_etaria
+2025,Consórcio Cruz Alta,Com experiência,18,3,faixa_etaria
+2025,Consórcio Cruz Alta,Com experiência,19,1,faixa_etaria
+2025,Consórcio Cruz Alta,Com experiência,20 ou mais,1,faixa_etaria
+2025,Consórcio Cruz Alta,Não informado,15 ou menos,4,faixa_etaria
+2025,Consórcio Cruz Alta,Não informado,16,4,faixa_etaria
+2025,Consórcio Cruz Alta,Não informado,17,4,faixa_etaria
+2025,Consórcio Cruz Alta,Sem experiência,15 ou menos,22,faixa_etaria
+2025,Consórcio Cruz Alta,Sem experiência,16,38,faixa_etaria
+2025,Consórcio Cruz Alta,Sem experiência,17,20,faixa_etaria
+2025,Consórcio Cruz Alta,Sem experiência,18,6,faixa_etaria
+2025,Consórcio Cruz Alta,Sem experiência,19,1,faixa_etaria
+2025,Consórcio Cruz Alta,Sem experiência,20 ou mais,2,faixa_etaria
+2025,Consórcio Tupanciretã,Com experiência,17,5,faixa_etaria
+2025,Consórcio Tupanciretã,Com experiência,19,1,faixa_etaria
+2025,Consórcio Tupanciretã,Com experiência,20 ou mais,1,faixa_etaria
+2025,Consórcio Tupanciretã,Não informado,16,9,faixa_etaria
+2025,Consórcio Tupanciretã,Não informado,17,10,faixa_etaria
+2025,Consórcio Tupanciretã,Não informado,18,6,faixa_etaria
+2025,Consórcio Tupanciretã,Não informado,19,1,faixa_etaria
+2025,Consórcio Tupanciretã,Sem experiência,15 ou menos,3,faixa_etaria
+2025,Consórcio Tupanciretã,Sem experiência,16,24,faixa_etaria
+2025,Consórcio Tupanciretã,Sem experiência,17,13,faixa_etaria
+2025,Consórcio Tupanciretã,Sem experiência,18,5,faixa_etaria
+2025,Consórcio Tupanciretã,Sem experiência,19,1,faixa_etaria
+2025,Fundação Francisco Xavier Kunst,Com experiência,15 ou menos,2,faixa_etaria
+2025,Fundação Francisco Xavier Kunst,Com experiência,16,3,faixa_etaria
+2025,Fundação Francisco Xavier Kunst,Com experiência,17,5,faixa_etaria
+2025,Fundação Francisco Xavier Kunst,Com experiência,18,1,faixa_etaria
+2025,Fundação Francisco Xavier Kunst,Com experiência,20 ou mais,1,faixa_etaria
+2025,Fundação Francisco Xavier Kunst,Não informado,15 ou menos,6,faixa_etaria
+2025,Fundação Francisco Xavier Kunst,Não informado,16,3,faixa_etaria
+2025,Fundação Francisco Xavier Kunst,Não informado,17,1,faixa_etaria
+2025,Fundação Francisco Xavier Kunst,Não informado,19,1,faixa_etaria
+2025,Fundação Francisco Xavier Kunst,Não informado,20 ou mais,1,faixa_etaria
+2025,Fundação Francisco Xavier Kunst,Sem experiência,15 ou menos,19,faixa_etaria
+2025,Fundação Francisco Xavier Kunst,Sem experiência,16,23,faixa_etaria
+2025,Fundação Francisco Xavier Kunst,Sem experiência,17,11,faixa_etaria
+2025,Fundação Francisco Xavier Kunst,Sem experiência,18,3,faixa_etaria
+2025,Fundação Francisco Xavier Kunst,Sem experiência,20 ou mais,1,faixa_etaria
+2025,Grupo Fleury,Com experiência,15 ou menos,3,faixa_etaria
+2025,Grupo Fleury,Com experiência,16,24,faixa_etaria
+2025,Grupo Fleury,Com experiência,17,22,faixa_etaria
+2025,Grupo Fleury,Com experiência,18,15,faixa_etaria
+2025,Grupo Fleury,Com experiência,19,11,faixa_etaria
+2025,Grupo Fleury,Com experiência,20 ou mais,11,faixa_etaria
+2025,Grupo Fleury,Não informado,15 ou menos,5,faixa_etaria
+2025,Grupo Fleury,Não informado,16,9,faixa_etaria
+2025,Grupo Fleury,Não informado,17,2,faixa_etaria
+2025,Grupo Fleury,Não informado,18,7,faixa_etaria
+2025,Grupo Fleury,Sem experiência,15 ou menos,75,faixa_etaria
+2025,Grupo Fleury,Sem experiência,16,82,faixa_etaria
+2025,Grupo Fleury,Sem experiência,17,27,faixa_etaria
+2025,Grupo Fleury,Sem experiência,18,15,faixa_etaria
+2025,Grupo Fleury,Sem experiência,19,4,faixa_etaria
+2025,Grupo Fleury,Sem experiência,20 ou mais,1,faixa_etaria
+2025,Grupo Navegantes,Com experiência,16,9,faixa_etaria
+2025,Grupo Navegantes,Com experiência,17,8,faixa_etaria
+2025,Grupo Navegantes,Com experiência,18,7,faixa_etaria
+2025,Grupo Navegantes,Com experiência,19,1,faixa_etaria
+2025,Grupo Navegantes,Com experiência,20 ou mais,1,faixa_etaria
+2025,Grupo Navegantes,Não informado,15 ou menos,18,faixa_etaria
+2025,Grupo Navegantes,Não informado,16,35,faixa_etaria
+2025,Grupo Navegantes,Não informado,17,25,faixa_etaria
+2025,Grupo Navegantes,Não informado,18,13,faixa_etaria
+2025,Grupo Navegantes,Não informado,19,1,faixa_etaria
+2025,Grupo Navegantes,Não informado,20 ou mais,4,faixa_etaria
+2025,Grupo Navegantes,Sem experiência,15 ou menos,25,faixa_etaria
+2025,Grupo Navegantes,Sem experiência,16,63,faixa_etaria
+2025,Grupo Navegantes,Sem experiência,17,50,faixa_etaria
+2025,Grupo Navegantes,Sem experiência,18,13,faixa_etaria
+2025,Grupo Navegantes,Sem experiência,19,5,faixa_etaria
+2025,Grupo Panvel,Com experiência,16,2,faixa_etaria
+2025,Grupo Panvel,Com experiência,17,3,faixa_etaria
+2025,Grupo Panvel,Com experiência,18,2,faixa_etaria
+2025,Grupo Panvel,Com experiência,19,2,faixa_etaria
+2025,Grupo Panvel,Não informado,15 ou menos,8,faixa_etaria
+2025,Grupo Panvel,Não informado,16,25,faixa_etaria
+2025,Grupo Panvel,Não informado,17,15,faixa_etaria
+2025,Grupo Panvel,Não informado,18,6,faixa_etaria
+2025,Grupo Panvel,Não informado,19,1,faixa_etaria
+2025,Grupo Panvel,Sem experiência,15 ou menos,16,faixa_etaria
+2025,Grupo Panvel,Sem experiência,16,32,faixa_etaria
+2025,Grupo Panvel,Sem experiência,17,24,faixa_etaria
+2025,Grupo Panvel,Sem experiência,18,8,faixa_etaria
+2025,Grupo Panvel,Sem experiência,19,3,faixa_etaria
+2025,Grupo Panvel,Sem experiência,20 ou mais,1,faixa_etaria
+2025,Ilha da Pintada,Com experiência,15 ou menos,16,faixa_etaria
+2025,Ilha da Pintada,Com experiência,16,20,faixa_etaria
+2025,Ilha da Pintada,Com experiência,17,17,faixa_etaria
+2025,Ilha da Pintada,Com experiência,18,4,faixa_etaria
+2025,Ilha da Pintada,Com experiência,19,3,faixa_etaria
+2025,Ilha da Pintada,Com experiência,20 ou mais,1,faixa_etaria
+2025,Ilha da Pintada,Não informado,15 ou menos,39,faixa_etaria
+2025,Ilha da Pintada,Não informado,16,23,faixa_etaria
+2025,Ilha da Pintada,Não informado,17,17,faixa_etaria
+2025,Ilha da Pintada,Não informado,18,5,faixa_etaria
+2025,Ilha da Pintada,Não informado,19,1,faixa_etaria
+2025,Ilha da Pintada,Não informado,20 ou mais,1,faixa_etaria
+2025,Ilha da Pintada,Sem experiência,15 ou menos,151,faixa_etaria
+2025,Ilha da Pintada,Sem experiência,16,56,faixa_etaria
+2025,Ilha da Pintada,Sem experiência,17,22,faixa_etaria
+2025,Ilha da Pintada,Sem experiência,18,5,faixa_etaria
+2025,Ilha da Pintada,Sem experiência,19,1,faixa_etaria
+2025,Ilha da Pintada,Sem experiência,20 ou mais,1,faixa_etaria
+2025,InBetta,Com experiência,15 ou menos,3,faixa_etaria
+2025,InBetta,Com experiência,16,10,faixa_etaria
+2025,InBetta,Com experiência,17,7,faixa_etaria
+2025,InBetta,Com experiência,18,4,faixa_etaria
+2025,InBetta,Com experiência,20 ou mais,2,faixa_etaria
+2025,InBetta,Não informado,15 ou menos,3,faixa_etaria
+2025,InBetta,Não informado,16,7,faixa_etaria
+2025,InBetta,Não informado,17,3,faixa_etaria
+2025,InBetta,Não informado,18,2,faixa_etaria
+2025,InBetta,Não informado,19,2,faixa_etaria
+2025,InBetta,Não informado,20 ou mais,8,faixa_etaria
+2025,InBetta,Sem experiência,15 ou menos,39,faixa_etaria
+2025,InBetta,Sem experiência,16,55,faixa_etaria
+2025,InBetta,Sem experiência,17,17,faixa_etaria
+2025,InBetta,Sem experiência,18,8,faixa_etaria
+2025,InBetta,Sem experiência,19,2,faixa_etaria
+2025,InBetta,Sem experiência,20 ou mais,3,faixa_etaria
+2025,Instituto Lojas Renner,Com experiência,15 ou menos,3,faixa_etaria
+2025,Instituto Lojas Renner,Com experiência,16,30,faixa_etaria
+2025,Instituto Lojas Renner,Com experiência,17,30,faixa_etaria
+2025,Instituto Lojas Renner,Com experiência,18,13,faixa_etaria
+2025,Instituto Lojas Renner,Com experiência,19,9,faixa_etaria
+2025,Instituto Lojas Renner,Com experiência,20 ou mais,5,faixa_etaria
+2025,Instituto Lojas Renner,Não informado,15 ou menos,18,faixa_etaria
+2025,Instituto Lojas Renner,Não informado,16,16,faixa_etaria
+2025,Instituto Lojas Renner,Não informado,17,7,faixa_etaria
+2025,Instituto Lojas Renner,Sem experiência,15 ou menos,95,faixa_etaria
+2025,Instituto Lojas Renner,Sem experiência,16,118,faixa_etaria
+2025,Instituto Lojas Renner,Sem experiência,17,40,faixa_etaria
+2025,Instituto Lojas Renner,Sem experiência,18,24,faixa_etaria
+2025,Instituto Lojas Renner,Sem experiência,19,7,faixa_etaria
+2025,Instituto Lojas Renner,Sem experiência,20 ou mais,4,faixa_etaria
+2025,Kaizen,Com experiência,16,6,faixa_etaria
+2025,Kaizen,Com experiência,17,8,faixa_etaria
+2025,Kaizen,Com experiência,18,3,faixa_etaria
+2025,Kaizen,Com experiência,19,2,faixa_etaria
+2025,Kaizen,Com experiência,20 ou mais,1,faixa_etaria
+2025,Kaizen,Não informado,15 ou menos,3,faixa_etaria
+2025,Kaizen,Não informado,16,3,faixa_etaria
+2025,Kaizen,Não informado,17,2,faixa_etaria
+2025,Kaizen,Sem experiência,15 ou menos,13,faixa_etaria
+2025,Kaizen,Sem experiência,16,15,faixa_etaria
+2025,Kaizen,Sem experiência,17,6,faixa_etaria
+2025,Kaizen,Sem experiência,18,2,faixa_etaria
+2025,Linck Máquinas,Com experiência,15 ou menos,1,faixa_etaria
+2025,Linck Máquinas,Com experiência,16,2,faixa_etaria
+2025,Linck Máquinas,Com experiência,17,2,faixa_etaria
+2025,Linck Máquinas,Com experiência,18,4,faixa_etaria
+2025,Linck Máquinas,Não informado,15 ou menos,6,faixa_etaria
+2025,Linck Máquinas,Não informado,16,13,faixa_etaria
+2025,Linck Máquinas,Não informado,17,17,faixa_etaria
+2025,Linck Máquinas,Não informado,18,7,faixa_etaria
+2025,Linck Máquinas,Não informado,19,4,faixa_etaria
+2025,Linck Máquinas,Não informado,20 ou mais,1,faixa_etaria
+2025,Linck Máquinas,Sem experiência,15 ou menos,17,faixa_etaria
+2025,Linck Máquinas,Sem experiência,16,25,faixa_etaria
+2025,Linck Máquinas,Sem experiência,17,19,faixa_etaria
+2025,Linck Máquinas,Sem experiência,18,9,faixa_etaria
+2025,Linck Máquinas,Sem experiência,19,3,faixa_etaria
+2025,Linck Máquinas,Sem experiência,20 ou mais,3,faixa_etaria
+2025,Midea Carrier,Com experiência,15 ou menos,1,faixa_etaria
+2025,Midea Carrier,Com experiência,16,15,faixa_etaria
+2025,Midea Carrier,Com experiência,17,27,faixa_etaria
+2025,Midea Carrier,Com experiência,18,28,faixa_etaria
+2025,Midea Carrier,Com experiência,19,11,faixa_etaria
+2025,Midea Carrier,Com experiência,20 ou mais,7,faixa_etaria
+2025,Midea Carrier,Não informado,15 ou menos,4,faixa_etaria
+2025,Midea Carrier,Não informado,16,7,faixa_etaria
+2025,Midea Carrier,Não informado,17,7,faixa_etaria
+2025,Midea Carrier,Não informado,18,6,faixa_etaria
+2025,Midea Carrier,Não informado,19,3,faixa_etaria
+2025,Midea Carrier,Não informado,20 ou mais,1,faixa_etaria
+2025,Midea Carrier,Sem experiência,15 ou menos,30,faixa_etaria
+2025,Midea Carrier,Sem experiência,16,67,faixa_etaria
+2025,Midea Carrier,Sem experiência,17,47,faixa_etaria
+2025,Midea Carrier,Sem experiência,18,24,faixa_etaria
+2025,Midea Carrier,Sem experiência,19,4,faixa_etaria
+2025,Midea Carrier,Sem experiência,20 ou mais,4,faixa_etaria
+2025,Paróquia São José,Com experiência,15 ou menos,18,faixa_etaria
+2025,Paróquia São José,Com experiência,16,22,faixa_etaria
+2025,Paróquia São José,Com experiência,17,13,faixa_etaria
+2025,Paróquia São José,Com experiência,18,2,faixa_etaria
+2025,Paróquia São José,Com experiência,19,1,faixa_etaria
+2025,Paróquia São José,Não informado,15 ou menos,12,faixa_etaria
+2025,Paróquia São José,Não informado,16,6,faixa_etaria
+2025,Paróquia São José,Não informado,17,4,faixa_etaria
+2025,Paróquia São José,Não informado,18,1,faixa_etaria
+2025,Paróquia São José,Não informado,19,1,faixa_etaria
+2025,Paróquia São José,Sem experiência,15 ou menos,68,faixa_etaria
+2025,Paróquia São José,Sem experiência,16,28,faixa_etaria
+2025,Paróquia São José,Sem experiência,17,11,faixa_etaria
+2025,Paróquia São José,Sem experiência,18,3,faixa_etaria
+2025,Procempa,Com experiência,16,13,faixa_etaria
+2025,Procempa,Com experiência,17,21,faixa_etaria
+2025,Procempa,Com experiência,18,11,faixa_etaria
+2025,Procempa,Com experiência,19,11,faixa_etaria
+2025,Procempa,Com experiência,20 ou mais,1,faixa_etaria
+2025,Procempa,Não informado,15 ou menos,9,faixa_etaria
+2025,Procempa,Não informado,16,29,faixa_etaria
+2025,Procempa,Não informado,17,28,faixa_etaria
+2025,Procempa,Não informado,18,12,faixa_etaria
+2025,Procempa,Não informado,19,8,faixa_etaria
+2025,Procempa,Não informado,20 ou mais,3,faixa_etaria
+2025,Procempa,Sem experiência,15 ou menos,34,faixa_etaria
+2025,Procempa,Sem experiência,16,104,faixa_etaria
+2025,Procempa,Sem experiência,17,67,faixa_etaria
+2025,Procempa,Sem experiência,18,26,faixa_etaria
+2025,Procempa,Sem experiência,19,8,faixa_etaria
+2025,Procempa,Sem experiência,20 ou mais,3,faixa_etaria
+2025,Refinaria de Petróleo,Com experiência,15 ou menos,2,faixa_etaria
+2025,Refinaria de Petróleo,Com experiência,16,4,faixa_etaria
+2025,Refinaria de Petróleo,Com experiência,17,16,faixa_etaria
+2025,Refinaria de Petróleo,Com experiência,18,25,faixa_etaria
+2025,Refinaria de Petróleo,Com experiência,19,24,faixa_etaria
+2025,Refinaria de Petróleo,Com experiência,20 ou mais,43,faixa_etaria
+2025,Refinaria de Petróleo,Não informado,16,3,faixa_etaria
+2025,Refinaria de Petróleo,Não informado,17,3,faixa_etaria
+2025,Refinaria de Petróleo,Não informado,18,6,faixa_etaria
+2025,Refinaria de Petróleo,Não informado,19,7,faixa_etaria
+2025,Refinaria de Petróleo,Não informado,20 ou mais,9,faixa_etaria
+2025,Refinaria de Petróleo,Sem experiência,15 ou menos,2,faixa_etaria
+2025,Refinaria de Petróleo,Sem experiência,16,25,faixa_etaria
+2025,Refinaria de Petróleo,Sem experiência,17,36,faixa_etaria
+2025,Refinaria de Petróleo,Sem experiência,18,33,faixa_etaria
+2025,Refinaria de Petróleo,Sem experiência,19,18,faixa_etaria
+2025,Refinaria de Petróleo,Sem experiência,20 ou mais,19,faixa_etaria
+2025,Santa Teresinha,Com experiência,16,1,faixa_etaria
+2025,Santa Teresinha,Com experiência,17,2,faixa_etaria
+2025,Santa Teresinha,Com experiência,18,3,faixa_etaria
+2025,Santa Teresinha,Com experiência,19,1,faixa_etaria
+2025,Santa Teresinha,Não informado,15 ou menos,6,faixa_etaria
+2025,Santa Teresinha,Não informado,16,4,faixa_etaria
+2025,Santa Teresinha,Não informado,17,7,faixa_etaria
+2025,Santa Teresinha,Não informado,18,1,faixa_etaria
+2025,Santa Teresinha,Não informado,19,3,faixa_etaria
+2025,Santa Teresinha,Não informado,20 ou mais,2,faixa_etaria
+2025,Santa Teresinha,Sem experiência,15 ou menos,14,faixa_etaria
+2025,Santa Teresinha,Sem experiência,16,14,faixa_etaria
+2025,Santa Teresinha,Sem experiência,17,9,faixa_etaria
+2025,Santa Teresinha,Sem experiência,18,1,faixa_etaria
+2025,Santa Teresinha,Sem experiência,20 ou mais,1,faixa_etaria
+2025,Soul,Com experiência,15 ou menos,1,faixa_etaria
+2025,Soul,Com experiência,16,10,faixa_etaria
+2025,Soul,Com experiência,17,18,faixa_etaria
+2025,Soul,Com experiência,18,19,faixa_etaria
+2025,Soul,Com experiência,19,6,faixa_etaria
+2025,Soul,Com experiência,20 ou mais,3,faixa_etaria
+2025,Soul,Não informado,15 ou menos,1,faixa_etaria
+2025,Soul,Não informado,16,19,faixa_etaria
+2025,Soul,Não informado,17,17,faixa_etaria
+2025,Soul,Não informado,18,2,faixa_etaria
+2025,Soul,Não informado,20 ou mais,1,faixa_etaria
+2025,Soul,Sem experiência,15 ou menos,46,faixa_etaria
+2025,Soul,Sem experiência,16,215,faixa_etaria
+2025,Soul,Sem experiência,17,134,faixa_etaria
+2025,Soul,Sem experiência,18,42,faixa_etaria
+2025,Soul,Sem experiência,19,7,faixa_etaria
+2025,Soul,Sem experiência,20 ou mais,4,faixa_etaria
+2025,Sulgás,Com experiência,15 ou menos,3,faixa_etaria
+2025,Sulgás,Com experiência,16,7,faixa_etaria
+2025,Sulgás,Com experiência,17,11,faixa_etaria
+2025,Sulgás,Com experiência,18,6,faixa_etaria
+2025,Sulgás,Com experiência,19,2,faixa_etaria
+2025,Sulgás,Com experiência,20 ou mais,3,faixa_etaria
+2025,Sulgás,Não informado,15 ou menos,5,faixa_etaria
+2025,Sulgás,Não informado,16,8,faixa_etaria
+2025,Sulgás,Não informado,17,5,faixa_etaria
+2025,Sulgás,Não informado,18,1,faixa_etaria
+2025,Sulgás,Não informado,19,1,faixa_etaria
+2025,Sulgás,Sem experiência,15 ou menos,52,faixa_etaria
+2025,Sulgás,Sem experiência,16,59,faixa_etaria
+2025,Sulgás,Sem experiência,17,33,faixa_etaria
+2025,Sulgás,Sem experiência,18,9,faixa_etaria
+2025,Sulgás,Sem experiência,20 ou mais,4,faixa_etaria
+2025,Tribunal de Justiça,Com experiência,15 ou menos,2,faixa_etaria
+2025,Tribunal de Justiça,Com experiência,16,5,faixa_etaria
+2025,Tribunal de Justiça,Com experiência,17,10,faixa_etaria
+2025,Tribunal de Justiça,Com experiência,18,6,faixa_etaria
+2025,Tribunal de Justiça,Com experiência,19,2,faixa_etaria
+2025,Tribunal de Justiça,Com experiência,20 ou mais,2,faixa_etaria
+2025,Tribunal de Justiça,Não informado,15 ou menos,13,faixa_etaria
+2025,Tribunal de Justiça,Não informado,16,10,faixa_etaria
+2025,Tribunal de Justiça,Não informado,17,3,faixa_etaria
+2025,Tribunal de Justiça,Não informado,19,1,faixa_etaria
+2025,Tribunal de Justiça,Não informado,20 ou mais,3,faixa_etaria
+2025,Tribunal de Justiça,Sem experiência,15 ou menos,129,faixa_etaria
+2025,Tribunal de Justiça,Sem experiência,16,41,faixa_etaria
+2025,Tribunal de Justiça,Sem experiência,17,16,faixa_etaria
+2025,Tribunal de Justiça,Sem experiência,18,8,faixa_etaria
+2025,Tribunal de Justiça,Sem experiência,20 ou mais,2,faixa_etaria
+2025,Unicred,Com experiência,16,2,faixa_etaria
+2025,Unicred,Com experiência,17,7,faixa_etaria
+2025,Unicred,Com experiência,18,1,faixa_etaria
+2025,Unicred,Não informado,15 ou menos,5,faixa_etaria
+2025,Unicred,Não informado,16,7,faixa_etaria
+2025,Unicred,Não informado,17,12,faixa_etaria
+2025,Unicred,Não informado,18,8,faixa_etaria
+2025,Unicred,Não informado,19,2,faixa_etaria
+2025,Unicred,Sem experiência,15 ou menos,10,faixa_etaria
+2025,Unicred,Sem experiência,16,21,faixa_etaria
+2025,Unicred,Sem experiência,17,20,faixa_etaria
+2025,Unicred,Sem experiência,18,9,faixa_etaria
+2025,Unicred,Sem experiência,19,2,faixa_etaria
+2025,Unicred,Sem experiência,20 ou mais,1,faixa_etaria
+2025,Unimed,Com experiência,15 ou menos,4,faixa_etaria
+2025,Unimed,Com experiência,16,17,faixa_etaria
+2025,Unimed,Com experiência,17,40,faixa_etaria
+2025,Unimed,Com experiência,18,32,faixa_etaria
+2025,Unimed,Com experiência,19,13,faixa_etaria
+2025,Unimed,Com experiência,20 ou mais,6,faixa_etaria
+2025,Unimed,Não informado,15 ou menos,8,faixa_etaria
+2025,Unimed,Não informado,16,18,faixa_etaria
+2025,Unimed,Não informado,17,21,faixa_etaria
+2025,Unimed,Não informado,18,6,faixa_etaria
+2025,Unimed,Não informado,19,3,faixa_etaria
+2025,Unimed,Não informado,20 ou mais,3,faixa_etaria
+2025,Unimed,Sem experiência,15 ou menos,57,faixa_etaria
+2025,Unimed,Sem experiência,16,103,faixa_etaria
+2025,Unimed,Sem experiência,17,59,faixa_etaria
+2025,Unimed,Sem experiência,18,27,faixa_etaria
+2025,Unimed,Sem experiência,19,7,faixa_etaria
+2025,Unimed,Sem experiência,20 ou mais,4,faixa_etaria
+2025,Yara,Com experiência,16,8,faixa_etaria
+2025,Yara,Com experiência,17,30,faixa_etaria
+2025,Yara,Com experiência,18,37,faixa_etaria
+2025,Yara,Com experiência,19,35,faixa_etaria
+2025,Yara,Com experiência,20 ou mais,56,faixa_etaria
+2025,Yara,Não informado,16,10,faixa_etaria
+2025,Yara,Não informado,17,9,faixa_etaria
+2025,Yara,Não informado,18,8,faixa_etaria
+2025,Yara,Não informado,19,12,faixa_etaria
+2025,Yara,Não informado,20 ou mais,12,faixa_etaria
+2025,Yara,Sem experiência,15 ou menos,4,faixa_etaria
+2025,Yara,Sem experiência,16,39,faixa_etaria
+2025,Yara,Sem experiência,17,69,faixa_etaria
+2025,Yara,Sem experiência,18,45,faixa_etaria
+2025,Yara,Sem experiência,19,37,faixa_etaria
+2025,Yara,Sem experiência,20 ou mais,25,faixa_etaria
+2026,Ambientaly,Com experiência,16,3,faixa_etaria
+2026,Ambientaly,Com experiência,17,5,faixa_etaria
+2026,Ambientaly,Com experiência,18,1,faixa_etaria
+2026,Ambientaly,Com experiência,19,3,faixa_etaria
+2026,Ambientaly,Com experiência,20 ou mais,3,faixa_etaria
+2026,Ambientaly,Não informado,15 ou menos,2,faixa_etaria
+2026,Ambientaly,Não informado,16,8,faixa_etaria
+2026,Ambientaly,Não informado,17,12,faixa_etaria
+2026,Ambientaly,Não informado,18,7,faixa_etaria
+2026,Ambientaly,Não informado,19,1,faixa_etaria
+2026,Ambientaly,Não informado,20 ou mais,1,faixa_etaria
+2026,Ambientaly,Sem experiência,15 ou menos,9,faixa_etaria
+2026,Ambientaly,Sem experiência,16,56,faixa_etaria
+2026,Ambientaly,Sem experiência,17,27,faixa_etaria
+2026,Ambientaly,Sem experiência,18,11,faixa_etaria
+2026,Ambientaly,Sem experiência,19,2,faixa_etaria
+2026,Ambientaly,Sem experiência,20 ou mais,2,faixa_etaria
+2026,Banrisul,Com experiência,15 ou menos,9,faixa_etaria
+2026,Banrisul,Com experiência,16,30,faixa_etaria
+2026,Banrisul,Com experiência,17,38,faixa_etaria
+2026,Banrisul,Com experiência,18,24,faixa_etaria
+2026,Banrisul,Com experiência,19,13,faixa_etaria
+2026,Banrisul,Com experiência,20 ou mais,9,faixa_etaria
+2026,Banrisul,Não informado,15 ou menos,15,faixa_etaria
+2026,Banrisul,Não informado,16,26,faixa_etaria
+2026,Banrisul,Não informado,17,15,faixa_etaria
+2026,Banrisul,Não informado,18,6,faixa_etaria
+2026,Banrisul,Não informado,19,11,faixa_etaria
+2026,Banrisul,Não informado,20 ou mais,7,faixa_etaria
+2026,Banrisul,Sem experiência,15 ou menos,45,faixa_etaria
+2026,Banrisul,Sem experiência,16,97,faixa_etaria
+2026,Banrisul,Sem experiência,17,39,faixa_etaria
+2026,Banrisul,Sem experiência,18,15,faixa_etaria
+2026,Banrisul,Sem experiência,19,10,faixa_etaria
+2026,Banrisul,Sem experiência,20 ou mais,2,faixa_etaria
+2026,CJT ESA,Com experiência,15 ou menos,5,faixa_etaria
+2026,CJT ESA,Com experiência,16,15,faixa_etaria
+2026,CJT ESA,Com experiência,17,23,faixa_etaria
+2026,CJT ESA,Com experiência,18,5,faixa_etaria
+2026,CJT ESA,Com experiência,19,1,faixa_etaria
+2026,CJT ESA,Com experiência,20 ou mais,1,faixa_etaria
+2026,CJT ESA,Não informado,15 ou menos,11,faixa_etaria
+2026,CJT ESA,Não informado,16,12,faixa_etaria
+2026,CJT ESA,Não informado,17,5,faixa_etaria
+2026,CJT ESA,Não informado,18,5,faixa_etaria
+2026,CJT ESA,Não informado,19,1,faixa_etaria
+2026,CJT ESA,Sem experiência,15 ou menos,50,faixa_etaria
+2026,CJT ESA,Sem experiência,16,30,faixa_etaria
+2026,CJT ESA,Sem experiência,17,19,faixa_etaria
+2026,CJT ESA,Sem experiência,18,4,faixa_etaria
+2026,CJT ESA,Sem experiência,19,1,faixa_etaria
+2026,CJT ESA,Sem experiência,20 ou mais,1,faixa_etaria
+2026,CJT TRT4,Com experiência,15 ou menos,9,faixa_etaria
+2026,CJT TRT4,Com experiência,16,28,faixa_etaria
+2026,CJT TRT4,Com experiência,17,37,faixa_etaria
+2026,CJT TRT4,Com experiência,18,11,faixa_etaria
+2026,CJT TRT4,Com experiência,19,2,faixa_etaria
+2026,CJT TRT4,Com experiência,20 ou mais,1,faixa_etaria
+2026,CJT TRT4,Não informado,15 ou menos,15,faixa_etaria
+2026,CJT TRT4,Não informado,16,23,faixa_etaria
+2026,CJT TRT4,Não informado,17,9,faixa_etaria
+2026,CJT TRT4,Não informado,18,2,faixa_etaria
+2026,CJT TRT4,Não informado,19,2,faixa_etaria
+2026,CJT TRT4,Sem experiência,15 ou menos,73,faixa_etaria
+2026,CJT TRT4,Sem experiência,16,57,faixa_etaria
+2026,CJT TRT4,Sem experiência,17,35,faixa_etaria
+2026,CJT TRT4,Sem experiência,18,5,faixa_etaria
+2026,CJT TRT4,Sem experiência,19,1,faixa_etaria
+2026,CJT TRT4,Sem experiência,20 ou mais,1,faixa_etaria
+2026,Consórcio Cruz Alta,Com experiência,15 ou menos,2,faixa_etaria
+2026,Consórcio Cruz Alta,Com experiência,16,3,faixa_etaria
+2026,Consórcio Cruz Alta,Com experiência,17,7,faixa_etaria
+2026,Consórcio Cruz Alta,Com experiência,18,2,faixa_etaria
+2026,Consórcio Cruz Alta,Com experiência,19,2,faixa_etaria
+2026,Consórcio Cruz Alta,Com experiência,20 ou mais,1,faixa_etaria
+2026,Consórcio Cruz Alta,Não informado,15 ou menos,2,faixa_etaria
+2026,Consórcio Cruz Alta,Não informado,16,15,faixa_etaria
+2026,Consórcio Cruz Alta,Não informado,17,11,faixa_etaria
+2026,Consórcio Cruz Alta,Não informado,18,2,faixa_etaria
+2026,Consórcio Cruz Alta,Não informado,20 ou mais,1,faixa_etaria
+2026,Consórcio Cruz Alta,Sem experiência,15 ou menos,32,faixa_etaria
+2026,Consórcio Cruz Alta,Sem experiência,16,27,faixa_etaria
+2026,Consórcio Cruz Alta,Sem experiência,17,21,faixa_etaria
+2026,Consórcio Cruz Alta,Sem experiência,18,3,faixa_etaria
+2026,Consórcio Cruz Alta,Sem experiência,19,2,faixa_etaria
+2026,Consórcio Tupanciretã,Com experiência,16,3,faixa_etaria
+2026,Consórcio Tupanciretã,Com experiência,17,7,faixa_etaria
+2026,Consórcio Tupanciretã,Com experiência,18,5,faixa_etaria
+2026,Consórcio Tupanciretã,Com experiência,19,4,faixa_etaria
+2026,Consórcio Tupanciretã,Com experiência,20 ou mais,1,faixa_etaria
+2026,Consórcio Tupanciretã,Não informado,16,5,faixa_etaria
+2026,Consórcio Tupanciretã,Não informado,17,10,faixa_etaria
+2026,Consórcio Tupanciretã,Não informado,18,6,faixa_etaria
+2026,Consórcio Tupanciretã,Não informado,19,2,faixa_etaria
+2026,Consórcio Tupanciretã,Não informado,20 ou mais,3,faixa_etaria
+2026,Consórcio Tupanciretã,Sem experiência,15 ou menos,1,faixa_etaria
+2026,Consórcio Tupanciretã,Sem experiência,16,27,faixa_etaria
+2026,Consórcio Tupanciretã,Sem experiência,17,23,faixa_etaria
+2026,Consórcio Tupanciretã,Sem experiência,18,12,faixa_etaria
+2026,Fundação Francisco Xavier Kunst,Com experiência,15 ou menos,7,faixa_etaria
+2026,Fundação Francisco Xavier Kunst,Com experiência,16,10,faixa_etaria
+2026,Fundação Francisco Xavier Kunst,Com experiência,17,8,faixa_etaria
+2026,Fundação Francisco Xavier Kunst,Com experiência,18,1,faixa_etaria
+2026,Fundação Francisco Xavier Kunst,Com experiência,20 ou mais,1,faixa_etaria
+2026,Fundação Francisco Xavier Kunst,Não informado,15 ou menos,13,faixa_etaria
+2026,Fundação Francisco Xavier Kunst,Não informado,16,8,faixa_etaria
+2026,Fundação Francisco Xavier Kunst,Não informado,17,1,faixa_etaria
+2026,Fundação Francisco Xavier Kunst,Não informado,20 ou mais,1,faixa_etaria
+2026,Fundação Francisco Xavier Kunst,Sem experiência,15 ou menos,28,faixa_etaria
+2026,Fundação Francisco Xavier Kunst,Sem experiência,16,22,faixa_etaria
+2026,Fundação Francisco Xavier Kunst,Sem experiência,17,6,faixa_etaria
+2026,Grupo Fleury,Com experiência,15 ou menos,7,faixa_etaria
+2026,Grupo Fleury,Com experiência,16,28,faixa_etaria
+2026,Grupo Fleury,Com experiência,17,23,faixa_etaria
+2026,Grupo Fleury,Com experiência,18,14,faixa_etaria
+2026,Grupo Fleury,Com experiência,19,5,faixa_etaria
+2026,Grupo Fleury,Com experiência,20 ou mais,2,faixa_etaria
+2026,Grupo Fleury,Não informado,15 ou menos,11,faixa_etaria
+2026,Grupo Fleury,Não informado,16,38,faixa_etaria
+2026,Grupo Fleury,Não informado,17,12,faixa_etaria
+2026,Grupo Fleury,Não informado,18,9,faixa_etaria
+2026,Grupo Fleury,Não informado,20 ou mais,2,faixa_etaria
+2026,Grupo Fleury,Sem experiência,15 ou menos,70,faixa_etaria
+2026,Grupo Fleury,Sem experiência,16,55,faixa_etaria
+2026,Grupo Fleury,Sem experiência,17,54,faixa_etaria
+2026,Grupo Fleury,Sem experiência,18,11,faixa_etaria
+2026,Grupo Fleury,Sem experiência,19,5,faixa_etaria
+2026,Grupo Navegantes,Com experiência,16,31,faixa_etaria
+2026,Grupo Navegantes,Com experiência,17,34,faixa_etaria
+2026,Grupo Navegantes,Com experiência,18,21,faixa_etaria
+2026,Grupo Navegantes,Com experiência,19,11,faixa_etaria
+2026,Grupo Navegantes,Com experiência,20 ou mais,5,faixa_etaria
+2026,Grupo Navegantes,Não informado,16,21,faixa_etaria
+2026,Grupo Navegantes,Não informado,17,16,faixa_etaria
+2026,Grupo Navegantes,Não informado,18,9,faixa_etaria
+2026,Grupo Navegantes,Não informado,19,1,faixa_etaria
+2026,Grupo Navegantes,Não informado,20 ou mais,1,faixa_etaria
+2026,Grupo Navegantes,Sem experiência,16,74,faixa_etaria
+2026,Grupo Navegantes,Sem experiência,17,48,faixa_etaria
+2026,Grupo Navegantes,Sem experiência,18,17,faixa_etaria
+2026,Grupo Navegantes,Sem experiência,19,6,faixa_etaria
+2026,Grupo Navegantes,Sem experiência,20 ou mais,1,faixa_etaria
+2026,Grupo Panvel,Com experiência,16,11,faixa_etaria
+2026,Grupo Panvel,Com experiência,17,23,faixa_etaria
+2026,Grupo Panvel,Com experiência,18,9,faixa_etaria
+2026,Grupo Panvel,Com experiência,19,5,faixa_etaria
+2026,Grupo Panvel,Com experiência,20 ou mais,4,faixa_etaria
+2026,Grupo Panvel,Não informado,16,24,faixa_etaria
+2026,Grupo Panvel,Não informado,17,16,faixa_etaria
+2026,Grupo Panvel,Não informado,18,5,faixa_etaria
+2026,Grupo Panvel,Não informado,20 ou mais,2,faixa_etaria
+2026,Grupo Panvel,Sem experiência,16,74,faixa_etaria
+2026,Grupo Panvel,Sem experiência,17,42,faixa_etaria
+2026,Grupo Panvel,Sem experiência,18,9,faixa_etaria
+2026,Grupo Panvel,Sem experiência,19,7,faixa_etaria
+2026,Grupo Panvel,Sem experiência,20 ou mais,3,faixa_etaria
+2026,Hub - Assistente Administrativo,Com experiência,15 ou menos,7,faixa_etaria
+2026,Hub - Assistente Administrativo,Com experiência,16,25,faixa_etaria
+2026,Hub - Assistente Administrativo,Com experiência,17,25,faixa_etaria
+2026,Hub - Assistente Administrativo,Com experiência,18,11,faixa_etaria
+2026,Hub - Assistente Administrativo,Com experiência,19,7,faixa_etaria
+2026,Hub - Assistente Administrativo,Com experiência,20 ou mais,2,faixa_etaria
+2026,Hub - Assistente Administrativo,Não informado,15 ou menos,4,faixa_etaria
+2026,Hub - Assistente Administrativo,Não informado,16,14,faixa_etaria
+2026,Hub - Assistente Administrativo,Não informado,17,7,faixa_etaria
+2026,Hub - Assistente Administrativo,Não informado,18,4,faixa_etaria
+2026,Hub - Assistente Administrativo,Não informado,19,2,faixa_etaria
+2026,Hub - Assistente Administrativo,Sem experiência,15 ou menos,52,faixa_etaria
+2026,Hub - Assistente Administrativo,Sem experiência,16,45,faixa_etaria
+2026,Hub - Assistente Administrativo,Sem experiência,17,27,faixa_etaria
+2026,Hub - Assistente Administrativo,Sem experiência,18,9,faixa_etaria
+2026,Hub - Assistente Administrativo,Sem experiência,19,7,faixa_etaria
+2026,Hub - Assistente Administrativo,Sem experiência,20 ou mais,2,faixa_etaria
+2026,Hub - Serviços de Comércio,Com experiência,15 ou menos,1,faixa_etaria
+2026,Hub - Serviços de Comércio,Com experiência,16,5,faixa_etaria
+2026,Hub - Serviços de Comércio,Com experiência,17,4,faixa_etaria
+2026,Hub - Serviços de Comércio,Com experiência,18,2,faixa_etaria
+2026,Hub - Serviços de Comércio,Com experiência,19,2,faixa_etaria
+2026,Hub - Serviços de Comércio,Não informado,15 ou menos,3,faixa_etaria
+2026,Hub - Serviços de Comércio,Não informado,16,5,faixa_etaria
+2026,Hub - Serviços de Comércio,Não informado,17,1,faixa_etaria
+2026,Hub - Serviços de Comércio,Não informado,18,1,faixa_etaria
+2026,Hub - Serviços de Comércio,Sem experiência,15 ou menos,17,faixa_etaria
+2026,Hub - Serviços de Comércio,Sem experiência,16,13,faixa_etaria
+2026,Hub - Serviços de Comércio,Sem experiência,17,7,faixa_etaria
+2026,Hub - Serviços de Comércio,Sem experiência,18,3,faixa_etaria
+2026,Hub - Serviços de Comércio,Sem experiência,20 ou mais,1,faixa_etaria
+2026,Ilha da Pintada,Com experiência,15 ou menos,7,faixa_etaria
+2026,Ilha da Pintada,Com experiência,16,13,faixa_etaria
+2026,Ilha da Pintada,Com experiência,17,12,faixa_etaria
+2026,Ilha da Pintada,Com experiência,18,3,faixa_etaria
+2026,Ilha da Pintada,Com experiência,19,3,faixa_etaria
+2026,Ilha da Pintada,Não informado,15 ou menos,18,faixa_etaria
+2026,Ilha da Pintada,Não informado,16,6,faixa_etaria
+2026,Ilha da Pintada,Não informado,17,3,faixa_etaria
+2026,Ilha da Pintada,Não informado,18,2,faixa_etaria
+2026,Ilha da Pintada,Sem experiência,15 ou menos,54,faixa_etaria
+2026,Ilha da Pintada,Sem experiência,16,18,faixa_etaria
+2026,Ilha da Pintada,Sem experiência,17,16,faixa_etaria
+2026,Ilha da Pintada,Sem experiência,18,3,faixa_etaria
+2026,Ilha da Pintada,Sem experiência,19,1,faixa_etaria
+2026,InBetta,Com experiência,15 ou menos,4,faixa_etaria
+2026,InBetta,Com experiência,16,15,faixa_etaria
+2026,InBetta,Com experiência,17,11,faixa_etaria
+2026,InBetta,Com experiência,18,5,faixa_etaria
+2026,InBetta,Com experiência,20 ou mais,2,faixa_etaria
+2026,InBetta,Não informado,15 ou menos,12,faixa_etaria
+2026,InBetta,Não informado,16,12,faixa_etaria
+2026,InBetta,Não informado,17,8,faixa_etaria
+2026,InBetta,Não informado,18,1,faixa_etaria
+2026,InBetta,Não informado,20 ou mais,7,faixa_etaria
+2026,InBetta,Sem experiência,15 ou menos,34,faixa_etaria
+2026,InBetta,Sem experiência,16,40,faixa_etaria
+2026,InBetta,Sem experiência,17,17,faixa_etaria
+2026,InBetta,Sem experiência,18,3,faixa_etaria
+2026,InBetta,Sem experiência,19,1,faixa_etaria
+2026,InBetta,Sem experiência,20 ou mais,2,faixa_etaria
+2026,Instituto Horizonte,Com experiência,16,1,faixa_etaria
+2026,Instituto Horizonte,Com experiência,17,4,faixa_etaria
+2026,Instituto Horizonte,Com experiência,18,4,faixa_etaria
+2026,Instituto Horizonte,Com experiência,19,1,faixa_etaria
+2026,Instituto Horizonte,Não informado,15 ou menos,1,faixa_etaria
+2026,Instituto Horizonte,Não informado,16,4,faixa_etaria
+2026,Instituto Horizonte,Não informado,17,4,faixa_etaria
+2026,Instituto Horizonte,Não informado,18,2,faixa_etaria
+2026,Instituto Horizonte,Não informado,20 ou mais,1,faixa_etaria
+2026,Instituto Horizonte,Sem experiência,15 ou menos,9,faixa_etaria
+2026,Instituto Horizonte,Sem experiência,16,24,faixa_etaria
+2026,Instituto Horizonte,Sem experiência,17,17,faixa_etaria
+2026,Instituto Horizonte,Sem experiência,18,5,faixa_etaria
+2026,Instituto Horizonte,Sem experiência,19,1,faixa_etaria
+2026,Instituto Horizonte,Sem experiência,20 ou mais,2,faixa_etaria
+2026,Kaizen,Com experiência,16,2,faixa_etaria
+2026,Kaizen,Com experiência,17,5,faixa_etaria
+2026,Kaizen,Com experiência,18,1,faixa_etaria
+2026,Kaizen,Não informado,16,8,faixa_etaria
+2026,Kaizen,Não informado,17,5,faixa_etaria
+2026,Kaizen,Não informado,18,1,faixa_etaria
+2026,Kaizen,Sem experiência,16,14,faixa_etaria
+2026,Kaizen,Sem experiência,17,8,faixa_etaria
+2026,Kaizen,Sem experiência,18,2,faixa_etaria
+2026,Linck Máquinas,Com experiência,15 ou menos,2,faixa_etaria
+2026,Linck Máquinas,Com experiência,16,5,faixa_etaria
+2026,Linck Máquinas,Com experiência,17,13,faixa_etaria
+2026,Linck Máquinas,Com experiência,18,4,faixa_etaria
+2026,Linck Máquinas,Com experiência,19,2,faixa_etaria
+2026,Linck Máquinas,Não informado,15 ou menos,3,faixa_etaria
+2026,Linck Máquinas,Não informado,16,14,faixa_etaria
+2026,Linck Máquinas,Não informado,17,4,faixa_etaria
+2026,Linck Máquinas,Não informado,19,1,faixa_etaria
+2026,Linck Máquinas,Não informado,20 ou mais,2,faixa_etaria
+2026,Linck Máquinas,Sem experiência,15 ou menos,16,faixa_etaria
+2026,Linck Máquinas,Sem experiência,16,27,faixa_etaria
+2026,Linck Máquinas,Sem experiência,17,11,faixa_etaria
+2026,Linck Máquinas,Sem experiência,18,3,faixa_etaria
+2026,Linck Máquinas,Sem experiência,20 ou mais,1,faixa_etaria
+2026,Midea Carrier,Com experiência,15 ou menos,2,faixa_etaria
+2026,Midea Carrier,Com experiência,16,12,faixa_etaria
+2026,Midea Carrier,Com experiência,17,36,faixa_etaria
+2026,Midea Carrier,Com experiência,18,18,faixa_etaria
+2026,Midea Carrier,Com experiência,19,17,faixa_etaria
+2026,Midea Carrier,Com experiência,20 ou mais,3,faixa_etaria
+2026,Midea Carrier,Não informado,15 ou menos,4,faixa_etaria
+2026,Midea Carrier,Não informado,16,18,faixa_etaria
+2026,Midea Carrier,Não informado,17,16,faixa_etaria
+2026,Midea Carrier,Não informado,18,4,faixa_etaria
+2026,Midea Carrier,Não informado,19,4,faixa_etaria
+2026,Midea Carrier,Não informado,20 ou mais,3,faixa_etaria
+2026,Midea Carrier,Sem experiência,15 ou menos,20,faixa_etaria
+2026,Midea Carrier,Sem experiência,16,41,faixa_etaria
+2026,Midea Carrier,Sem experiência,17,47,faixa_etaria
+2026,Midea Carrier,Sem experiência,18,22,faixa_etaria
+2026,Midea Carrier,Sem experiência,19,10,faixa_etaria
+2026,Midea Carrier,Sem experiência,20 ou mais,3,faixa_etaria
+2026,Paróquia São José,Com experiência,15 ou menos,12,faixa_etaria
+2026,Paróquia São José,Com experiência,16,18,faixa_etaria
+2026,Paróquia São José,Com experiência,17,10,faixa_etaria
+2026,Paróquia São José,Com experiência,18,2,faixa_etaria
+2026,Paróquia São José,Não informado,15 ou menos,12,faixa_etaria
+2026,Paróquia São José,Não informado,16,15,faixa_etaria
+2026,Paróquia São José,Não informado,17,1,faixa_etaria
+2026,Paróquia São José,Não informado,18,2,faixa_etaria
+2026,Paróquia São José,Sem experiência,15 ou menos,67,faixa_etaria
+2026,Paróquia São José,Sem experiência,16,22,faixa_etaria
+2026,Paróquia São José,Sem experiência,17,5,faixa_etaria
+2026,Paróquia São José,Sem experiência,18,1,faixa_etaria
+2026,Procempa,Com experiência,15 ou menos,3,faixa_etaria
+2026,Procempa,Com experiência,16,8,faixa_etaria
+2026,Procempa,Com experiência,17,15,faixa_etaria
+2026,Procempa,Com experiência,18,11,faixa_etaria
+2026,Procempa,Com experiência,19,4,faixa_etaria
+2026,Procempa,Com experiência,20 ou mais,3,faixa_etaria
+2026,Procempa,Não informado,15 ou menos,4,faixa_etaria
+2026,Procempa,Não informado,16,18,faixa_etaria
+2026,Procempa,Não informado,17,7,faixa_etaria
+2026,Procempa,Não informado,18,4,faixa_etaria
+2026,Procempa,Não informado,19,2,faixa_etaria
+2026,Procempa,Não informado,20 ou mais,2,faixa_etaria
+2026,Procempa,Sem experiência,15 ou menos,20,faixa_etaria
+2026,Procempa,Sem experiência,16,64,faixa_etaria
+2026,Procempa,Sem experiência,17,38,faixa_etaria
+2026,Procempa,Sem experiência,18,15,faixa_etaria
+2026,Procempa,Sem experiência,19,1,faixa_etaria
+2026,Procempa,Sem experiência,20 ou mais,2,faixa_etaria
+2026,Soul,Com experiência,15 ou menos,2,faixa_etaria
+2026,Soul,Com experiência,16,15,faixa_etaria
+2026,Soul,Com experiência,17,27,faixa_etaria
+2026,Soul,Com experiência,18,12,faixa_etaria
+2026,Soul,Com experiência,19,5,faixa_etaria
+2026,Soul,Com experiência,20 ou mais,1,faixa_etaria
+2026,Soul,Não informado,15 ou menos,9,faixa_etaria
+2026,Soul,Não informado,16,13,faixa_etaria
+2026,Soul,Não informado,17,7,faixa_etaria
+2026,Soul,Não informado,18,7,faixa_etaria
+2026,Soul,Não informado,19,6,faixa_etaria
+2026,Soul,Não informado,20 ou mais,1,faixa_etaria
+2026,Soul,Sem experiência,15 ou menos,56,faixa_etaria
+2026,Soul,Sem experiência,16,172,faixa_etaria
+2026,Soul,Sem experiência,17,107,faixa_etaria
+2026,Soul,Sem experiência,18,52,faixa_etaria
+2026,Soul,Sem experiência,19,18,faixa_etaria
+2026,Soul,Sem experiência,20 ou mais,3,faixa_etaria
+2026,Sulgás,Com experiência,15 ou menos,4,faixa_etaria
+2026,Sulgás,Com experiência,16,35,faixa_etaria
+2026,Sulgás,Com experiência,17,30,faixa_etaria
+2026,Sulgás,Com experiência,18,11,faixa_etaria
+2026,Sulgás,Com experiência,19,6,faixa_etaria
+2026,Sulgás,Não informado,15 ou menos,1,faixa_etaria
+2026,Sulgás,Não informado,16,32,faixa_etaria
+2026,Sulgás,Não informado,17,14,faixa_etaria
+2026,Sulgás,Não informado,18,8,faixa_etaria
+2026,Sulgás,Sem experiência,15 ou menos,14,faixa_etaria
+2026,Sulgás,Sem experiência,16,98,faixa_etaria
+2026,Sulgás,Sem experiência,17,29,faixa_etaria
+2026,Sulgás,Sem experiência,18,13,faixa_etaria
+2026,Sulgás,Sem experiência,19,5,faixa_etaria
+2026,Sulgás,Sem experiência,20 ou mais,1,faixa_etaria
+2026,Tribunal de Justiça,Com experiência,15 ou menos,2,faixa_etaria
+2026,Tribunal de Justiça,Com experiência,16,49,faixa_etaria
+2026,Tribunal de Justiça,Com experiência,17,65,faixa_etaria
+2026,Tribunal de Justiça,Com experiência,18,38,faixa_etaria
+2026,Tribunal de Justiça,Com experiência,19,15,faixa_etaria
+2026,Tribunal de Justiça,Com experiência,20 ou mais,6,faixa_etaria
+2026,Tribunal de Justiça,Não informado,15 ou menos,7,faixa_etaria
+2026,Tribunal de Justiça,Não informado,16,54,faixa_etaria
+2026,Tribunal de Justiça,Não informado,17,36,faixa_etaria
+2026,Tribunal de Justiça,Não informado,18,19,faixa_etaria
+2026,Tribunal de Justiça,Não informado,19,7,faixa_etaria
+2026,Tribunal de Justiça,Não informado,20 ou mais,4,faixa_etaria
+2026,Tribunal de Justiça,Sem experiência,15 ou menos,33,faixa_etaria
+2026,Tribunal de Justiça,Sem experiência,16,177,faixa_etaria
+2026,Tribunal de Justiça,Sem experiência,17,95,faixa_etaria
+2026,Tribunal de Justiça,Sem experiência,18,24,faixa_etaria
+2026,Tribunal de Justiça,Sem experiência,19,7,faixa_etaria
+2026,Tribunal de Justiça,Sem experiência,20 ou mais,1,faixa_etaria
+2026,Unicred,Com experiência,16,11,faixa_etaria
+2026,Unicred,Com experiência,17,29,faixa_etaria
+2026,Unicred,Com experiência,18,13,faixa_etaria
+2026,Unicred,Com experiência,19,5,faixa_etaria
+2026,Unicred,Com experiência,20 ou mais,1,faixa_etaria
+2026,Unicred,Não informado,16,29,faixa_etaria
+2026,Unicred,Não informado,17,14,faixa_etaria
+2026,Unicred,Não informado,18,4,faixa_etaria
+2026,Unicred,Não informado,19,3,faixa_etaria
+2026,Unicred,Não informado,20 ou mais,2,faixa_etaria
+2026,Unicred,Sem experiência,16,68,faixa_etaria
+2026,Unicred,Sem experiência,17,47,faixa_etaria
+2026,Unicred,Sem experiência,18,20,faixa_etaria
+2026,Unicred,Sem experiência,19,5,faixa_etaria
+2026,Unimed,Com experiência,15 ou menos,3,faixa_etaria
+2026,Unimed,Com experiência,16,21,faixa_etaria
+2026,Unimed,Com experiência,17,26,faixa_etaria
+2026,Unimed,Com experiência,18,7,faixa_etaria
+2026,Unimed,Com experiência,19,8,faixa_etaria
+2026,Unimed,Com experiência,20 ou mais,12,faixa_etaria
+2026,Unimed,Não informado,15 ou menos,8,faixa_etaria
+2026,Unimed,Não informado,16,24,faixa_etaria
+2026,Unimed,Não informado,17,17,faixa_etaria
+2026,Unimed,Não informado,18,12,faixa_etaria
+2026,Unimed,Não informado,19,3,faixa_etaria
+2026,Unimed,Não informado,20 ou mais,13,faixa_etaria
+2026,Unimed,Sem experiência,15 ou menos,44,faixa_etaria
+2026,Unimed,Sem experiência,16,62,faixa_etaria
+2026,Unimed,Sem experiência,17,41,faixa_etaria
+2026,Unimed,Sem experiência,18,20,faixa_etaria
+2026,Unimed,Sem experiência,19,9,faixa_etaria
+2026,Unimed,Sem experiência,20 ou mais,3,faixa_etaria
+2026,Yara,Com experiência,16,2,faixa_etaria
+2026,Yara,Com experiência,17,20,faixa_etaria
+2026,Yara,Com experiência,18,32,faixa_etaria
+2026,Yara,Com experiência,19,31,faixa_etaria
+2026,Yara,Com experiência,20 ou mais,42,faixa_etaria
+2026,Yara,Não informado,16,2,faixa_etaria
+2026,Yara,Não informado,17,5,faixa_etaria
+2026,Yara,Não informado,18,10,faixa_etaria
+2026,Yara,Não informado,19,11,faixa_etaria
+2026,Yara,Não informado,20 ou mais,11,faixa_etaria
+2026,Yara,Sem experiência,16,3,faixa_etaria
+2026,Yara,Sem experiência,17,38,faixa_etaria
+2026,Yara,Sem experiência,18,34,faixa_etaria
+2026,Yara,Sem experiência,19,18,faixa_etaria
+2026,Yara,Sem experiência,20 ou mais,19,faixa_etaria
+2025,Ambientaly,Com experiência,Feminino,26,sexo
+2025,Ambientaly,Com experiência,Masculino,19,sexo
+2025,Ambientaly,Não informado,Feminino,16,sexo
+2025,Ambientaly,Não informado,Masculino,12,sexo
+2025,Ambientaly,Sem experiência,Feminino,107,sexo
+2025,Ambientaly,Sem experiência,Masculino,99,sexo
+2025,Banrisul,Com experiência,Feminino,45,sexo
+2025,Banrisul,Com experiência,Masculino,23,sexo
+2025,Banrisul,Não informado,Feminino,136,sexo
+2025,Banrisul,Não informado,Masculino,55,sexo
+2025,Banrisul,Sem experiência,Feminino,175,sexo
+2025,Banrisul,Sem experiência,Masculino,149,sexo
+2025,CJT ESA,Com experiência,Feminino,27,sexo
+2025,CJT ESA,Com experiência,Masculino,11,sexo
+2025,CJT ESA,Não informado,Feminino,10,sexo
+2025,CJT ESA,Não informado,Masculino,7,sexo
+2025,CJT ESA,Sem experiência,Feminino,68,sexo
+2025,CJT ESA,Sem experiência,Masculino,47,sexo
+2025,CJT TRT4,Com experiência,Feminino,41,sexo
+2025,CJT TRT4,Com experiência,Masculino,11,sexo
+2025,CJT TRT4,Não informado,Feminino,13,sexo
+2025,CJT TRT4,Não informado,Masculino,8,sexo
+2025,CJT TRT4,Sem experiência,Feminino,70,sexo
+2025,CJT TRT4,Sem experiência,Masculino,69,sexo
+2025,Consórcio Cruz Alta,Com experiência,Feminino,9,sexo
+2025,Consórcio Cruz Alta,Com experiência,Masculino,9,sexo
+2025,Consórcio Cruz Alta,Não informado,Feminino,11,sexo
+2025,Consórcio Cruz Alta,Não informado,Masculino,1,sexo
+2025,Consórcio Cruz Alta,Sem experiência,Feminino,54,sexo
+2025,Consórcio Cruz Alta,Sem experiência,Masculino,35,sexo
+2025,Consórcio Tupanciretã,Com experiência,Feminino,5,sexo
+2025,Consórcio Tupanciretã,Com experiência,Masculino,2,sexo
+2025,Consórcio Tupanciretã,Não informado,Feminino,16,sexo
+2025,Consórcio Tupanciretã,Não informado,Masculino,10,sexo
+2025,Consórcio Tupanciretã,Sem experiência,Feminino,23,sexo
+2025,Consórcio Tupanciretã,Sem experiência,Masculino,23,sexo
+2025,Fundação Francisco Xavier Kunst,Com experiência,Feminino,9,sexo
+2025,Fundação Francisco Xavier Kunst,Com experiência,Masculino,3,sexo
+2025,Fundação Francisco Xavier Kunst,Não informado,Feminino,9,sexo
+2025,Fundação Francisco Xavier Kunst,Não informado,Masculino,3,sexo
+2025,Fundação Francisco Xavier Kunst,Sem experiência,Feminino,33,sexo
+2025,Fundação Francisco Xavier Kunst,Sem experiência,Masculino,24,sexo
+2025,Grupo Fleury,Com experiência,Feminino,54,sexo
+2025,Grupo Fleury,Com experiência,Masculino,32,sexo
+2025,Grupo Fleury,Não informado,Feminino,13,sexo
+2025,Grupo Fleury,Não informado,Masculino,10,sexo
+2025,Grupo Fleury,Sem experiência,Feminino,128,sexo
+2025,Grupo Fleury,Sem experiência,Masculino,76,sexo
+2025,Grupo Navegantes,Com experiência,Feminino,19,sexo
+2025,Grupo Navegantes,Com experiência,Masculino,7,sexo
+2025,Grupo Navegantes,Não informado,Feminino,72,sexo
+2025,Grupo Navegantes,Não informado,Masculino,24,sexo
+2025,Grupo Navegantes,Sem experiência,Feminino,83,sexo
+2025,Grupo Navegantes,Sem experiência,Masculino,73,sexo
+2025,Grupo Panvel,Com experiência,Feminino,8,sexo
+2025,Grupo Panvel,Com experiência,Masculino,1,sexo
+2025,Grupo Panvel,Não informado,Feminino,32,sexo
+2025,Grupo Panvel,Não informado,Masculino,23,sexo
+2025,Grupo Panvel,Sem experiência,Feminino,47,sexo
+2025,Grupo Panvel,Sem experiência,Masculino,37,sexo
+2025,Ilha da Pintada,Com experiência,Feminino,34,sexo
+2025,Ilha da Pintada,Com experiência,Masculino,27,sexo
+2025,Ilha da Pintada,Não informado,Feminino,54,sexo
+2025,Ilha da Pintada,Não informado,Masculino,32,sexo
+2025,Ilha da Pintada,Sem experiência,Feminino,132,sexo
+2025,Ilha da Pintada,Sem experiência,Masculino,104,sexo
+2025,InBetta,Com experiência,Feminino,19,sexo
+2025,InBetta,Com experiência,Masculino,7,sexo
+2025,InBetta,Não informado,Feminino,12,sexo
+2025,InBetta,Não informado,Masculino,13,sexo
+2025,InBetta,Sem experiência,Feminino,69,sexo
+2025,InBetta,Sem experiência,Masculino,55,sexo
+2025,Instituto Lojas Renner,Com experiência,Feminino,63,sexo
+2025,Instituto Lojas Renner,Com experiência,Masculino,27,sexo
+2025,Instituto Lojas Renner,Não informado,Feminino,34,sexo
+2025,Instituto Lojas Renner,Não informado,Masculino,7,sexo
+2025,Instituto Lojas Renner,Sem experiência,Feminino,177,sexo
+2025,Instituto Lojas Renner,Sem experiência,Masculino,111,sexo
+2025,Kaizen,Com experiência,Feminino,13,sexo
+2025,Kaizen,Com experiência,Masculino,7,sexo
+2025,Kaizen,Não informado,Feminino,4,sexo
+2025,Kaizen,Não informado,Masculino,4,sexo
+2025,Kaizen,Sem experiência,Feminino,19,sexo
+2025,Kaizen,Sem experiência,Masculino,17,sexo
+2025,Linck Máquinas,Com experiência,Feminino,5,sexo
+2025,Linck Máquinas,Com experiência,Masculino,4,sexo
+2025,Linck Máquinas,Não informado,Feminino,29,sexo
+2025,Linck Máquinas,Não informado,Masculino,19,sexo
+2025,Linck Máquinas,Sem experiência,Feminino,44,sexo
+2025,Linck Máquinas,Sem experiência,Masculino,32,sexo
+2025,Midea Carrier,Com experiência,Feminino,55,sexo
+2025,Midea Carrier,Com experiência,Masculino,34,sexo
+2025,Midea Carrier,Não informado,Feminino,14,sexo
+2025,Midea Carrier,Não informado,Masculino,14,sexo
+2025,Midea Carrier,Sem experiência,Feminino,100,sexo
+2025,Midea Carrier,Sem experiência,Masculino,76,sexo
+2025,Paróquia São José,Com experiência,Feminino,40,sexo
+2025,Paróquia São José,Com experiência,Masculino,16,sexo
+2025,Paróquia São José,Não informado,Feminino,19,sexo
+2025,Paróquia São José,Não informado,Masculino,5,sexo
+2025,Paróquia São José,Sem experiência,Feminino,58,sexo
+2025,Paróquia São José,Sem experiência,Masculino,52,sexo
+2025,Procempa,Com experiência,Feminino,33,sexo
+2025,Procempa,Com experiência,Masculino,24,sexo
+2025,Procempa,Não informado,Feminino,57,sexo
+2025,Procempa,Não informado,Masculino,32,sexo
+2025,Procempa,Sem experiência,Feminino,138,sexo
+2025,Procempa,Sem experiência,Masculino,104,sexo
+2025,Refinaria de Petróleo,Com experiência,Feminino,66,sexo
+2025,Refinaria de Petróleo,Com experiência,Masculino,48,sexo
+2025,Refinaria de Petróleo,Não informado,Feminino,13,sexo
+2025,Refinaria de Petróleo,Não informado,Masculino,15,sexo
+2025,Refinaria de Petróleo,Sem experiência,Feminino,64,sexo
+2025,Refinaria de Petróleo,Sem experiência,Masculino,69,sexo
+2025,Santa Teresinha,Com experiência,Feminino,5,sexo
+2025,Santa Teresinha,Com experiência,Masculino,2,sexo
+2025,Santa Teresinha,Não informado,Feminino,18,sexo
+2025,Santa Teresinha,Não informado,Masculino,5,sexo
+2025,Santa Teresinha,Sem experiência,Feminino,19,sexo
+2025,Santa Teresinha,Sem experiência,Masculino,20,sexo
+2025,Soul,Com experiência,Feminino,36,sexo
+2025,Soul,Com experiência,Masculino,21,sexo
+2025,Soul,Não informado,Feminino,27,sexo
+2025,Soul,Não informado,Masculino,13,sexo
+2025,Soul,Sem experiência,Feminino,261,sexo
+2025,Soul,Sem experiência,Masculino,187,sexo
+2025,Sulgás,Com experiência,Feminino,24,sexo
+2025,Sulgás,Com experiência,Masculino,8,sexo
+2025,Sulgás,Não informado,Feminino,10,sexo
+2025,Sulgás,Não informado,Masculino,10,sexo
+2025,Sulgás,Sem experiência,Feminino,72,sexo
+2025,Sulgás,Sem experiência,Masculino,85,sexo
+2025,Tribunal de Justiça,Com experiência,Feminino,21,sexo
+2025,Tribunal de Justiça,Com experiência,Masculino,6,sexo
+2025,Tribunal de Justiça,Não informado,Feminino,20,sexo
+2025,Tribunal de Justiça,Não informado,Masculino,10,sexo
+2025,Tribunal de Justiça,Sem experiência,Feminino,107,sexo
+2025,Tribunal de Justiça,Sem experiência,Masculino,89,sexo
+2025,Unicred,Com experiência,Feminino,3,sexo
+2025,Unicred,Com experiência,Masculino,7,sexo
+2025,Unicred,Não informado,Feminino,23,sexo
+2025,Unicred,Não informado,Masculino,11,sexo
+2025,Unicred,Sem experiência,Feminino,39,sexo
+2025,Unicred,Sem experiência,Masculino,24,sexo
+2025,Unimed,Com experiência,Feminino,79,sexo
+2025,Unimed,Com experiência,Masculino,33,sexo
+2025,Unimed,Não informado,Feminino,38,sexo
+2025,Unimed,Não informado,Masculino,21,sexo
+2025,Unimed,Sem experiência,Feminino,146,sexo
+2025,Unimed,Sem experiência,Masculino,111,sexo
+2025,Yara,Com experiência,Feminino,102,sexo
+2025,Yara,Com experiência,Masculino,64,sexo
+2025,Yara,Não informado,Feminino,31,sexo
+2025,Yara,Não informado,Masculino,20,sexo
+2025,Yara,Sem experiência,Feminino,109,sexo
+2025,Yara,Sem experiência,Masculino,110,sexo
+2026,Ambientaly,Com experiência,Feminino,9,sexo
+2026,Ambientaly,Com experiência,Masculino,6,sexo
+2026,Ambientaly,Não informado,Feminino,17,sexo
+2026,Ambientaly,Não informado,Masculino,14,sexo
+2026,Ambientaly,Sem experiência,Feminino,58,sexo
+2026,Ambientaly,Sem experiência,Masculino,49,sexo
+2026,Banrisul,Com experiência,Feminino,96,sexo
+2026,Banrisul,Com experiência,Masculino,27,sexo
+2026,Banrisul,Não informado,Feminino,50,sexo
+2026,Banrisul,Não informado,Masculino,30,sexo
+2026,Banrisul,Sem experiência,Feminino,122,sexo
+2026,Banrisul,Sem experiência,Masculino,86,sexo
+2026,CJT ESA,Com experiência,Feminino,36,sexo
+2026,CJT ESA,Com experiência,Masculino,14,sexo
+2026,CJT ESA,Não informado,Feminino,21,sexo
+2026,CJT ESA,Não informado,Masculino,13,sexo
+2026,CJT ESA,Sem experiência,Feminino,51,sexo
+2026,CJT ESA,Sem experiência,Masculino,54,sexo
+2026,CJT TRT4,Com experiência,Feminino,60,sexo
+2026,CJT TRT4,Com experiência,Masculino,28,sexo
+2026,CJT TRT4,Não informado,Feminino,31,sexo
+2026,CJT TRT4,Não informado,Masculino,20,sexo
+2026,CJT TRT4,Sem experiência,Feminino,95,sexo
+2026,CJT TRT4,Sem experiência,Masculino,77,sexo
+2026,Consórcio Cruz Alta,Com experiência,Feminino,9,sexo
+2026,Consórcio Cruz Alta,Com experiência,Masculino,8,sexo
+2026,Consórcio Cruz Alta,Não informado,Feminino,22,sexo
+2026,Consórcio Cruz Alta,Não informado,Masculino,9,sexo
+2026,Consórcio Cruz Alta,Sem experiência,Feminino,51,sexo
+2026,Consórcio Cruz Alta,Sem experiência,Masculino,34,sexo
+2026,Consórcio Tupanciretã,Com experiência,Feminino,14,sexo
+2026,Consórcio Tupanciretã,Com experiência,Masculino,6,sexo
+2026,Consórcio Tupanciretã,Não informado,Feminino,16,sexo
+2026,Consórcio Tupanciretã,Não informado,Masculino,10,sexo
+2026,Consórcio Tupanciretã,Sem experiência,Feminino,29,sexo
+2026,Consórcio Tupanciretã,Sem experiência,Masculino,34,sexo
+2026,Fundação Francisco Xavier Kunst,Com experiência,Feminino,18,sexo
+2026,Fundação Francisco Xavier Kunst,Com experiência,Masculino,9,sexo
+2026,Fundação Francisco Xavier Kunst,Não informado,Feminino,15,sexo
+2026,Fundação Francisco Xavier Kunst,Não informado,Masculino,8,sexo
+2026,Fundação Francisco Xavier Kunst,Sem experiência,Feminino,31,sexo
+2026,Fundação Francisco Xavier Kunst,Sem experiência,Masculino,25,sexo
+2026,Grupo Fleury,Com experiência,Feminino,50,sexo
+2026,Grupo Fleury,Com experiência,Masculino,29,sexo
+2026,Grupo Fleury,Não informado,Feminino,47,sexo
+2026,Grupo Fleury,Não informado,Masculino,25,sexo
+2026,Grupo Fleury,Sem experiência,Feminino,123,sexo
+2026,Grupo Fleury,Sem experiência,Masculino,72,sexo
+2026,Grupo Navegantes,Com experiência,Feminino,71,sexo
+2026,Grupo Navegantes,Com experiência,Masculino,31,sexo
+2026,Grupo Navegantes,Não informado,Feminino,31,sexo
+2026,Grupo Navegantes,Não informado,Masculino,17,sexo
+2026,Grupo Navegantes,Sem experiência,Feminino,81,sexo
+2026,Grupo Navegantes,Sem experiência,Masculino,65,sexo
+2026,Grupo Panvel,Com experiência,Feminino,36,sexo
+2026,Grupo Panvel,Com experiência,Masculino,16,sexo
+2026,Grupo Panvel,Não informado,Feminino,26,sexo
+2026,Grupo Panvel,Não informado,Masculino,21,sexo
+2026,Grupo Panvel,Sem experiência,Feminino,76,sexo
+2026,Grupo Panvel,Sem experiência,Masculino,59,sexo
+2026,Hub - Assistente Administrativo,Com experiência,Feminino,52,sexo
+2026,Hub - Assistente Administrativo,Com experiência,Masculino,25,sexo
+2026,Hub - Assistente Administrativo,Não informado,Feminino,18,sexo
+2026,Hub - Assistente Administrativo,Não informado,Masculino,13,sexo
+2026,Hub - Assistente Administrativo,Sem experiência,Feminino,87,sexo
+2026,Hub - Assistente Administrativo,Sem experiência,Masculino,55,sexo
+2026,Hub - Serviços de Comércio,Com experiência,Feminino,8,sexo
+2026,Hub - Serviços de Comércio,Com experiência,Masculino,6,sexo
+2026,Hub - Serviços de Comércio,Não informado,Feminino,8,sexo
+2026,Hub - Serviços de Comércio,Não informado,Masculino,2,sexo
+2026,Hub - Serviços de Comércio,Sem experiência,Feminino,20,sexo
+2026,Hub - Serviços de Comércio,Sem experiência,Masculino,21,sexo
+2026,Ilha da Pintada,Com experiência,Feminino,27,sexo
+2026,Ilha da Pintada,Com experiência,Masculino,11,sexo
+2026,Ilha da Pintada,Não informado,Feminino,16,sexo
+2026,Ilha da Pintada,Não informado,Masculino,13,sexo
+2026,Ilha da Pintada,Sem experiência,Feminino,57,sexo
+2026,Ilha da Pintada,Sem experiência,Masculino,35,sexo
+2026,InBetta,Com experiência,Feminino,20,sexo
+2026,InBetta,Com experiência,Masculino,17,sexo
+2026,InBetta,Não informado,Feminino,21,sexo
+2026,InBetta,Não informado,Masculino,19,sexo
+2026,InBetta,Sem experiência,Feminino,47,sexo
+2026,InBetta,Sem experiência,Masculino,50,sexo
+2026,Instituto Horizonte,Com experiência,Feminino,6,sexo
+2026,Instituto Horizonte,Com experiência,Masculino,4,sexo
+2026,Instituto Horizonte,Não informado,Feminino,5,sexo
+2026,Instituto Horizonte,Não informado,Masculino,7,sexo
+2026,Instituto Horizonte,Sem experiência,Feminino,27,sexo
+2026,Instituto Horizonte,Sem experiência,Masculino,31,sexo
+2026,Kaizen,Com experiência,Feminino,7,sexo
+2026,Kaizen,Com experiência,Masculino,1,sexo
+2026,Kaizen,Não informado,Feminino,4,sexo
+2026,Kaizen,Não informado,Masculino,10,sexo
+2026,Kaizen,Sem experiência,Feminino,12,sexo
+2026,Kaizen,Sem experiência,Masculino,12,sexo
+2026,Linck Máquinas,Com experiência,Feminino,15,sexo
+2026,Linck Máquinas,Com experiência,Masculino,11,sexo
+2026,Linck Máquinas,Não informado,Feminino,12,sexo
+2026,Linck Máquinas,Não informado,Masculino,12,sexo
+2026,Linck Máquinas,Sem experiência,Feminino,27,sexo
+2026,Linck Máquinas,Sem experiência,Masculino,31,sexo
+2026,Midea Carrier,Com experiência,Feminino,52,sexo
+2026,Midea Carrier,Com experiência,Masculino,36,sexo
+2026,Midea Carrier,Não informado,Feminino,28,sexo
+2026,Midea Carrier,Não informado,Masculino,21,sexo
+2026,Midea Carrier,Sem experiência,Feminino,74,sexo
+2026,Midea Carrier,Sem experiência,Masculino,69,sexo
+2026,Paróquia São José,Com experiência,Feminino,29,sexo
+2026,Paróquia São José,Com experiência,Masculino,13,sexo
+2026,Paróquia São José,Não informado,Feminino,20,sexo
+2026,Paróquia São José,Não informado,Masculino,10,sexo
+2026,Paróquia São José,Sem experiência,Feminino,48,sexo
+2026,Paróquia São José,Sem experiência,Masculino,47,sexo
+2026,Procempa,Com experiência,Feminino,22,sexo
+2026,Procempa,Com experiência,Masculino,22,sexo
+2026,Procempa,Não informado,Feminino,21,sexo
+2026,Procempa,Não informado,Masculino,16,sexo
+2026,Procempa,Sem experiência,Feminino,78,sexo
+2026,Procempa,Sem experiência,Masculino,62,sexo
+2026,Soul,Com experiência,Feminino,39,sexo
+2026,Soul,Com experiência,Masculino,23,sexo
+2026,Soul,Não informado,Feminino,24,sexo
+2026,Soul,Não informado,Masculino,19,sexo
+2026,Soul,Sem experiência,Feminino,221,sexo
+2026,Soul,Sem experiência,Masculino,187,sexo
+2026,Sulgás,Com experiência,Feminino,53,sexo
+2026,Sulgás,Com experiência,Masculino,33,sexo
+2026,Sulgás,Não informado,Feminino,28,sexo
+2026,Sulgás,Não informado,Masculino,27,sexo
+2026,Sulgás,Sem experiência,Feminino,80,sexo
+2026,Sulgás,Sem experiência,Masculino,80,sexo
+2026,Tribunal de Justiça,Com experiência,Feminino,110,sexo
+2026,Tribunal de Justiça,Com experiência,Masculino,65,sexo
+2026,Tribunal de Justiça,Não informado,Feminino,86,sexo
+2026,Tribunal de Justiça,Não informado,Masculino,41,sexo
+2026,Tribunal de Justiça,Sem experiência,Feminino,197,sexo
+2026,Tribunal de Justiça,Sem experiência,Masculino,140,sexo
+2026,Unicred,Com experiência,Feminino,38,sexo
+2026,Unicred,Com experiência,Masculino,21,sexo
+2026,Unicred,Não informado,Feminino,37,sexo
+2026,Unicred,Não informado,Masculino,15,sexo
+2026,Unicred,Sem experiência,Feminino,78,sexo
+2026,Unicred,Sem experiência,Masculino,62,sexo
+2026,Unimed,Com experiência,Feminino,55,sexo
+2026,Unimed,Com experiência,Masculino,22,sexo
+2026,Unimed,Não informado,Feminino,60,sexo
+2026,Unimed,Não informado,Masculino,17,sexo
+2026,Unimed,Sem experiência,Feminino,106,sexo
+2026,Unimed,Sem experiência,Masculino,73,sexo
+2026,Yara,Com experiência,Feminino,85,sexo
+2026,Yara,Com experiência,Masculino,42,sexo
+2026,Yara,Não informado,Feminino,25,sexo
+2026,Yara,Não informado,Masculino,14,sexo
+2026,Yara,Sem experiência,Feminino,57,sexo
+2026,Yara,Sem experiência,Masculino,55,sexo
+2025,Ambientaly,Com experiência,1/2 a 1 SM,8,faixa_renda
+2025,Ambientaly,Com experiência,1/4 a 1/2 SM,21,faixa_renda
+2025,Ambientaly,Com experiência,Até 1/4 SM,14,faixa_renda
+2025,Ambientaly,Sem experiência,1/2 a 1 SM,28,faixa_renda
+2025,Ambientaly,Sem experiência,1/4 a 1/2 SM,78,faixa_renda
+2025,Ambientaly,Sem experiência,Até 1/4 SM,92,faixa_renda
+2025,Ambientaly,Sem experiência,Mais de 1 SM,3,faixa_renda
+2025,Banrisul,Com experiência,1/2 a 1 SM,10,faixa_renda
+2025,Banrisul,Com experiência,1/4 a 1/2 SM,23,faixa_renda
+2025,Banrisul,Com experiência,Até 1/4 SM,33,faixa_renda
+2025,Banrisul,Com experiência,Mais de 1 SM,2,faixa_renda
+2025,Banrisul,Não informado,1/2 a 1 SM,2,faixa_renda
+2025,Banrisul,Não informado,1/4 a 1/2 SM,2,faixa_renda
+2025,Banrisul,Não informado,Até 1/4 SM,7,faixa_renda
+2025,Banrisul,Sem experiência,1/2 a 1 SM,39,faixa_renda
+2025,Banrisul,Sem experiência,1/4 a 1/2 SM,111,faixa_renda
+2025,Banrisul,Sem experiência,Até 1/4 SM,165,faixa_renda
+2025,Banrisul,Sem experiência,Mais de 1 SM,4,faixa_renda
+2025,CJT ESA,Com experiência,1/2 a 1 SM,6,faixa_renda
+2025,CJT ESA,Com experiência,1/4 a 1/2 SM,16,faixa_renda
+2025,CJT ESA,Com experiência,Até 1/4 SM,14,faixa_renda
+2025,CJT ESA,Com experiência,Mais de 1 SM,1,faixa_renda
+2025,CJT ESA,Sem experiência,1/2 a 1 SM,14,faixa_renda
+2025,CJT ESA,Sem experiência,1/4 a 1/2 SM,36,faixa_renda
+2025,CJT ESA,Sem experiência,Até 1/4 SM,61,faixa_renda
+2025,CJT ESA,Sem experiência,Mais de 1 SM,2,faixa_renda
+2025,CJT TRT4,Com experiência,1/2 a 1 SM,8,faixa_renda
+2025,CJT TRT4,Com experiência,1/4 a 1/2 SM,22,faixa_renda
+2025,CJT TRT4,Com experiência,Até 1/4 SM,20,faixa_renda
+2025,CJT TRT4,Com experiência,Mais de 1 SM,1,faixa_renda
+2025,CJT TRT4,Sem experiência,1/2 a 1 SM,26,faixa_renda
+2025,CJT TRT4,Sem experiência,1/4 a 1/2 SM,48,faixa_renda
+2025,CJT TRT4,Sem experiência,Até 1/4 SM,57,faixa_renda
+2025,CJT TRT4,Sem experiência,Mais de 1 SM,7,faixa_renda
+2025,Consórcio Cruz Alta,Com experiência,1/2 a 1 SM,4,faixa_renda
+2025,Consórcio Cruz Alta,Com experiência,1/4 a 1/2 SM,8,faixa_renda
+2025,Consórcio Cruz Alta,Com experiência,Até 1/4 SM,5,faixa_renda
+2025,Consórcio Cruz Alta,Não informado,1/4 a 1/2 SM,1,faixa_renda
+2025,Consórcio Cruz Alta,Sem experiência,1/2 a 1 SM,11,faixa_renda
+2025,Consórcio Cruz Alta,Sem experiência,1/4 a 1/2 SM,24,faixa_renda
+2025,Consórcio Cruz Alta,Sem experiência,Até 1/4 SM,48,faixa_renda
+2025,Consórcio Cruz Alta,Sem experiência,Mais de 1 SM,1,faixa_renda
+2025,Consórcio Tupanciretã,Com experiência,1/4 a 1/2 SM,4,faixa_renda
+2025,Consórcio Tupanciretã,Com experiência,Até 1/4 SM,3,faixa_renda
+2025,Consórcio Tupanciretã,Sem experiência,1/2 a 1 SM,5,faixa_renda
+2025,Consórcio Tupanciretã,Sem experiência,1/4 a 1/2 SM,15,faixa_renda
+2025,Consórcio Tupanciretã,Sem experiência,Até 1/4 SM,24,faixa_renda
+2025,Consórcio Tupanciretã,Sem experiência,Mais de 1 SM,2,faixa_renda
+2025,Fundação Francisco Xavier Kunst,Com experiência,1/2 a 1 SM,3,faixa_renda
+2025,Fundação Francisco Xavier Kunst,Com experiência,1/4 a 1/2 SM,5,faixa_renda
+2025,Fundação Francisco Xavier Kunst,Com experiência,Até 1/4 SM,3,faixa_renda
+2025,Fundação Francisco Xavier Kunst,Com experiência,Mais de 1 SM,1,faixa_renda
+2025,Fundação Francisco Xavier Kunst,Sem experiência,1/2 a 1 SM,19,faixa_renda
+2025,Fundação Francisco Xavier Kunst,Sem experiência,1/4 a 1/2 SM,17,faixa_renda
+2025,Fundação Francisco Xavier Kunst,Sem experiência,Até 1/4 SM,14,faixa_renda
+2025,Fundação Francisco Xavier Kunst,Sem experiência,Mais de 1 SM,4,faixa_renda
+2025,Grupo Fleury,Com experiência,1/2 a 1 SM,7,faixa_renda
+2025,Grupo Fleury,Com experiência,1/4 a 1/2 SM,41,faixa_renda
+2025,Grupo Fleury,Com experiência,Até 1/4 SM,35,faixa_renda
+2025,Grupo Fleury,Com experiência,Mais de 1 SM,2,faixa_renda
+2025,Grupo Fleury,Sem experiência,1/2 a 1 SM,25,faixa_renda
+2025,Grupo Fleury,Sem experiência,1/4 a 1/2 SM,70,faixa_renda
+2025,Grupo Fleury,Sem experiência,Até 1/4 SM,96,faixa_renda
+2025,Grupo Fleury,Sem experiência,Mais de 1 SM,11,faixa_renda
+2025,Grupo Navegantes,Com experiência,1/2 a 1 SM,1,faixa_renda
+2025,Grupo Navegantes,Com experiência,1/4 a 1/2 SM,12,faixa_renda
+2025,Grupo Navegantes,Com experiência,Até 1/4 SM,11,faixa_renda
+2025,Grupo Navegantes,Com experiência,Mais de 1 SM,2,faixa_renda
+2025,Grupo Navegantes,Não informado,1/2 a 1 SM,1,faixa_renda
+2025,Grupo Navegantes,Não informado,1/4 a 1/2 SM,1,faixa_renda
+2025,Grupo Navegantes,Sem experiência,1/2 a 1 SM,10,faixa_renda
+2025,Grupo Navegantes,Sem experiência,1/4 a 1/2 SM,55,faixa_renda
+2025,Grupo Navegantes,Sem experiência,Até 1/4 SM,86,faixa_renda
+2025,Grupo Navegantes,Sem experiência,Mais de 1 SM,4,faixa_renda
+2025,Grupo Panvel,Com experiência,1/2 a 1 SM,2,faixa_renda
+2025,Grupo Panvel,Com experiência,1/4 a 1/2 SM,4,faixa_renda
+2025,Grupo Panvel,Com experiência,Até 1/4 SM,3,faixa_renda
+2025,Grupo Panvel,Não informado,1/2 a 1 SM,2,faixa_renda
+2025,Grupo Panvel,Não informado,Até 1/4 SM,2,faixa_renda
+2025,Grupo Panvel,Sem experiência,1/2 a 1 SM,17,faixa_renda
+2025,Grupo Panvel,Sem experiência,1/4 a 1/2 SM,36,faixa_renda
+2025,Grupo Panvel,Sem experiência,Até 1/4 SM,28,faixa_renda
+2025,Grupo Panvel,Sem experiência,Mais de 1 SM,2,faixa_renda
+2025,Ilha da Pintada,Com experiência,1/2 a 1 SM,6,faixa_renda
+2025,Ilha da Pintada,Com experiência,1/4 a 1/2 SM,23,faixa_renda
+2025,Ilha da Pintada,Com experiência,Até 1/4 SM,30,faixa_renda
+2025,Ilha da Pintada,Com experiência,Mais de 1 SM,2,faixa_renda
+2025,Ilha da Pintada,Não informado,1/4 a 1/2 SM,1,faixa_renda
+2025,Ilha da Pintada,Não informado,Até 1/4 SM,1,faixa_renda
+2025,Ilha da Pintada,Sem experiência,1/2 a 1 SM,22,faixa_renda
+2025,Ilha da Pintada,Sem experiência,1/4 a 1/2 SM,79,faixa_renda
+2025,Ilha da Pintada,Sem experiência,Até 1/4 SM,124,faixa_renda
+2025,Ilha da Pintada,Sem experiência,Mais de 1 SM,7,faixa_renda
+2025,InBetta,Com experiência,1/2 a 1 SM,5,faixa_renda
+2025,InBetta,Com experiência,1/4 a 1/2 SM,10,faixa_renda
+2025,InBetta,Com experiência,Até 1/4 SM,8,faixa_renda
+2025,InBetta,Com experiência,Mais de 1 SM,3,faixa_renda
+2025,InBetta,Sem experiência,1/2 a 1 SM,24,faixa_renda
+2025,InBetta,Sem experiência,1/4 a 1/2 SM,36,faixa_renda
+2025,InBetta,Sem experiência,Até 1/4 SM,57,faixa_renda
+2025,InBetta,Sem experiência,Mais de 1 SM,7,faixa_renda
+2025,Instituto Lojas Renner,Com experiência,1/2 a 1 SM,7,faixa_renda
+2025,Instituto Lojas Renner,Com experiência,1/4 a 1/2 SM,42,faixa_renda
+2025,Instituto Lojas Renner,Com experiência,Até 1/4 SM,40,faixa_renda
+2025,Instituto Lojas Renner,Sem experiência,1/2 a 1 SM,24,faixa_renda
+2025,Instituto Lojas Renner,Sem experiência,1/4 a 1/2 SM,101,faixa_renda
+2025,Instituto Lojas Renner,Sem experiência,Até 1/4 SM,151,faixa_renda
+2025,Instituto Lojas Renner,Sem experiência,Mais de 1 SM,8,faixa_renda
+2025,Kaizen,Com experiência,1/2 a 1 SM,1,faixa_renda
+2025,Kaizen,Com experiência,1/4 a 1/2 SM,8,faixa_renda
+2025,Kaizen,Com experiência,Até 1/4 SM,10,faixa_renda
+2025,Kaizen,Sem experiência,1/2 a 1 SM,5,faixa_renda
+2025,Kaizen,Sem experiência,1/4 a 1/2 SM,11,faixa_renda
+2025,Kaizen,Sem experiência,Até 1/4 SM,18,faixa_renda
+2025,Kaizen,Sem experiência,Mais de 1 SM,1,faixa_renda
+2025,Linck Máquinas,Com experiência,1/2 a 1 SM,1,faixa_renda
+2025,Linck Máquinas,Com experiência,1/4 a 1/2 SM,1,faixa_renda
+2025,Linck Máquinas,Com experiência,Até 1/4 SM,6,faixa_renda
+2025,Linck Máquinas,Não informado,1/2 a 1 SM,1,faixa_renda
+2025,Linck Máquinas,Não informado,1/4 a 1/2 SM,2,faixa_renda
+2025,Linck Máquinas,Não informado,Até 1/4 SM,3,faixa_renda
+2025,Linck Máquinas,Sem experiência,1/2 a 1 SM,8,faixa_renda
+2025,Linck Máquinas,Sem experiência,1/4 a 1/2 SM,30,faixa_renda
+2025,Linck Máquinas,Sem experiência,Até 1/4 SM,35,faixa_renda
+2025,Linck Máquinas,Sem experiência,Mais de 1 SM,2,faixa_renda
+2025,Midea Carrier,Com experiência,1/2 a 1 SM,13,faixa_renda
+2025,Midea Carrier,Com experiência,1/4 a 1/2 SM,38,faixa_renda
+2025,Midea Carrier,Com experiência,Até 1/4 SM,33,faixa_renda
+2025,Midea Carrier,Com experiência,Mais de 1 SM,2,faixa_renda
+2025,Midea Carrier,Sem experiência,1/2 a 1 SM,24,faixa_renda
+2025,Midea Carrier,Sem experiência,1/4 a 1/2 SM,69,faixa_renda
+2025,Midea Carrier,Sem experiência,Até 1/4 SM,75,faixa_renda
+2025,Midea Carrier,Sem experiência,Mais de 1 SM,4,faixa_renda
+2025,Paróquia São José,Com experiência,1/2 a 1 SM,13,faixa_renda
+2025,Paróquia São José,Com experiência,1/4 a 1/2 SM,23,faixa_renda
+2025,Paróquia São José,Com experiência,Até 1/4 SM,13,faixa_renda
+2025,Paróquia São José,Sem experiência,1/2 a 1 SM,20,faixa_renda
+2025,Paróquia São José,Sem experiência,1/4 a 1/2 SM,33,faixa_renda
+2025,Paróquia São José,Sem experiência,Até 1/4 SM,26,faixa_renda
+2025,Paróquia São José,Sem experiência,Mais de 1 SM,3,faixa_renda
+2025,Procempa,Com experiência,1/2 a 1 SM,5,faixa_renda
+2025,Procempa,Com experiência,1/4 a 1/2 SM,32,faixa_renda
+2025,Procempa,Com experiência,Até 1/4 SM,18,faixa_renda
+2025,Procempa,Não informado,1/4 a 1/2 SM,2,faixa_renda
+2025,Procempa,Não informado,Até 1/4 SM,2,faixa_renda
+2025,Procempa,Sem experiência,1/2 a 1 SM,29,faixa_renda
+2025,Procempa,Sem experiência,1/4 a 1/2 SM,86,faixa_renda
+2025,Procempa,Sem experiência,Até 1/4 SM,123,faixa_renda
+2025,Procempa,Sem experiência,Mais de 1 SM,3,faixa_renda
+2025,Refinaria de Petróleo,Com experiência,1/2 a 1 SM,22,faixa_renda
+2025,Refinaria de Petróleo,Com experiência,1/4 a 1/2 SM,41,faixa_renda
+2025,Refinaria de Petróleo,Com experiência,Até 1/4 SM,44,faixa_renda
+2025,Refinaria de Petróleo,Com experiência,Mais de 1 SM,6,faixa_renda
+2025,Refinaria de Petróleo,Sem experiência,1/2 a 1 SM,12,faixa_renda
+2025,Refinaria de Petróleo,Sem experiência,1/4 a 1/2 SM,42,faixa_renda
+2025,Refinaria de Petróleo,Sem experiência,Até 1/4 SM,70,faixa_renda
+2025,Refinaria de Petróleo,Sem experiência,Mais de 1 SM,6,faixa_renda
+2025,Santa Teresinha,Com experiência,1/2 a 1 SM,1,faixa_renda
+2025,Santa Teresinha,Com experiência,1/4 a 1/2 SM,3,faixa_renda
+2025,Santa Teresinha,Com experiência,Até 1/4 SM,3,faixa_renda
+2025,Santa Teresinha,Não informado,1/2 a 1 SM,1,faixa_renda
+2025,Santa Teresinha,Não informado,1/4 a 1/2 SM,1,faixa_renda
+2025,Santa Teresinha,Não informado,Até 1/4 SM,2,faixa_renda
+2025,Santa Teresinha,Sem experiência,1/2 a 1 SM,5,faixa_renda
+2025,Santa Teresinha,Sem experiência,1/4 a 1/2 SM,16,faixa_renda
+2025,Santa Teresinha,Sem experiência,Até 1/4 SM,17,faixa_renda
+2025,Soul,Com experiência,1/2 a 1 SM,4,faixa_renda
+2025,Soul,Com experiência,1/4 a 1/2 SM,18,faixa_renda
+2025,Soul,Com experiência,Até 1/4 SM,32,faixa_renda
+2025,Soul,Com experiência,Mais de 1 SM,3,faixa_renda
+2025,Soul,Sem experiência,1/2 a 1 SM,42,faixa_renda
+2025,Soul,Sem experiência,1/4 a 1/2 SM,177,faixa_renda
+2025,Soul,Sem experiência,Até 1/4 SM,208,faixa_renda
+2025,Soul,Sem experiência,Mais de 1 SM,9,faixa_renda
+2025,Sulgás,Com experiência,1/2 a 1 SM,2,faixa_renda
+2025,Sulgás,Com experiência,1/4 a 1/2 SM,9,faixa_renda
+2025,Sulgás,Com experiência,Até 1/4 SM,14,faixa_renda
+2025,Sulgás,Sem experiência,1/2 a 1 SM,20,faixa_renda
+2025,Sulgás,Sem experiência,1/4 a 1/2 SM,53,faixa_renda
+2025,Sulgás,Sem experiência,Até 1/4 SM,54,faixa_renda
+2025,Sulgás,Sem experiência,Mais de 1 SM,3,faixa_renda
+2025,Tribunal de Justiça,Com experiência,1/2 a 1 SM,2,faixa_renda
+2025,Tribunal de Justiça,Com experiência,1/4 a 1/2 SM,11,faixa_renda
+2025,Tribunal de Justiça,Com experiência,Até 1/4 SM,13,faixa_renda
+2025,Tribunal de Justiça,Sem experiência,1/2 a 1 SM,28,faixa_renda
+2025,Tribunal de Justiça,Sem experiência,1/4 a 1/2 SM,72,faixa_renda
+2025,Tribunal de Justiça,Sem experiência,Até 1/4 SM,83,faixa_renda
+2025,Tribunal de Justiça,Sem experiência,Mais de 1 SM,10,faixa_renda
+2025,Unicred,Com experiência,1/2 a 1 SM,3,faixa_renda
+2025,Unicred,Com experiência,1/4 a 1/2 SM,3,faixa_renda
+2025,Unicred,Com experiência,Até 1/4 SM,4,faixa_renda
+2025,Unicred,Não informado,1/4 a 1/2 SM,1,faixa_renda
+2025,Unicred,Não informado,Até 1/4 SM,2,faixa_renda
+2025,Unicred,Sem experiência,1/2 a 1 SM,6,faixa_renda
+2025,Unicred,Sem experiência,1/4 a 1/2 SM,20,faixa_renda
+2025,Unicred,Sem experiência,Até 1/4 SM,35,faixa_renda
+2025,Unicred,Sem experiência,Mais de 1 SM,1,faixa_renda
+2025,Unimed,Com experiência,1/2 a 1 SM,29,faixa_renda
+2025,Unimed,Com experiência,1/4 a 1/2 SM,41,faixa_renda
+2025,Unimed,Com experiência,Até 1/4 SM,37,faixa_renda
+2025,Unimed,Com experiência,Mais de 1 SM,4,faixa_renda
+2025,Unimed,Sem experiência,1/2 a 1 SM,64,faixa_renda
+2025,Unimed,Sem experiência,1/4 a 1/2 SM,88,faixa_renda
+2025,Unimed,Sem experiência,Até 1/4 SM,80,faixa_renda
+2025,Unimed,Sem experiência,Mais de 1 SM,19,faixa_renda
+2025,Yara,Com experiência,1/2 a 1 SM,51,faixa_renda
+2025,Yara,Com experiência,1/4 a 1/2 SM,58,faixa_renda
+2025,Yara,Com experiência,Até 1/4 SM,53,faixa_renda
+2025,Yara,Com experiência,Mais de 1 SM,4,faixa_renda
+2025,Yara,Sem experiência,1/2 a 1 SM,32,faixa_renda
+2025,Yara,Sem experiência,1/4 a 1/2 SM,66,faixa_renda
+2025,Yara,Sem experiência,Até 1/4 SM,106,faixa_renda
+2025,Yara,Sem experiência,Mais de 1 SM,11,faixa_renda
+2026,Ambientaly,Com experiência,1/2 a 1 SM,1,faixa_renda
+2026,Ambientaly,Com experiência,1/4 a 1/2 SM,7,faixa_renda
+2026,Ambientaly,Com experiência,Até 1/4 SM,7,faixa_renda
+2026,Ambientaly,Sem experiência,1/2 a 1 SM,14,faixa_renda
+2026,Ambientaly,Sem experiência,1/4 a 1/2 SM,39,faixa_renda
+2026,Ambientaly,Sem experiência,Até 1/4 SM,51,faixa_renda
+2026,Ambientaly,Sem experiência,Mais de 1 SM,3,faixa_renda
+2026,Banrisul,Com experiência,1/2 a 1 SM,18,faixa_renda
+2026,Banrisul,Com experiência,1/4 a 1/2 SM,50,faixa_renda
+2026,Banrisul,Com experiência,Até 1/4 SM,51,faixa_renda
+2026,Banrisul,Com experiência,Mais de 1 SM,3,faixa_renda
+2026,Banrisul,Sem experiência,1/2 a 1 SM,38,faixa_renda
+2026,Banrisul,Sem experiência,1/4 a 1/2 SM,66,faixa_renda
+2026,Banrisul,Sem experiência,Até 1/4 SM,93,faixa_renda
+2026,Banrisul,Sem experiência,Mais de 1 SM,8,faixa_renda
+2026,CJT ESA,Com experiência,1/2 a 1 SM,10,faixa_renda
+2026,CJT ESA,Com experiência,1/4 a 1/2 SM,15,faixa_renda
+2026,CJT ESA,Com experiência,Até 1/4 SM,21,faixa_renda
+2026,CJT ESA,Com experiência,Mais de 1 SM,4,faixa_renda
+2026,CJT ESA,Sem experiência,1/2 a 1 SM,16,faixa_renda
+2026,CJT ESA,Sem experiência,1/4 a 1/2 SM,38,faixa_renda
+2026,CJT ESA,Sem experiência,Até 1/4 SM,48,faixa_renda
+2026,CJT ESA,Sem experiência,Mais de 1 SM,2,faixa_renda
+2026,CJT TRT4,Com experiência,1/2 a 1 SM,13,faixa_renda
+2026,CJT TRT4,Com experiência,1/4 a 1/2 SM,29,faixa_renda
+2026,CJT TRT4,Com experiência,Até 1/4 SM,40,faixa_renda
+2026,CJT TRT4,Com experiência,Mais de 1 SM,6,faixa_renda
+2026,CJT TRT4,Sem experiência,1/2 a 1 SM,21,faixa_renda
+2026,CJT TRT4,Sem experiência,1/4 a 1/2 SM,66,faixa_renda
+2026,CJT TRT4,Sem experiência,Até 1/4 SM,76,faixa_renda
+2026,CJT TRT4,Sem experiência,Mais de 1 SM,5,faixa_renda
+2026,Consórcio Cruz Alta,Com experiência,1/2 a 1 SM,4,faixa_renda
+2026,Consórcio Cruz Alta,Com experiência,1/4 a 1/2 SM,7,faixa_renda
+2026,Consórcio Cruz Alta,Com experiência,Até 1/4 SM,6,faixa_renda
+2026,Consórcio Cruz Alta,Não informado,1/4 a 1/2 SM,1,faixa_renda
+2026,Consórcio Cruz Alta,Sem experiência,1/2 a 1 SM,9,faixa_renda
+2026,Consórcio Cruz Alta,Sem experiência,1/4 a 1/2 SM,21,faixa_renda
+2026,Consórcio Cruz Alta,Sem experiência,Até 1/4 SM,47,faixa_renda
+2026,Consórcio Cruz Alta,Sem experiência,Mais de 1 SM,4,faixa_renda
+2026,Consórcio Tupanciretã,Com experiência,1/2 a 1 SM,2,faixa_renda
+2026,Consórcio Tupanciretã,Com experiência,1/4 a 1/2 SM,4,faixa_renda
+2026,Consórcio Tupanciretã,Com experiência,Até 1/4 SM,13,faixa_renda
+2026,Consórcio Tupanciretã,Sem experiência,1/2 a 1 SM,4,faixa_renda
+2026,Consórcio Tupanciretã,Sem experiência,1/4 a 1/2 SM,24,faixa_renda
+2026,Consórcio Tupanciretã,Sem experiência,Até 1/4 SM,29,faixa_renda
+2026,Consórcio Tupanciretã,Sem experiência,Mais de 1 SM,3,faixa_renda
+2026,Fundação Francisco Xavier Kunst,Com experiência,1/2 a 1 SM,7,faixa_renda
+2026,Fundação Francisco Xavier Kunst,Com experiência,1/4 a 1/2 SM,11,faixa_renda
+2026,Fundação Francisco Xavier Kunst,Com experiência,Até 1/4 SM,6,faixa_renda
+2026,Fundação Francisco Xavier Kunst,Com experiência,Mais de 1 SM,2,faixa_renda
+2026,Fundação Francisco Xavier Kunst,Não informado,Até 1/4 SM,1,faixa_renda
+2026,Fundação Francisco Xavier Kunst,Sem experiência,1/2 a 1 SM,14,faixa_renda
+2026,Fundação Francisco Xavier Kunst,Sem experiência,1/4 a 1/2 SM,22,faixa_renda
+2026,Fundação Francisco Xavier Kunst,Sem experiência,Até 1/4 SM,14,faixa_renda
+2026,Fundação Francisco Xavier Kunst,Sem experiência,Mais de 1 SM,5,faixa_renda
+2026,Grupo Fleury,Com experiência,1/2 a 1 SM,13,faixa_renda
+2026,Grupo Fleury,Com experiência,1/4 a 1/2 SM,32,faixa_renda
+2026,Grupo Fleury,Com experiência,Até 1/4 SM,32,faixa_renda
+2026,Grupo Fleury,Com experiência,Mais de 1 SM,1,faixa_renda
+2026,Grupo Fleury,Sem experiência,1/2 a 1 SM,25,faixa_renda
+2026,Grupo Fleury,Sem experiência,1/4 a 1/2 SM,67,faixa_renda
+2026,Grupo Fleury,Sem experiência,Até 1/4 SM,94,faixa_renda
+2026,Grupo Fleury,Sem experiência,Mais de 1 SM,5,faixa_renda
+2026,Grupo Navegantes,Com experiência,1/2 a 1 SM,8,faixa_renda
+2026,Grupo Navegantes,Com experiência,1/4 a 1/2 SM,29,faixa_renda
+2026,Grupo Navegantes,Com experiência,Até 1/4 SM,60,faixa_renda
+2026,Grupo Navegantes,Com experiência,Mais de 1 SM,2,faixa_renda
+2026,Grupo Navegantes,Sem experiência,1/2 a 1 SM,17,faixa_renda
+2026,Grupo Navegantes,Sem experiência,1/4 a 1/2 SM,44,faixa_renda
+2026,Grupo Navegantes,Sem experiência,Até 1/4 SM,80,faixa_renda
+2026,Grupo Navegantes,Sem experiência,Mais de 1 SM,3,faixa_renda
+2026,Grupo Panvel,Com experiência,1/2 a 1 SM,3,faixa_renda
+2026,Grupo Panvel,Com experiência,1/4 a 1/2 SM,15,faixa_renda
+2026,Grupo Panvel,Com experiência,Até 1/4 SM,32,faixa_renda
+2026,Grupo Panvel,Com experiência,Mais de 1 SM,2,faixa_renda
+2026,Grupo Panvel,Sem experiência,1/2 a 1 SM,19,faixa_renda
+2026,Grupo Panvel,Sem experiência,1/4 a 1/2 SM,37,faixa_renda
+2026,Grupo Panvel,Sem experiência,Até 1/4 SM,73,faixa_renda
+2026,Grupo Panvel,Sem experiência,Mais de 1 SM,4,faixa_renda
+2026,Hub - Assistente Administrativo,Com experiência,1/2 a 1 SM,6,faixa_renda
+2026,Hub - Assistente Administrativo,Com experiência,1/4 a 1/2 SM,27,faixa_renda
+2026,Hub - Assistente Administrativo,Com experiência,Até 1/4 SM,40,faixa_renda
+2026,Hub - Assistente Administrativo,Com experiência,Mais de 1 SM,4,faixa_renda
+2026,Hub - Assistente Administrativo,Sem experiência,1/2 a 1 SM,19,faixa_renda
+2026,Hub - Assistente Administrativo,Sem experiência,1/4 a 1/2 SM,60,faixa_renda
+2026,Hub - Assistente Administrativo,Sem experiência,Até 1/4 SM,57,faixa_renda
+2026,Hub - Assistente Administrativo,Sem experiência,Mais de 1 SM,5,faixa_renda
+2026,Hub - Serviços de Comércio,Com experiência,1/2 a 1 SM,2,faixa_renda
+2026,Hub - Serviços de Comércio,Com experiência,1/4 a 1/2 SM,8,faixa_renda
+2026,Hub - Serviços de Comércio,Com experiência,Até 1/4 SM,4,faixa_renda
+2026,Hub - Serviços de Comércio,Sem experiência,1/2 a 1 SM,4,faixa_renda
+2026,Hub - Serviços de Comércio,Sem experiência,1/4 a 1/2 SM,16,faixa_renda
+2026,Hub - Serviços de Comércio,Sem experiência,Até 1/4 SM,20,faixa_renda
+2026,Hub - Serviços de Comércio,Sem experiência,Mais de 1 SM,1,faixa_renda
+2026,Ilha da Pintada,Com experiência,1/2 a 1 SM,5,faixa_renda
+2026,Ilha da Pintada,Com experiência,1/4 a 1/2 SM,14,faixa_renda
+2026,Ilha da Pintada,Com experiência,Até 1/4 SM,17,faixa_renda
+2026,Ilha da Pintada,Com experiência,Mais de 1 SM,1,faixa_renda
+2026,Ilha da Pintada,Sem experiência,1/2 a 1 SM,18,faixa_renda
+2026,Ilha da Pintada,Sem experiência,1/4 a 1/2 SM,27,faixa_renda
+2026,Ilha da Pintada,Sem experiência,Até 1/4 SM,42,faixa_renda
+2026,Ilha da Pintada,Sem experiência,Mais de 1 SM,3,faixa_renda
+2026,InBetta,Com experiência,1/2 a 1 SM,10,faixa_renda
+2026,InBetta,Com experiência,1/4 a 1/2 SM,12,faixa_renda
+2026,InBetta,Com experiência,Até 1/4 SM,8,faixa_renda
+2026,InBetta,Com experiência,Mais de 1 SM,5,faixa_renda
+2026,InBetta,Sem experiência,1/2 a 1 SM,16,faixa_renda
+2026,InBetta,Sem experiência,1/4 a 1/2 SM,25,faixa_renda
+2026,InBetta,Sem experiência,Até 1/4 SM,48,faixa_renda
+2026,InBetta,Sem experiência,Mais de 1 SM,7,faixa_renda
+2026,Instituto Horizonte,Com experiência,1/2 a 1 SM,2,faixa_renda
+2026,Instituto Horizonte,Com experiência,1/4 a 1/2 SM,4,faixa_renda
+2026,Instituto Horizonte,Com experiência,Até 1/4 SM,4,faixa_renda
+2026,Instituto Horizonte,Sem experiência,1/2 a 1 SM,13,faixa_renda
+2026,Instituto Horizonte,Sem experiência,1/4 a 1/2 SM,14,faixa_renda
+2026,Instituto Horizonte,Sem experiência,Até 1/4 SM,28,faixa_renda
+2026,Instituto Horizonte,Sem experiência,Mais de 1 SM,3,faixa_renda
+2026,Kaizen,Com experiência,1/2 a 1 SM,1,faixa_renda
+2026,Kaizen,Com experiência,1/4 a 1/2 SM,4,faixa_renda
+2026,Kaizen,Com experiência,Até 1/4 SM,1,faixa_renda
+2026,Kaizen,Com experiência,Mais de 1 SM,2,faixa_renda
+2026,Kaizen,Sem experiência,1/2 a 1 SM,3,faixa_renda
+2026,Kaizen,Sem experiência,1/4 a 1/2 SM,7,faixa_renda
+2026,Kaizen,Sem experiência,Até 1/4 SM,14,faixa_renda
+2026,Linck Máquinas,Com experiência,1/2 a 1 SM,2,faixa_renda
+2026,Linck Máquinas,Com experiência,1/4 a 1/2 SM,10,faixa_renda
+2026,Linck Máquinas,Com experiência,Até 1/4 SM,12,faixa_renda
+2026,Linck Máquinas,Com experiência,Mais de 1 SM,2,faixa_renda
+2026,Linck Máquinas,Sem experiência,1/2 a 1 SM,6,faixa_renda
+2026,Linck Máquinas,Sem experiência,1/4 a 1/2 SM,21,faixa_renda
+2026,Linck Máquinas,Sem experiência,Até 1/4 SM,28,faixa_renda
+2026,Linck Máquinas,Sem experiência,Mais de 1 SM,1,faixa_renda
+2026,Midea Carrier,Com experiência,1/2 a 1 SM,11,faixa_renda
+2026,Midea Carrier,Com experiência,1/4 a 1/2 SM,33,faixa_renda
+2026,Midea Carrier,Com experiência,Até 1/4 SM,38,faixa_renda
+2026,Midea Carrier,Com experiência,Mais de 1 SM,5,faixa_renda
+2026,Midea Carrier,Sem experiência,1/2 a 1 SM,32,faixa_renda
+2026,Midea Carrier,Sem experiência,1/4 a 1/2 SM,59,faixa_renda
+2026,Midea Carrier,Sem experiência,Até 1/4 SM,47,faixa_renda
+2026,Midea Carrier,Sem experiência,Mais de 1 SM,4,faixa_renda
+2026,Paróquia São José,Com experiência,1/2 a 1 SM,10,faixa_renda
+2026,Paróquia São José,Com experiência,1/4 a 1/2 SM,15,faixa_renda
+2026,Paróquia São José,Com experiência,Até 1/4 SM,14,faixa_renda
+2026,Paróquia São José,Com experiência,Mais de 1 SM,2,faixa_renda
+2026,Paróquia São José,Sem experiência,1/2 a 1 SM,23,faixa_renda
+2026,Paróquia São José,Sem experiência,1/4 a 1/2 SM,38,faixa_renda
+2026,Paróquia São José,Sem experiência,Até 1/4 SM,25,faixa_renda
+2026,Paróquia São José,Sem experiência,Mais de 1 SM,8,faixa_renda
+2026,Procempa,Com experiência,1/2 a 1 SM,4,faixa_renda
+2026,Procempa,Com experiência,1/4 a 1/2 SM,18,faixa_renda
+2026,Procempa,Com experiência,Até 1/4 SM,17,faixa_renda
+2026,Procempa,Com experiência,Mais de 1 SM,5,faixa_renda
+2026,Procempa,Sem experiência,1/2 a 1 SM,19,faixa_renda
+2026,Procempa,Sem experiência,1/4 a 1/2 SM,45,faixa_renda
+2026,Procempa,Sem experiência,Até 1/4 SM,68,faixa_renda
+2026,Procempa,Sem experiência,Mais de 1 SM,5,faixa_renda
+2026,Soul,Com experiência,1/2 a 1 SM,8,faixa_renda
+2026,Soul,Com experiência,1/4 a 1/2 SM,24,faixa_renda
+2026,Soul,Com experiência,Até 1/4 SM,28,faixa_renda
+2026,Soul,Com experiência,Mais de 1 SM,1,faixa_renda
+2026,Soul,Sem experiência,1/2 a 1 SM,31,faixa_renda
+2026,Soul,Sem experiência,1/4 a 1/2 SM,150,faixa_renda
+2026,Soul,Sem experiência,Até 1/4 SM,209,faixa_renda
+2026,Soul,Sem experiência,Mais de 1 SM,5,faixa_renda
+2026,Sulgás,Com experiência,1/2 a 1 SM,17,faixa_renda
+2026,Sulgás,Com experiência,1/4 a 1/2 SM,30,faixa_renda
+2026,Sulgás,Com experiência,Até 1/4 SM,37,faixa_renda
+2026,Sulgás,Com experiência,Mais de 1 SM,1,faixa_renda
+2026,Sulgás,Sem experiência,1/2 a 1 SM,21,faixa_renda
+2026,Sulgás,Sem experiência,1/4 a 1/2 SM,48,faixa_renda
+2026,Sulgás,Sem experiência,Até 1/4 SM,81,faixa_renda
+2026,Sulgás,Sem experiência,Mais de 1 SM,5,faixa_renda
+2026,Tribunal de Justiça,Com experiência,1/2 a 1 SM,30,faixa_renda
+2026,Tribunal de Justiça,Com experiência,1/4 a 1/2 SM,74,faixa_renda
+2026,Tribunal de Justiça,Com experiência,Até 1/4 SM,67,faixa_renda
+2026,Tribunal de Justiça,Com experiência,Mais de 1 SM,4,faixa_renda
+2026,Tribunal de Justiça,Sem experiência,1/2 a 1 SM,63,faixa_renda
+2026,Tribunal de Justiça,Sem experiência,1/4 a 1/2 SM,104,faixa_renda
+2026,Tribunal de Justiça,Sem experiência,Até 1/4 SM,142,faixa_renda
+2026,Tribunal de Justiça,Sem experiência,Mais de 1 SM,18,faixa_renda
+2026,Unicred,Com experiência,1/2 a 1 SM,2,faixa_renda
+2026,Unicred,Com experiência,1/4 a 1/2 SM,22,faixa_renda
+2026,Unicred,Com experiência,Até 1/4 SM,31,faixa_renda
+2026,Unicred,Com experiência,Mais de 1 SM,4,faixa_renda
+2026,Unicred,Sem experiência,1/2 a 1 SM,17,faixa_renda
+2026,Unicred,Sem experiência,1/4 a 1/2 SM,53,faixa_renda
+2026,Unicred,Sem experiência,Até 1/4 SM,63,faixa_renda
+2026,Unicred,Sem experiência,Mais de 1 SM,3,faixa_renda
+2026,Unimed,Com experiência,1/2 a 1 SM,19,faixa_renda
+2026,Unimed,Com experiência,1/4 a 1/2 SM,30,faixa_renda
+2026,Unimed,Com experiência,Até 1/4 SM,22,faixa_renda
+2026,Unimed,Com experiência,Mais de 1 SM,6,faixa_renda
+2026,Unimed,Não informado,1/4 a 1/2 SM,1,faixa_renda
+2026,Unimed,Sem experiência,1/2 a 1 SM,40,faixa_renda
+2026,Unimed,Sem experiência,1/4 a 1/2 SM,79,faixa_renda
+2026,Unimed,Sem experiência,Até 1/4 SM,41,faixa_renda
+2026,Unimed,Sem experiência,Mais de 1 SM,16,faixa_renda
+2026,Yara,Com experiência,1/2 a 1 SM,24,faixa_renda
+2026,Yara,Com experiência,1/4 a 1/2 SM,43,faixa_renda
+2026,Yara,Com experiência,Até 1/4 SM,56,faixa_renda
+2026,Yara,Com experiência,Mais de 1 SM,4,faixa_renda
+2026,Yara,Sem experiência,1/2 a 1 SM,24,faixa_renda
+2026,Yara,Sem experiência,1/4 a 1/2 SM,42,faixa_renda
+2026,Yara,Sem experiência,Até 1/4 SM,39,faixa_renda
+2026,Yara,Sem experiência,Mais de 1 SM,4,faixa_renda
+2025,Ambientaly,Com experiência,Alugada,10,moradia
+2025,Ambientaly,Com experiência,Emprestada,2,moradia
+2025,Ambientaly,Com experiência,Financiada,1,moradia
+2025,Ambientaly,Com experiência,Ocupação,3,moradia
+2025,Ambientaly,Com experiência,Própria,29,moradia
+2025,Ambientaly,Sem experiência,Alugada,37,moradia
+2025,Ambientaly,Sem experiência,Emprestada,21,moradia
+2025,Ambientaly,Sem experiência,Financiada,9,moradia
+2025,Ambientaly,Sem experiência,Ocupação,2,moradia
+2025,Ambientaly,Sem experiência,Própria,137,moradia
+2025,Banrisul,Com experiência,Alugada,13,moradia
+2025,Banrisul,Com experiência,Emprestada,7,moradia
+2025,Banrisul,Com experiência,Financiada,5,moradia
+2025,Banrisul,Com experiência,Ocupação,3,moradia
+2025,Banrisul,Com experiência,Própria,40,moradia
+2025,Banrisul,Não informado,Alugada,2,moradia
+2025,Banrisul,Não informado,Própria,4,moradia
+2025,Banrisul,Sem experiência,Alugada,70,moradia
+2025,Banrisul,Sem experiência,Emprestada,45,moradia
+2025,Banrisul,Sem experiência,Financiada,18,moradia
+2025,Banrisul,Sem experiência,Ocupação,8,moradia
+2025,Banrisul,Sem experiência,Própria,180,moradia
+2025,CJT ESA,Com experiência,Alugada,15,moradia
+2025,CJT ESA,Com experiência,Emprestada,1,moradia
+2025,CJT ESA,Com experiência,Financiada,2,moradia
+2025,CJT ESA,Com experiência,Própria,20,moradia
+2025,CJT ESA,Sem experiência,Alugada,27,moradia
+2025,CJT ESA,Sem experiência,Emprestada,13,moradia
+2025,CJT ESA,Sem experiência,Financiada,8,moradia
+2025,CJT ESA,Sem experiência,Ocupação,2,moradia
+2025,CJT ESA,Sem experiência,Própria,65,moradia
+2025,CJT TRT4,Com experiência,Alugada,18,moradia
+2025,CJT TRT4,Com experiência,Emprestada,4,moradia
+2025,CJT TRT4,Com experiência,Financiada,5,moradia
+2025,CJT TRT4,Com experiência,Própria,25,moradia
+2025,CJT TRT4,Sem experiência,Abrigo,1,moradia
+2025,CJT TRT4,Sem experiência,Alugada,33,moradia
+2025,CJT TRT4,Sem experiência,Emprestada,14,moradia
+2025,CJT TRT4,Sem experiência,Financiada,11,moradia
+2025,CJT TRT4,Sem experiência,Ocupação,3,moradia
+2025,CJT TRT4,Sem experiência,Própria,77,moradia
+2025,Consórcio Cruz Alta,Com experiência,Abrigo,1,moradia
+2025,Consórcio Cruz Alta,Com experiência,Alugada,3,moradia
+2025,Consórcio Cruz Alta,Com experiência,Emprestada,2,moradia
+2025,Consórcio Cruz Alta,Com experiência,Financiada,1,moradia
+2025,Consórcio Cruz Alta,Com experiência,Própria,11,moradia
+2025,Consórcio Cruz Alta,Não informado,Própria,1,moradia
+2025,Consórcio Cruz Alta,Sem experiência,Abrigo,2,moradia
+2025,Consórcio Cruz Alta,Sem experiência,Alugada,21,moradia
+2025,Consórcio Cruz Alta,Sem experiência,Emprestada,6,moradia
+2025,Consórcio Cruz Alta,Sem experiência,Financiada,3,moradia
+2025,Consórcio Cruz Alta,Sem experiência,Própria,57,moradia
+2025,Consórcio Tupanciretã,Com experiência,Alugada,1,moradia
+2025,Consórcio Tupanciretã,Com experiência,Financiada,1,moradia
+2025,Consórcio Tupanciretã,Com experiência,Própria,5,moradia
+2025,Consórcio Tupanciretã,Sem experiência,Alugada,6,moradia
+2025,Consórcio Tupanciretã,Sem experiência,Financiada,1,moradia
+2025,Consórcio Tupanciretã,Sem experiência,Própria,39,moradia
+2025,Fundação Francisco Xavier Kunst,Com experiência,Abrigo,1,moradia
+2025,Fundação Francisco Xavier Kunst,Com experiência,Alugada,5,moradia
+2025,Fundação Francisco Xavier Kunst,Com experiência,Ocupação,1,moradia
+2025,Fundação Francisco Xavier Kunst,Com experiência,Própria,5,moradia
+2025,Fundação Francisco Xavier Kunst,Sem experiência,Abrigo,1,moradia
+2025,Fundação Francisco Xavier Kunst,Sem experiência,Alugada,12,moradia
+2025,Fundação Francisco Xavier Kunst,Sem experiência,Emprestada,6,moradia
+2025,Fundação Francisco Xavier Kunst,Sem experiência,Financiada,1,moradia
+2025,Fundação Francisco Xavier Kunst,Sem experiência,Ocupação,1,moradia
+2025,Fundação Francisco Xavier Kunst,Sem experiência,Própria,36,moradia
+2025,Grupo Fleury,Com experiência,Alugada,23,moradia
+2025,Grupo Fleury,Com experiência,Emprestada,7,moradia
+2025,Grupo Fleury,Com experiência,Financiada,4,moradia
+2025,Grupo Fleury,Com experiência,Ocupação,3,moradia
+2025,Grupo Fleury,Com experiência,Própria,49,moradia
+2025,Grupo Fleury,Sem experiência,Alugada,50,moradia
+2025,Grupo Fleury,Sem experiência,Emprestada,26,moradia
+2025,Grupo Fleury,Sem experiência,Financiada,10,moradia
+2025,Grupo Fleury,Sem experiência,Ocupação,11,moradia
+2025,Grupo Fleury,Sem experiência,Própria,107,moradia
+2025,Grupo Navegantes,Com experiência,Alugada,6,moradia
+2025,Grupo Navegantes,Com experiência,Emprestada,1,moradia
+2025,Grupo Navegantes,Com experiência,Ocupação,1,moradia
+2025,Grupo Navegantes,Com experiência,Própria,18,moradia
+2025,Grupo Navegantes,Não informado,Própria,2,moradia
+2025,Grupo Navegantes,Sem experiência,Abrigo,2,moradia
+2025,Grupo Navegantes,Sem experiência,Alugada,32,moradia
+2025,Grupo Navegantes,Sem experiência,Emprestada,14,moradia
+2025,Grupo Navegantes,Sem experiência,Financiada,6,moradia
+2025,Grupo Navegantes,Sem experiência,Ocupação,7,moradia
+2025,Grupo Navegantes,Sem experiência,Própria,95,moradia
+2025,Grupo Panvel,Com experiência,Alugada,2,moradia
+2025,Grupo Panvel,Com experiência,Emprestada,1,moradia
+2025,Grupo Panvel,Com experiência,Ocupação,2,moradia
+2025,Grupo Panvel,Com experiência,Própria,4,moradia
+2025,Grupo Panvel,Não informado,Alugada,1,moradia
+2025,Grupo Panvel,Não informado,Emprestada,1,moradia
+2025,Grupo Panvel,Não informado,Própria,2,moradia
+2025,Grupo Panvel,Sem experiência,Alugada,22,moradia
+2025,Grupo Panvel,Sem experiência,Emprestada,8,moradia
+2025,Grupo Panvel,Sem experiência,Financiada,10,moradia
+2025,Grupo Panvel,Sem experiência,Ocupação,2,moradia
+2025,Grupo Panvel,Sem experiência,Própria,42,moradia
+2025,Ilha da Pintada,Com experiência,Alugada,10,moradia
+2025,Ilha da Pintada,Com experiência,Emprestada,4,moradia
+2025,Ilha da Pintada,Com experiência,Financiada,4,moradia
+2025,Ilha da Pintada,Com experiência,Ocupação,1,moradia
+2025,Ilha da Pintada,Com experiência,Própria,42,moradia
+2025,Ilha da Pintada,Não informado,Emprestada,1,moradia
+2025,Ilha da Pintada,Não informado,Própria,1,moradia
+2025,Ilha da Pintada,Sem experiência,Alugada,52,moradia
+2025,Ilha da Pintada,Sem experiência,Emprestada,12,moradia
+2025,Ilha da Pintada,Sem experiência,Financiada,13,moradia
+2025,Ilha da Pintada,Sem experiência,Ocupação,8,moradia
+2025,Ilha da Pintada,Sem experiência,Própria,149,moradia
+2025,InBetta,Com experiência,Alugada,4,moradia
+2025,InBetta,Com experiência,Emprestada,1,moradia
+2025,InBetta,Com experiência,Financiada,3,moradia
+2025,InBetta,Com experiência,Própria,18,moradia
+2025,InBetta,Sem experiência,Alugada,25,moradia
+2025,InBetta,Sem experiência,Emprestada,13,moradia
+2025,InBetta,Sem experiência,Financiada,5,moradia
+2025,InBetta,Sem experiência,Ocupação,6,moradia
+2025,InBetta,Sem experiência,Própria,75,moradia
+2025,Instituto Lojas Renner,Com experiência,Alugada,25,moradia
+2025,Instituto Lojas Renner,Com experiência,Emprestada,3,moradia
+2025,Instituto Lojas Renner,Com experiência,Financiada,6,moradia
+2025,Instituto Lojas Renner,Com experiência,Ocupação,4,moradia
+2025,Instituto Lojas Renner,Com experiência,Própria,52,moradia
+2025,Instituto Lojas Renner,Sem experiência,Abrigo,1,moradia
+2025,Instituto Lojas Renner,Sem experiência,Alugada,73,moradia
+2025,Instituto Lojas Renner,Sem experiência,Emprestada,26,moradia
+2025,Instituto Lojas Renner,Sem experiência,Financiada,4,moradia
+2025,Instituto Lojas Renner,Sem experiência,Ocupação,9,moradia
+2025,Instituto Lojas Renner,Sem experiência,Própria,175,moradia
+2025,Kaizen,Com experiência,Alugada,5,moradia
+2025,Kaizen,Com experiência,Emprestada,1,moradia
+2025,Kaizen,Com experiência,Financiada,2,moradia
+2025,Kaizen,Com experiência,Ocupação,1,moradia
+2025,Kaizen,Com experiência,Própria,11,moradia
+2025,Kaizen,Sem experiência,Alugada,13,moradia
+2025,Kaizen,Sem experiência,Emprestada,3,moradia
+2025,Kaizen,Sem experiência,Financiada,2,moradia
+2025,Kaizen,Sem experiência,Ocupação,1,moradia
+2025,Kaizen,Sem experiência,Própria,17,moradia
+2025,Linck Máquinas,Com experiência,Alugada,1,moradia
+2025,Linck Máquinas,Com experiência,Emprestada,1,moradia
+2025,Linck Máquinas,Com experiência,Própria,7,moradia
+2025,Linck Máquinas,Não informado,Alugada,3,moradia
+2025,Linck Máquinas,Não informado,Emprestada,1,moradia
+2025,Linck Máquinas,Não informado,Própria,2,moradia
+2025,Linck Máquinas,Sem experiência,Alugada,15,moradia
+2025,Linck Máquinas,Sem experiência,Emprestada,6,moradia
+2025,Linck Máquinas,Sem experiência,Financiada,6,moradia
+2025,Linck Máquinas,Sem experiência,Própria,49,moradia
+2025,Midea Carrier,Com experiência,Alugada,15,moradia
+2025,Midea Carrier,Com experiência,Emprestada,6,moradia
+2025,Midea Carrier,Com experiência,Financiada,3,moradia
+2025,Midea Carrier,Com experiência,Ocupação,4,moradia
+2025,Midea Carrier,Com experiência,Própria,61,moradia
+2025,Midea Carrier,Sem experiência,Alugada,38,moradia
+2025,Midea Carrier,Sem experiência,Emprestada,17,moradia
+2025,Midea Carrier,Sem experiência,Financiada,11,moradia
+2025,Midea Carrier,Sem experiência,Ocupação,6,moradia
+2025,Midea Carrier,Sem experiência,Própria,104,moradia
+2025,Paróquia São José,Com experiência,Alugada,19,moradia
+2025,Paróquia São José,Com experiência,Emprestada,4,moradia
+2025,Paróquia São José,Com experiência,Financiada,6,moradia
+2025,Paróquia São José,Com experiência,Própria,25,moradia
+2025,Paróquia São José,Sem experiência,Abrigo,2,moradia
+2025,Paróquia São José,Sem experiência,Alugada,33,moradia
+2025,Paróquia São José,Sem experiência,Emprestada,8,moradia
+2025,Paróquia São José,Sem experiência,Financiada,4,moradia
+2025,Paróquia São José,Sem experiência,Ocupação,2,moradia
+2025,Paróquia São José,Sem experiência,Própria,55,moradia
+2025,Procempa,Com experiência,Alugada,17,moradia
+2025,Procempa,Com experiência,Emprestada,3,moradia
+2025,Procempa,Com experiência,Financiada,1,moradia
+2025,Procempa,Com experiência,Ocupação,2,moradia
+2025,Procempa,Com experiência,Própria,34,moradia
+2025,Procempa,Não informado,Alugada,1,moradia
+2025,Procempa,Não informado,Própria,2,moradia
+2025,Procempa,Sem experiência,Alugada,64,moradia
+2025,Procempa,Sem experiência,Emprestada,24,moradia
+2025,Procempa,Sem experiência,Financiada,10,moradia
+2025,Procempa,Sem experiência,Ocupação,7,moradia
+2025,Procempa,Sem experiência,Própria,137,moradia
+2025,Refinaria de Petróleo,Com experiência,Alugada,28,moradia
+2025,Refinaria de Petróleo,Com experiência,Emprestada,13,moradia
+2025,Refinaria de Petróleo,Com experiência,Financiada,1,moradia
+2025,Refinaria de Petróleo,Com experiência,Ocupação,5,moradia
+2025,Refinaria de Petróleo,Com experiência,Própria,67,moradia
+2025,Refinaria de Petróleo,Sem experiência,Alugada,20,moradia
+2025,Refinaria de Petróleo,Sem experiência,Emprestada,19,moradia
+2025,Refinaria de Petróleo,Sem experiência,Financiada,2,moradia
+2025,Refinaria de Petróleo,Sem experiência,Ocupação,1,moradia
+2025,Refinaria de Petróleo,Sem experiência,Própria,91,moradia
+2025,Santa Teresinha,Com experiência,Alugada,2,moradia
+2025,Santa Teresinha,Com experiência,Emprestada,1,moradia
+2025,Santa Teresinha,Com experiência,Própria,4,moradia
+2025,Santa Teresinha,Não informado,Ocupação,1,moradia
+2025,Santa Teresinha,Não informado,Própria,2,moradia
+2025,Santa Teresinha,Sem experiência,Alugada,8,moradia
+2025,Santa Teresinha,Sem experiência,Emprestada,3,moradia
+2025,Santa Teresinha,Sem experiência,Financiada,5,moradia
+2025,Santa Teresinha,Sem experiência,Ocupação,1,moradia
+2025,Santa Teresinha,Sem experiência,Própria,22,moradia
+2025,Soul,Com experiência,Alugada,12,moradia
+2025,Soul,Com experiência,Emprestada,8,moradia
+2025,Soul,Com experiência,Financiada,2,moradia
+2025,Soul,Com experiência,Própria,35,moradia
+2025,Soul,Sem experiência,Abrigo,3,moradia
+2025,Soul,Sem experiência,Alugada,80,moradia
+2025,Soul,Sem experiência,Emprestada,58,moradia
+2025,Soul,Sem experiência,Financiada,27,moradia
+2025,Soul,Sem experiência,Ocupação,11,moradia
+2025,Soul,Sem experiência,Própria,269,moradia
+2025,Sulgás,Com experiência,Alugada,6,moradia
+2025,Sulgás,Com experiência,Emprestada,2,moradia
+2025,Sulgás,Com experiência,Financiada,3,moradia
+2025,Sulgás,Com experiência,Própria,20,moradia
+2025,Sulgás,Sem experiência,Abrigo,1,moradia
+2025,Sulgás,Sem experiência,Alugada,42,moradia
+2025,Sulgás,Sem experiência,Emprestada,16,moradia
+2025,Sulgás,Sem experiência,Financiada,3,moradia
+2025,Sulgás,Sem experiência,Ocupação,4,moradia
+2025,Sulgás,Sem experiência,Própria,91,moradia
+2025,Tribunal de Justiça,Com experiência,Alugada,10,moradia
+2025,Tribunal de Justiça,Com experiência,Financiada,4,moradia
+2025,Tribunal de Justiça,Com experiência,Própria,13,moradia
+2025,Tribunal de Justiça,Sem experiência,Abrigo,4,moradia
+2025,Tribunal de Justiça,Sem experiência,Alugada,42,moradia
+2025,Tribunal de Justiça,Sem experiência,Emprestada,17,moradia
+2025,Tribunal de Justiça,Sem experiência,Financiada,12,moradia
+2025,Tribunal de Justiça,Sem experiência,Ocupação,7,moradia
+2025,Tribunal de Justiça,Sem experiência,Própria,114,moradia
+2025,Unicred,Com experiência,Alugada,4,moradia
+2025,Unicred,Com experiência,Emprestada,1,moradia
+2025,Unicred,Com experiência,Própria,5,moradia
+2025,Unicred,Não informado,Alugada,1,moradia
+2025,Unicred,Não informado,Própria,2,moradia
+2025,Unicred,Sem experiência,Alugada,8,moradia
+2025,Unicred,Sem experiência,Emprestada,5,moradia
+2025,Unicred,Sem experiência,Financiada,5,moradia
+2025,Unicred,Sem experiência,Ocupação,1,moradia
+2025,Unicred,Sem experiência,Própria,44,moradia
+2025,Unimed,Com experiência,Alugada,27,moradia
+2025,Unimed,Com experiência,Emprestada,9,moradia
+2025,Unimed,Com experiência,Financiada,10,moradia
+2025,Unimed,Com experiência,Própria,66,moradia
+2025,Unimed,Sem experiência,Abrigo,1,moradia
+2025,Unimed,Sem experiência,Alugada,63,moradia
+2025,Unimed,Sem experiência,Emprestada,15,moradia
+2025,Unimed,Sem experiência,Financiada,18,moradia
+2025,Unimed,Sem experiência,Ocupação,4,moradia
+2025,Unimed,Sem experiência,Própria,156,moradia
+2025,Yara,Com experiência,Alugada,35,moradia
+2025,Yara,Com experiência,Emprestada,15,moradia
+2025,Yara,Com experiência,Financiada,5,moradia
+2025,Yara,Com experiência,Ocupação,3,moradia
+2025,Yara,Com experiência,Própria,108,moradia
+2025,Yara,Sem experiência,Alugada,48,moradia
+2025,Yara,Sem experiência,Emprestada,17,moradia
+2025,Yara,Sem experiência,Financiada,7,moradia
+2025,Yara,Sem experiência,Ocupação,4,moradia
+2025,Yara,Sem experiência,Própria,143,moradia
+2026,Ambientaly,Com experiência,Alugada,5,moradia
+2026,Ambientaly,Com experiência,Emprestada,3,moradia
+2026,Ambientaly,Com experiência,Própria,7,moradia
+2026,Ambientaly,Sem experiência,Alugada,27,moradia
+2026,Ambientaly,Sem experiência,Emprestada,7,moradia
+2026,Ambientaly,Sem experiência,Financiada,2,moradia
+2026,Ambientaly,Sem experiência,Ocupação,3,moradia
+2026,Ambientaly,Sem experiência,Própria,68,moradia
+2026,Banrisul,Com experiência,Abrigo,1,moradia
+2026,Banrisul,Com experiência,Alugada,31,moradia
+2026,Banrisul,Com experiência,Emprestada,15,moradia
+2026,Banrisul,Com experiência,Financiada,7,moradia
+2026,Banrisul,Com experiência,Ocupação,5,moradia
+2026,Banrisul,Com experiência,Própria,64,moradia
+2026,Banrisul,Sem experiência,Abrigo,1,moradia
+2026,Banrisul,Sem experiência,Alugada,55,moradia
+2026,Banrisul,Sem experiência,Emprestada,19,moradia
+2026,Banrisul,Sem experiência,Financiada,13,moradia
+2026,Banrisul,Sem experiência,Ocupação,10,moradia
+2026,Banrisul,Sem experiência,Própria,107,moradia
+2026,CJT ESA,Com experiência,Alugada,14,moradia
+2026,CJT ESA,Com experiência,Emprestada,4,moradia
+2026,CJT ESA,Com experiência,Financiada,2,moradia
+2026,CJT ESA,Com experiência,Ocupação,4,moradia
+2026,CJT ESA,Com experiência,Própria,26,moradia
+2026,CJT ESA,Sem experiência,Abrigo,1,moradia
+2026,CJT ESA,Sem experiência,Alugada,26,moradia
+2026,CJT ESA,Sem experiência,Emprestada,14,moradia
+2026,CJT ESA,Sem experiência,Financiada,6,moradia
+2026,CJT ESA,Sem experiência,Ocupação,5,moradia
+2026,CJT ESA,Sem experiência,Própria,53,moradia
+2026,CJT TRT4,Com experiência,Abrigo,1,moradia
+2026,CJT TRT4,Com experiência,Alugada,25,moradia
+2026,CJT TRT4,Com experiência,Emprestada,7,moradia
+2026,CJT TRT4,Com experiência,Financiada,4,moradia
+2026,CJT TRT4,Com experiência,Ocupação,4,moradia
+2026,CJT TRT4,Com experiência,Própria,47,moradia
+2026,CJT TRT4,Sem experiência,Abrigo,6,moradia
+2026,CJT TRT4,Sem experiência,Alugada,27,moradia
+2026,CJT TRT4,Sem experiência,Emprestada,18,moradia
+2026,CJT TRT4,Sem experiência,Financiada,11,moradia
+2026,CJT TRT4,Sem experiência,Ocupação,8,moradia
+2026,CJT TRT4,Sem experiência,Própria,98,moradia
+2026,Consórcio Cruz Alta,Com experiência,Alugada,5,moradia
+2026,Consórcio Cruz Alta,Com experiência,Própria,12,moradia
+2026,Consórcio Cruz Alta,Não informado,Própria,1,moradia
+2026,Consórcio Cruz Alta,Sem experiência,Alugada,19,moradia
+2026,Consórcio Cruz Alta,Sem experiência,Emprestada,6,moradia
+2026,Consórcio Cruz Alta,Sem experiência,Financiada,6,moradia
+2026,Consórcio Cruz Alta,Sem experiência,Própria,51,moradia
+2026,Consórcio Tupanciretã,Com experiência,Alugada,4,moradia
+2026,Consórcio Tupanciretã,Com experiência,Financiada,1,moradia
+2026,Consórcio Tupanciretã,Com experiência,Própria,15,moradia
+2026,Consórcio Tupanciretã,Sem experiência,Abrigo,1,moradia
+2026,Consórcio Tupanciretã,Sem experiência,Alugada,12,moradia
+2026,Consórcio Tupanciretã,Sem experiência,Emprestada,7,moradia
+2026,Consórcio Tupanciretã,Sem experiência,Própria,43,moradia
+2026,Fundação Francisco Xavier Kunst,Com experiência,Alugada,12,moradia
+2026,Fundação Francisco Xavier Kunst,Com experiência,Própria,15,moradia
+2026,Fundação Francisco Xavier Kunst,Não informado,Alugada,1,moradia
+2026,Fundação Francisco Xavier Kunst,Sem experiência,Alugada,13,moradia
+2026,Fundação Francisco Xavier Kunst,Sem experiência,Emprestada,3,moradia
+2026,Fundação Francisco Xavier Kunst,Sem experiência,Financiada,4,moradia
+2026,Fundação Francisco Xavier Kunst,Sem experiência,Ocupação,3,moradia
+2026,Fundação Francisco Xavier Kunst,Sem experiência,Própria,32,moradia
+2026,Grupo Fleury,Com experiência,Alugada,24,moradia
+2026,Grupo Fleury,Com experiência,Emprestada,4,moradia
+2026,Grupo Fleury,Com experiência,Ocupação,1,moradia
+2026,Grupo Fleury,Com experiência,Própria,50,moradia
+2026,Grupo Fleury,Sem experiência,Alugada,57,moradia
+2026,Grupo Fleury,Sem experiência,Emprestada,19,moradia
+2026,Grupo Fleury,Sem experiência,Financiada,11,moradia
+2026,Grupo Fleury,Sem experiência,Ocupação,3,moradia
+2026,Grupo Fleury,Sem experiência,Própria,105,moradia
+2026,Grupo Navegantes,Com experiência,Alugada,28,moradia
+2026,Grupo Navegantes,Com experiência,Emprestada,9,moradia
+2026,Grupo Navegantes,Com experiência,Financiada,4,moradia
+2026,Grupo Navegantes,Com experiência,Ocupação,2,moradia
+2026,Grupo Navegantes,Com experiência,Própria,58,moradia
+2026,Grupo Navegantes,Sem experiência,Alugada,36,moradia
+2026,Grupo Navegantes,Sem experiência,Emprestada,10,moradia
+2026,Grupo Navegantes,Sem experiência,Financiada,10,moradia
+2026,Grupo Navegantes,Sem experiência,Ocupação,5,moradia
+2026,Grupo Navegantes,Sem experiência,Própria,83,moradia
+2026,Grupo Panvel,Com experiência,Alugada,15,moradia
+2026,Grupo Panvel,Com experiência,Emprestada,3,moradia
+2026,Grupo Panvel,Com experiência,Financiada,4,moradia
+2026,Grupo Panvel,Com experiência,Ocupação,1,moradia
+2026,Grupo Panvel,Com experiência,Própria,29,moradia
+2026,Grupo Panvel,Sem experiência,Alugada,26,moradia
+2026,Grupo Panvel,Sem experiência,Emprestada,11,moradia
+2026,Grupo Panvel,Sem experiência,Financiada,5,moradia
+2026,Grupo Panvel,Sem experiência,Ocupação,1,moradia
+2026,Grupo Panvel,Sem experiência,Própria,91,moradia
+2026,Hub - Assistente Administrativo,Com experiência,Alugada,12,moradia
+2026,Hub - Assistente Administrativo,Com experiência,Emprestada,3,moradia
+2026,Hub - Assistente Administrativo,Com experiência,Financiada,1,moradia
+2026,Hub - Assistente Administrativo,Com experiência,Própria,60,moradia
+2026,Hub - Assistente Administrativo,Sem experiência,Abrigo,2,moradia
+2026,Hub - Assistente Administrativo,Sem experiência,Alugada,31,moradia
+2026,Hub - Assistente Administrativo,Sem experiência,Emprestada,12,moradia
+2026,Hub - Assistente Administrativo,Sem experiência,Financiada,4,moradia
+2026,Hub - Assistente Administrativo,Sem experiência,Ocupação,5,moradia
+2026,Hub - Assistente Administrativo,Sem experiência,Própria,88,moradia
+2026,Hub - Serviços de Comércio,Com experiência,Alugada,2,moradia
+2026,Hub - Serviços de Comércio,Com experiência,Emprestada,1,moradia
+2026,Hub - Serviços de Comércio,Com experiência,Ocupação,1,moradia
+2026,Hub - Serviços de Comércio,Com experiência,Própria,10,moradia
+2026,Hub - Serviços de Comércio,Sem experiência,Abrigo,1,moradia
+2026,Hub - Serviços de Comércio,Sem experiência,Alugada,9,moradia
+2026,Hub - Serviços de Comércio,Sem experiência,Emprestada,6,moradia
+2026,Hub - Serviços de Comércio,Sem experiência,Financiada,3,moradia
+2026,Hub - Serviços de Comércio,Sem experiência,Própria,22,moradia
+2026,Ilha da Pintada,Com experiência,Alugada,7,moradia
+2026,Ilha da Pintada,Com experiência,Emprestada,4,moradia
+2026,Ilha da Pintada,Com experiência,Própria,27,moradia
+2026,Ilha da Pintada,Sem experiência,Alugada,17,moradia
+2026,Ilha da Pintada,Sem experiência,Emprestada,4,moradia
+2026,Ilha da Pintada,Sem experiência,Financiada,7,moradia
+2026,Ilha da Pintada,Sem experiência,Ocupação,1,moradia
+2026,Ilha da Pintada,Sem experiência,Própria,61,moradia
+2026,InBetta,Com experiência,Alugada,9,moradia
+2026,InBetta,Com experiência,Emprestada,2,moradia
+2026,InBetta,Com experiência,Financiada,2,moradia
+2026,InBetta,Com experiência,Própria,24,moradia
+2026,InBetta,Sem experiência,Alugada,28,moradia
+2026,InBetta,Sem experiência,Emprestada,7,moradia
+2026,InBetta,Sem experiência,Financiada,6,moradia
+2026,InBetta,Sem experiência,Ocupação,4,moradia
+2026,InBetta,Sem experiência,Própria,52,moradia
+2026,Instituto Horizonte,Com experiência,Alugada,1,moradia
+2026,Instituto Horizonte,Com experiência,Financiada,2,moradia
+2026,Instituto Horizonte,Com experiência,Ocupação,1,moradia
+2026,Instituto Horizonte,Com experiência,Própria,6,moradia
+2026,Instituto Horizonte,Sem experiência,Alugada,12,moradia
+2026,Instituto Horizonte,Sem experiência,Emprestada,3,moradia
+2026,Instituto Horizonte,Sem experiência,Financiada,6,moradia
+2026,Instituto Horizonte,Sem experiência,Ocupação,5,moradia
+2026,Instituto Horizonte,Sem experiência,Própria,31,moradia
+2026,Kaizen,Com experiência,Alugada,2,moradia
+2026,Kaizen,Com experiência,Emprestada,1,moradia
+2026,Kaizen,Com experiência,Própria,5,moradia
+2026,Kaizen,Sem experiência,Alugada,5,moradia
+2026,Kaizen,Sem experiência,Emprestada,7,moradia
+2026,Kaizen,Sem experiência,Financiada,2,moradia
+2026,Kaizen,Sem experiência,Própria,10,moradia
+2026,Linck Máquinas,Com experiência,Alugada,4,moradia
+2026,Linck Máquinas,Com experiência,Emprestada,2,moradia
+2026,Linck Máquinas,Com experiência,Própria,20,moradia
+2026,Linck Máquinas,Sem experiência,Alugada,11,moradia
+2026,Linck Máquinas,Sem experiência,Emprestada,1,moradia
+2026,Linck Máquinas,Sem experiência,Financiada,4,moradia
+2026,Linck Máquinas,Sem experiência,Ocupação,1,moradia
+2026,Linck Máquinas,Sem experiência,Própria,41,moradia
+2026,Midea Carrier,Com experiência,Alugada,16,moradia
+2026,Midea Carrier,Com experiência,Emprestada,10,moradia
+2026,Midea Carrier,Com experiência,Financiada,4,moradia
+2026,Midea Carrier,Com experiência,Ocupação,5,moradia
+2026,Midea Carrier,Com experiência,Própria,51,moradia
+2026,Midea Carrier,Sem experiência,Alugada,33,moradia
+2026,Midea Carrier,Sem experiência,Emprestada,13,moradia
+2026,Midea Carrier,Sem experiência,Financiada,14,moradia
+2026,Midea Carrier,Sem experiência,Ocupação,5,moradia
+2026,Midea Carrier,Sem experiência,Própria,77,moradia
+2026,Paróquia São José,Com experiência,Alugada,12,moradia
+2026,Paróquia São José,Com experiência,Emprestada,5,moradia
+2026,Paróquia São José,Com experiência,Financiada,2,moradia
+2026,Paróquia São José,Com experiência,Própria,23,moradia
+2026,Paróquia São José,Sem experiência,Abrigo,1,moradia
+2026,Paróquia São José,Sem experiência,Alugada,24,moradia
+2026,Paróquia São José,Sem experiência,Emprestada,7,moradia
+2026,Paróquia São José,Sem experiência,Financiada,3,moradia
+2026,Paróquia São José,Sem experiência,Ocupação,1,moradia
+2026,Paróquia São José,Sem experiência,Própria,59,moradia
+2026,Procempa,Com experiência,Alugada,9,moradia
+2026,Procempa,Com experiência,Emprestada,1,moradia
+2026,Procempa,Com experiência,Financiada,1,moradia
+2026,Procempa,Com experiência,Ocupação,2,moradia
+2026,Procempa,Com experiência,Própria,31,moradia
+2026,Procempa,Sem experiência,Abrigo,4,moradia
+2026,Procempa,Sem experiência,Alugada,28,moradia
+2026,Procempa,Sem experiência,Emprestada,11,moradia
+2026,Procempa,Sem experiência,Financiada,11,moradia
+2026,Procempa,Sem experiência,Ocupação,6,moradia
+2026,Procempa,Sem experiência,Própria,79,moradia
+2026,Soul,Com experiência,Alugada,17,moradia
+2026,Soul,Com experiência,Emprestada,5,moradia
+2026,Soul,Com experiência,Financiada,5,moradia
+2026,Soul,Com experiência,Ocupação,5,moradia
+2026,Soul,Com experiência,Própria,30,moradia
+2026,Soul,Sem experiência,Abrigo,3,moradia
+2026,Soul,Sem experiência,Alugada,84,moradia
+2026,Soul,Sem experiência,Emprestada,62,moradia
+2026,Soul,Sem experiência,Financiada,16,moradia
+2026,Soul,Sem experiência,Ocupação,9,moradia
+2026,Soul,Sem experiência,Própria,232,moradia
+2026,Sulgás,Com experiência,Abrigo,1,moradia
+2026,Sulgás,Com experiência,Alugada,15,moradia
+2026,Sulgás,Com experiência,Emprestada,8,moradia
+2026,Sulgás,Com experiência,Financiada,2,moradia
+2026,Sulgás,Com experiência,Ocupação,2,moradia
+2026,Sulgás,Com experiência,Própria,58,moradia
+2026,Sulgás,Sem experiência,Abrigo,3,moradia
+2026,Sulgás,Sem experiência,Alugada,42,moradia
+2026,Sulgás,Sem experiência,Emprestada,18,moradia
+2026,Sulgás,Sem experiência,Financiada,6,moradia
+2026,Sulgás,Sem experiência,Ocupação,7,moradia
+2026,Sulgás,Sem experiência,Própria,84,moradia
+2026,Tribunal de Justiça,Com experiência,Abrigo,2,moradia
+2026,Tribunal de Justiça,Com experiência,Alugada,42,moradia
+2026,Tribunal de Justiça,Com experiência,Emprestada,15,moradia
+2026,Tribunal de Justiça,Com experiência,Financiada,17,moradia
+2026,Tribunal de Justiça,Com experiência,Ocupação,6,moradia
+2026,Tribunal de Justiça,Com experiência,Própria,93,moradia
+2026,Tribunal de Justiça,Sem experiência,Abrigo,7,moradia
+2026,Tribunal de Justiça,Sem experiência,Alugada,68,moradia
+2026,Tribunal de Justiça,Sem experiência,Emprestada,34,moradia
+2026,Tribunal de Justiça,Sem experiência,Financiada,29,moradia
+2026,Tribunal de Justiça,Sem experiência,Ocupação,10,moradia
+2026,Tribunal de Justiça,Sem experiência,Própria,185,moradia
+2026,Unicred,Com experiência,Alugada,12,moradia
+2026,Unicred,Com experiência,Emprestada,1,moradia
+2026,Unicred,Com experiência,Financiada,3,moradia
+2026,Unicred,Com experiência,Ocupação,2,moradia
+2026,Unicred,Com experiência,Própria,41,moradia
+2026,Unicred,Sem experiência,Abrigo,1,moradia
+2026,Unicred,Sem experiência,Alugada,27,moradia
+2026,Unicred,Sem experiência,Emprestada,10,moradia
+2026,Unicred,Sem experiência,Financiada,12,moradia
+2026,Unicred,Sem experiência,Ocupação,3,moradia
+2026,Unicred,Sem experiência,Própria,86,moradia
+2026,Unimed,Com experiência,Alugada,26,moradia
+2026,Unimed,Com experiência,Emprestada,7,moradia
+2026,Unimed,Com experiência,Financiada,2,moradia
+2026,Unimed,Com experiência,Ocupação,4,moradia
+2026,Unimed,Com experiência,Própria,38,moradia
+2026,Unimed,Não informado,Alugada,1,moradia
+2026,Unimed,Sem experiência,Abrigo,1,moradia
+2026,Unimed,Sem experiência,Alugada,39,moradia
+2026,Unimed,Sem experiência,Emprestada,19,moradia
+2026,Unimed,Sem experiência,Financiada,14,moradia
+2026,Unimed,Sem experiência,Ocupação,10,moradia
+2026,Unimed,Sem experiência,Própria,95,moradia
+2026,Yara,Com experiência,Alugada,32,moradia
+2026,Yara,Com experiência,Emprestada,18,moradia
+2026,Yara,Com experiência,Financiada,4,moradia
+2026,Yara,Com experiência,Ocupação,4,moradia
+2026,Yara,Com experiência,Própria,69,moradia
+2026,Yara,Sem experiência,Alugada,18,moradia
+2026,Yara,Sem experiência,Emprestada,12,moradia
+2026,Yara,Sem experiência,Financiada,5,moradia
+2026,Yara,Sem experiência,Ocupação,3,moradia
+2026,Yara,Sem experiência,Própria,74,moradia
+2025,Ambientaly,Com experiência,1º ano EM,5,escolaridade
+2025,Ambientaly,Com experiência,2º ano EM,10,escolaridade
+2025,Ambientaly,Com experiência,3º ano EM,10,escolaridade
+2025,Ambientaly,Com experiência,Até 8º ano EF,1,escolaridade
+2025,Ambientaly,Com experiência,EJA,3,escolaridade
+2025,Ambientaly,Com experiência,EM concluído,16,escolaridade
+2025,Ambientaly,Sem experiência,1º ano EM,43,escolaridade
+2025,Ambientaly,Sem experiência,2º ano EM,71,escolaridade
+2025,Ambientaly,Sem experiência,3º ano EM,32,escolaridade
+2025,Ambientaly,Sem experiência,9º ano EF,15,escolaridade
+2025,Ambientaly,Sem experiência,Até 8º ano EF,11,escolaridade
+2025,Ambientaly,Sem experiência,EJA,11,escolaridade
+2025,Ambientaly,Sem experiência,EM concluído,23,escolaridade
+2025,Banrisul,Com experiência,1º ano EM,12,escolaridade
+2025,Banrisul,Com experiência,2º ano EM,13,escolaridade
+2025,Banrisul,Com experiência,3º ano EM,18,escolaridade
+2025,Banrisul,Com experiência,9º ano EF,1,escolaridade
+2025,Banrisul,Com experiência,Até 8º ano EF,2,escolaridade
+2025,Banrisul,Com experiência,EJA,3,escolaridade
+2025,Banrisul,Com experiência,EM concluído,19,escolaridade
+2025,Banrisul,Não informado,1º ano EM,2,escolaridade
+2025,Banrisul,Não informado,2º ano EM,1,escolaridade
+2025,Banrisul,Não informado,3º ano EM,2,escolaridade
+2025,Banrisul,Não informado,EM concluído,1,escolaridade
+2025,Banrisul,Sem experiência,1º ano EM,98,escolaridade
+2025,Banrisul,Sem experiência,2º ano EM,89,escolaridade
+2025,Banrisul,Sem experiência,3º ano EM,44,escolaridade
+2025,Banrisul,Sem experiência,9º ano EF,43,escolaridade
+2025,Banrisul,Sem experiência,Até 8º ano EF,15,escolaridade
+2025,Banrisul,Sem experiência,EJA,15,escolaridade
+2025,Banrisul,Sem experiência,EM concluído,20,escolaridade
+2025,CJT ESA,Com experiência,1º ano EM,4,escolaridade
+2025,CJT ESA,Com experiência,2º ano EM,9,escolaridade
+2025,CJT ESA,Com experiência,3º ano EM,11,escolaridade
+2025,CJT ESA,Com experiência,EJA,2,escolaridade
+2025,CJT ESA,Com experiência,EM concluído,12,escolaridade
+2025,CJT ESA,Sem experiência,1º ano EM,34,escolaridade
+2025,CJT ESA,Sem experiência,2º ano EM,34,escolaridade
+2025,CJT ESA,Sem experiência,3º ano EM,19,escolaridade
+2025,CJT ESA,Sem experiência,9º ano EF,7,escolaridade
+2025,CJT ESA,Sem experiência,Até 8º ano EF,9,escolaridade
+2025,CJT ESA,Sem experiência,EJA,4,escolaridade
+2025,CJT ESA,Sem experiência,EM concluído,8,escolaridade
+2025,CJT TRT4,Com experiência,1º ano EM,6,escolaridade
+2025,CJT TRT4,Com experiência,2º ano EM,9,escolaridade
+2025,CJT TRT4,Com experiência,3º ano EM,10,escolaridade
+2025,CJT TRT4,Com experiência,9º ano EF,1,escolaridade
+2025,CJT TRT4,Com experiência,EJA,5,escolaridade
+2025,CJT TRT4,Com experiência,EM concluído,21,escolaridade
+2025,CJT TRT4,Sem experiência,1º ano EM,47,escolaridade
+2025,CJT TRT4,Sem experiência,2º ano EM,42,escolaridade
+2025,CJT TRT4,Sem experiência,3º ano EM,18,escolaridade
+2025,CJT TRT4,Sem experiência,9º ano EF,8,escolaridade
+2025,CJT TRT4,Sem experiência,Até 8º ano EF,6,escolaridade
+2025,CJT TRT4,Sem experiência,EJA,7,escolaridade
+2025,CJT TRT4,Sem experiência,EM concluído,11,escolaridade
+2025,Consórcio Cruz Alta,Com experiência,1º ano EM,2,escolaridade
+2025,Consórcio Cruz Alta,Com experiência,2º ano EM,4,escolaridade
+2025,Consórcio Cruz Alta,Com experiência,3º ano EM,7,escolaridade
+2025,Consórcio Cruz Alta,Com experiência,EM concluído,5,escolaridade
+2025,Consórcio Cruz Alta,Não informado,3º ano EM,1,escolaridade
+2025,Consórcio Cruz Alta,Sem experiência,1º ano EM,18,escolaridade
+2025,Consórcio Cruz Alta,Sem experiência,2º ano EM,30,escolaridade
+2025,Consórcio Cruz Alta,Sem experiência,3º ano EM,20,escolaridade
+2025,Consórcio Cruz Alta,Sem experiência,9º ano EF,5,escolaridade
+2025,Consórcio Cruz Alta,Sem experiência,Até 8º ano EF,7,escolaridade
+2025,Consórcio Cruz Alta,Sem experiência,EJA,1,escolaridade
+2025,Consórcio Cruz Alta,Sem experiência,EM concluído,8,escolaridade
+2025,Consórcio Tupanciretã,Com experiência,1º ano EM,1,escolaridade
+2025,Consórcio Tupanciretã,Com experiência,2º ano EM,3,escolaridade
+2025,Consórcio Tupanciretã,Com experiência,3º ano EM,1,escolaridade
+2025,Consórcio Tupanciretã,Com experiência,EM concluído,2,escolaridade
+2025,Consórcio Tupanciretã,Sem experiência,1º ano EM,15,escolaridade
+2025,Consórcio Tupanciretã,Sem experiência,2º ano EM,11,escolaridade
+2025,Consórcio Tupanciretã,Sem experiência,3º ano EM,6,escolaridade
+2025,Consórcio Tupanciretã,Sem experiência,9º ano EF,8,escolaridade
+2025,Consórcio Tupanciretã,Sem experiência,Até 8º ano EF,4,escolaridade
+2025,Consórcio Tupanciretã,Sem experiência,EJA,1,escolaridade
+2025,Consórcio Tupanciretã,Sem experiência,EM concluído,1,escolaridade
+2025,Fundação Francisco Xavier Kunst,Com experiência,1º ano EM,2,escolaridade
+2025,Fundação Francisco Xavier Kunst,Com experiência,2º ano EM,3,escolaridade
+2025,Fundação Francisco Xavier Kunst,Com experiência,3º ano EM,5,escolaridade
+2025,Fundação Francisco Xavier Kunst,Com experiência,EM concluído,2,escolaridade
+2025,Fundação Francisco Xavier Kunst,Sem experiência,1º ano EM,28,escolaridade
+2025,Fundação Francisco Xavier Kunst,Sem experiência,2º ano EM,17,escolaridade
+2025,Fundação Francisco Xavier Kunst,Sem experiência,3º ano EM,6,escolaridade
+2025,Fundação Francisco Xavier Kunst,Sem experiência,9º ano EF,1,escolaridade
+2025,Fundação Francisco Xavier Kunst,Sem experiência,EM concluído,5,escolaridade
+2025,Grupo Fleury,Com experiência,1º ano EM,8,escolaridade
+2025,Grupo Fleury,Com experiência,2º ano EM,19,escolaridade
+2025,Grupo Fleury,Com experiência,3º ano EM,23,escolaridade
+2025,Grupo Fleury,Com experiência,9º ano EF,1,escolaridade
+2025,Grupo Fleury,Com experiência,EJA,11,escolaridade
+2025,Grupo Fleury,Com experiência,EM concluído,24,escolaridade
+2025,Grupo Fleury,Sem experiência,1º ano EM,77,escolaridade
+2025,Grupo Fleury,Sem experiência,2º ano EM,64,escolaridade
+2025,Grupo Fleury,Sem experiência,3º ano EM,15,escolaridade
+2025,Grupo Fleury,Sem experiência,9º ano EF,13,escolaridade
+2025,Grupo Fleury,Sem experiência,Até 8º ano EF,10,escolaridade
+2025,Grupo Fleury,Sem experiência,EJA,15,escolaridade
+2025,Grupo Fleury,Sem experiência,EM concluído,10,escolaridade
+2025,Grupo Navegantes,Com experiência,1º ano EM,9,escolaridade
+2025,Grupo Navegantes,Com experiência,2º ano EM,6,escolaridade
+2025,Grupo Navegantes,Com experiência,3º ano EM,7,escolaridade
+2025,Grupo Navegantes,Com experiência,9º ano EF,1,escolaridade
+2025,Grupo Navegantes,Com experiência,Até 8º ano EF,1,escolaridade
+2025,Grupo Navegantes,Com experiência,EM concluído,2,escolaridade
+2025,Grupo Navegantes,Não informado,1º ano EM,1,escolaridade
+2025,Grupo Navegantes,Não informado,9º ano EF,1,escolaridade
+2025,Grupo Navegantes,Sem experiência,1º ano EM,56,escolaridade
+2025,Grupo Navegantes,Sem experiência,2º ano EM,29,escolaridade
+2025,Grupo Navegantes,Sem experiência,3º ano EM,10,escolaridade
+2025,Grupo Navegantes,Sem experiência,9º ano EF,27,escolaridade
+2025,Grupo Navegantes,Sem experiência,Até 8º ano EF,21,escolaridade
+2025,Grupo Navegantes,Sem experiência,EJA,9,escolaridade
+2025,Grupo Navegantes,Sem experiência,EM concluído,4,escolaridade
+2025,Grupo Panvel,Com experiência,1º ano EM,3,escolaridade
+2025,Grupo Panvel,Com experiência,2º ano EM,3,escolaridade
+2025,Grupo Panvel,Com experiência,3º ano EM,2,escolaridade
+2025,Grupo Panvel,Com experiência,EJA,1,escolaridade
+2025,Grupo Panvel,Não informado,1º ano EM,2,escolaridade
+2025,Grupo Panvel,Não informado,2º ano EM,2,escolaridade
+2025,Grupo Panvel,Sem experiência,1º ano EM,50,escolaridade
+2025,Grupo Panvel,Sem experiência,2º ano EM,17,escolaridade
+2025,Grupo Panvel,Sem experiência,3º ano EM,7,escolaridade
+2025,Grupo Panvel,Sem experiência,9º ano EF,5,escolaridade
+2025,Grupo Panvel,Sem experiência,Até 8º ano EF,2,escolaridade
+2025,Grupo Panvel,Sem experiência,EJA,2,escolaridade
+2025,Grupo Panvel,Sem experiência,EM concluído,1,escolaridade
+2025,Ilha da Pintada,Com experiência,1º ano EM,19,escolaridade
+2025,Ilha da Pintada,Com experiência,2º ano EM,17,escolaridade
+2025,Ilha da Pintada,Com experiência,3º ano EM,9,escolaridade
+2025,Ilha da Pintada,Com experiência,9º ano EF,6,escolaridade
+2025,Ilha da Pintada,Com experiência,Até 8º ano EF,2,escolaridade
+2025,Ilha da Pintada,Com experiência,EJA,5,escolaridade
+2025,Ilha da Pintada,Com experiência,EM concluído,3,escolaridade
+2025,Ilha da Pintada,Não informado,1º ano EM,2,escolaridade
+2025,Ilha da Pintada,Sem experiência,1º ano EM,67,escolaridade
+2025,Ilha da Pintada,Sem experiência,2º ano EM,38,escolaridade
+2025,Ilha da Pintada,Sem experiência,3º ano EM,12,escolaridade
+2025,Ilha da Pintada,Sem experiência,9º ano EF,48,escolaridade
+2025,Ilha da Pintada,Sem experiência,Até 8º ano EF,57,escolaridade
+2025,Ilha da Pintada,Sem experiência,EJA,9,escolaridade
+2025,Ilha da Pintada,Sem experiência,EM concluído,5,escolaridade
+2025,InBetta,Com experiência,1º ano EM,3,escolaridade
+2025,InBetta,Com experiência,2º ano EM,6,escolaridade
+2025,InBetta,Com experiência,3º ano EM,7,escolaridade
+2025,InBetta,Com experiência,EJA,4,escolaridade
+2025,InBetta,Com experiência,EM concluído,6,escolaridade
+2025,InBetta,Sem experiência,1º ano EM,43,escolaridade
+2025,InBetta,Sem experiência,2º ano EM,37,escolaridade
+2025,InBetta,Sem experiência,3º ano EM,18,escolaridade
+2025,InBetta,Sem experiência,9º ano EF,11,escolaridade
+2025,InBetta,Sem experiência,Até 8º ano EF,2,escolaridade
+2025,InBetta,Sem experiência,EJA,8,escolaridade
+2025,InBetta,Sem experiência,EM concluído,5,escolaridade
+2025,Instituto Lojas Renner,Com experiência,1º ano EM,18,escolaridade
+2025,Instituto Lojas Renner,Com experiência,2º ano EM,22,escolaridade
+2025,Instituto Lojas Renner,Com experiência,3º ano EM,21,escolaridade
+2025,Instituto Lojas Renner,Com experiência,9º ano EF,3,escolaridade
+2025,Instituto Lojas Renner,Com experiência,Até 8º ano EF,3,escolaridade
+2025,Instituto Lojas Renner,Com experiência,EJA,8,escolaridade
+2025,Instituto Lojas Renner,Com experiência,EM concluído,15,escolaridade
+2025,Instituto Lojas Renner,Sem experiência,1º ano EM,96,escolaridade
+2025,Instituto Lojas Renner,Sem experiência,2º ano EM,80,escolaridade
+2025,Instituto Lojas Renner,Sem experiência,3º ano EM,37,escolaridade
+2025,Instituto Lojas Renner,Sem experiência,9º ano EF,30,escolaridade
+2025,Instituto Lojas Renner,Sem experiência,Até 8º ano EF,21,escolaridade
+2025,Instituto Lojas Renner,Sem experiência,EJA,13,escolaridade
+2025,Instituto Lojas Renner,Sem experiência,EM concluído,11,escolaridade
+2025,Kaizen,Com experiência,1º ano EM,3,escolaridade
+2025,Kaizen,Com experiência,2º ano EM,5,escolaridade
+2025,Kaizen,Com experiência,3º ano EM,3,escolaridade
+2025,Kaizen,Com experiência,9º ano EF,1,escolaridade
+2025,Kaizen,Com experiência,EJA,7,escolaridade
+2025,Kaizen,Com experiência,EM concluído,1,escolaridade
+2025,Kaizen,Sem experiência,1º ano EM,13,escolaridade
+2025,Kaizen,Sem experiência,2º ano EM,15,escolaridade
+2025,Kaizen,Sem experiência,3º ano EM,2,escolaridade
+2025,Kaizen,Sem experiência,9º ano EF,3,escolaridade
+2025,Kaizen,Sem experiência,Até 8º ano EF,2,escolaridade
+2025,Kaizen,Sem experiência,EJA,1,escolaridade
+2025,Linck Máquinas,Com experiência,1º ano EM,1,escolaridade
+2025,Linck Máquinas,Com experiência,2º ano EM,4,escolaridade
+2025,Linck Máquinas,Com experiência,3º ano EM,2,escolaridade
+2025,Linck Máquinas,Com experiência,EJA,1,escolaridade
+2025,Linck Máquinas,Com experiência,EM concluído,1,escolaridade
+2025,Linck Máquinas,Não informado,1º ano EM,1,escolaridade
+2025,Linck Máquinas,Não informado,2º ano EM,3,escolaridade
+2025,Linck Máquinas,Não informado,9º ano EF,1,escolaridade
+2025,Linck Máquinas,Não informado,EJA,1,escolaridade
+2025,Linck Máquinas,Sem experiência,1º ano EM,31,escolaridade
+2025,Linck Máquinas,Sem experiência,2º ano EM,11,escolaridade
+2025,Linck Máquinas,Sem experiência,3º ano EM,8,escolaridade
+2025,Linck Máquinas,Sem experiência,9º ano EF,9,escolaridade
+2025,Linck Máquinas,Sem experiência,Até 8º ano EF,8,escolaridade
+2025,Linck Máquinas,Sem experiência,EJA,4,escolaridade
+2025,Linck Máquinas,Sem experiência,EM concluído,5,escolaridade
+2025,Midea Carrier,Com experiência,1º ano EM,9,escolaridade
+2025,Midea Carrier,Com experiência,2º ano EM,15,escolaridade
+2025,Midea Carrier,Com experiência,3º ano EM,24,escolaridade
+2025,Midea Carrier,Com experiência,9º ano EF,1,escolaridade
+2025,Midea Carrier,Com experiência,Até 8º ano EF,1,escolaridade
+2025,Midea Carrier,Com experiência,EJA,11,escolaridade
+2025,Midea Carrier,Com experiência,EM concluído,28,escolaridade
+2025,Midea Carrier,Sem experiência,1º ano EM,44,escolaridade
+2025,Midea Carrier,Sem experiência,2º ano EM,44,escolaridade
+2025,Midea Carrier,Sem experiência,3º ano EM,31,escolaridade
+2025,Midea Carrier,Sem experiência,9º ano EF,21,escolaridade
+2025,Midea Carrier,Sem experiência,Até 8º ano EF,6,escolaridade
+2025,Midea Carrier,Sem experiência,EJA,7,escolaridade
+2025,Midea Carrier,Sem experiência,EM concluído,23,escolaridade
+2025,Paróquia São José,Com experiência,1º ano EM,26,escolaridade
+2025,Paróquia São José,Com experiência,2º ano EM,17,escolaridade
+2025,Paróquia São José,Com experiência,3º ano EM,7,escolaridade
+2025,Paróquia São José,Com experiência,9º ano EF,2,escolaridade
+2025,Paróquia São José,Com experiência,EJA,3,escolaridade
+2025,Paróquia São José,Com experiência,EM concluído,1,escolaridade
+2025,Paróquia São José,Sem experiência,1º ano EM,42,escolaridade
+2025,Paróquia São José,Sem experiência,2º ano EM,23,escolaridade
+2025,Paróquia São José,Sem experiência,3º ano EM,7,escolaridade
+2025,Paróquia São José,Sem experiência,9º ano EF,22,escolaridade
+2025,Paróquia São José,Sem experiência,Até 8º ano EF,14,escolaridade
+2025,Paróquia São José,Sem experiência,EJA,1,escolaridade
+2025,Paróquia São José,Sem experiência,EM concluído,1,escolaridade
+2025,Procempa,Com experiência,1º ano EM,18,escolaridade
+2025,Procempa,Com experiência,2º ano EM,13,escolaridade
+2025,Procempa,Com experiência,3º ano EM,14,escolaridade
+2025,Procempa,Com experiência,9º ano EF,2,escolaridade
+2025,Procempa,Com experiência,Até 8º ano EF,1,escolaridade
+2025,Procempa,Com experiência,EJA,2,escolaridade
+2025,Procempa,Com experiência,EM concluído,7,escolaridade
+2025,Procempa,Não informado,1º ano EM,1,escolaridade
+2025,Procempa,Não informado,2º ano EM,1,escolaridade
+2025,Procempa,Não informado,9º ano EF,1,escolaridade
+2025,Procempa,Sem experiência,1º ano EM,93,escolaridade
+2025,Procempa,Sem experiência,2º ano EM,45,escolaridade
+2025,Procempa,Sem experiência,3º ano EM,23,escolaridade
+2025,Procempa,Sem experiência,9º ano EF,41,escolaridade
+2025,Procempa,Sem experiência,Até 8º ano EF,22,escolaridade
+2025,Procempa,Sem experiência,EJA,10,escolaridade
+2025,Procempa,Sem experiência,EM concluído,8,escolaridade
+2025,Refinaria de Petróleo,Com experiência,1º ano EM,3,escolaridade
+2025,Refinaria de Petróleo,Com experiência,2º ano EM,10,escolaridade
+2025,Refinaria de Petróleo,Com experiência,3º ano EM,14,escolaridade
+2025,Refinaria de Petróleo,Com experiência,9º ano EF,2,escolaridade
+2025,Refinaria de Petróleo,Com experiência,Até 8º ano EF,1,escolaridade
+2025,Refinaria de Petróleo,Com experiência,EJA,9,escolaridade
+2025,Refinaria de Petróleo,Com experiência,EM concluído,75,escolaridade
+2025,Refinaria de Petróleo,Sem experiência,1º ano EM,22,escolaridade
+2025,Refinaria de Petróleo,Sem experiência,2º ano EM,22,escolaridade
+2025,Refinaria de Petróleo,Sem experiência,3º ano EM,28,escolaridade
+2025,Refinaria de Petróleo,Sem experiência,9º ano EF,3,escolaridade
+2025,Refinaria de Petróleo,Sem experiência,Até 8º ano EF,4,escolaridade
+2025,Refinaria de Petróleo,Sem experiência,EJA,8,escolaridade
+2025,Refinaria de Petróleo,Sem experiência,EM concluído,46,escolaridade
+2025,Santa Teresinha,Com experiência,1º ano EM,2,escolaridade
+2025,Santa Teresinha,Com experiência,2º ano EM,1,escolaridade
+2025,Santa Teresinha,Com experiência,3º ano EM,1,escolaridade
+2025,Santa Teresinha,Com experiência,EM concluído,3,escolaridade
+2025,Santa Teresinha,Não informado,2º ano EM,1,escolaridade
+2025,Santa Teresinha,Não informado,Até 8º ano EF,1,escolaridade
+2025,Santa Teresinha,Não informado,EM concluído,2,escolaridade
+2025,Santa Teresinha,Sem experiência,1º ano EM,12,escolaridade
+2025,Santa Teresinha,Sem experiência,2º ano EM,10,escolaridade
+2025,Santa Teresinha,Sem experiência,3º ano EM,2,escolaridade
+2025,Santa Teresinha,Sem experiência,9º ano EF,11,escolaridade
+2025,Santa Teresinha,Sem experiência,Até 8º ano EF,3,escolaridade
+2025,Santa Teresinha,Sem experiência,EJA,1,escolaridade
+2025,Soul,Com experiência,1º ano EM,14,escolaridade
+2025,Soul,Com experiência,2º ano EM,14,escolaridade
+2025,Soul,Com experiência,3º ano EM,14,escolaridade
+2025,Soul,Com experiência,9º ano EF,4,escolaridade
+2025,Soul,Com experiência,Até 8º ano EF,2,escolaridade
+2025,Soul,Com experiência,EJA,4,escolaridade
+2025,Soul,Com experiência,EM concluído,5,escolaridade
+2025,Soul,Sem experiência,1º ano EM,185,escolaridade
+2025,Soul,Sem experiência,2º ano EM,95,escolaridade
+2025,Soul,Sem experiência,3º ano EM,36,escolaridade
+2025,Soul,Sem experiência,9º ano EF,74,escolaridade
+2025,Soul,Sem experiência,Até 8º ano EF,33,escolaridade
+2025,Soul,Sem experiência,EJA,17,escolaridade
+2025,Soul,Sem experiência,EM concluído,8,escolaridade
+2025,Sulgás,Com experiência,1º ano EM,5,escolaridade
+2025,Sulgás,Com experiência,2º ano EM,12,escolaridade
+2025,Sulgás,Com experiência,3º ano EM,10,escolaridade
+2025,Sulgás,Com experiência,EJA,1,escolaridade
+2025,Sulgás,Com experiência,EM concluído,3,escolaridade
+2025,Sulgás,Sem experiência,1º ano EM,42,escolaridade
+2025,Sulgás,Sem experiência,2º ano EM,52,escolaridade
+2025,Sulgás,Sem experiência,3º ano EM,17,escolaridade
+2025,Sulgás,Sem experiência,9º ano EF,15,escolaridade
+2025,Sulgás,Sem experiência,Até 8º ano EF,15,escolaridade
+2025,Sulgás,Sem experiência,EJA,4,escolaridade
+2025,Sulgás,Sem experiência,EM concluído,12,escolaridade
+2025,Tribunal de Justiça,Com experiência,1º ano EM,3,escolaridade
+2025,Tribunal de Justiça,Com experiência,2º ano EM,7,escolaridade
+2025,Tribunal de Justiça,Com experiência,3º ano EM,9,escolaridade
+2025,Tribunal de Justiça,Com experiência,9º ano EF,1,escolaridade
+2025,Tribunal de Justiça,Com experiência,Até 8º ano EF,1,escolaridade
+2025,Tribunal de Justiça,Com experiência,EJA,4,escolaridade
+2025,Tribunal de Justiça,Com experiência,EM concluído,2,escolaridade
+2025,Tribunal de Justiça,Sem experiência,1º ano EM,55,escolaridade
+2025,Tribunal de Justiça,Sem experiência,2º ano EM,34,escolaridade
+2025,Tribunal de Justiça,Sem experiência,3º ano EM,11,escolaridade
+2025,Tribunal de Justiça,Sem experiência,9º ano EF,51,escolaridade
+2025,Tribunal de Justiça,Sem experiência,Até 8º ano EF,30,escolaridade
+2025,Tribunal de Justiça,Sem experiência,EJA,6,escolaridade
+2025,Tribunal de Justiça,Sem experiência,EM concluído,9,escolaridade
+2025,Unicred,Com experiência,1º ano EM,3,escolaridade
+2025,Unicred,Com experiência,2º ano EM,4,escolaridade
+2025,Unicred,Com experiência,3º ano EM,3,escolaridade
+2025,Unicred,Não informado,2º ano EM,3,escolaridade
+2025,Unicred,Sem experiência,1º ano EM,25,escolaridade
+2025,Unicred,Sem experiência,2º ano EM,10,escolaridade
+2025,Unicred,Sem experiência,3º ano EM,7,escolaridade
+2025,Unicred,Sem experiência,9º ano EF,10,escolaridade
+2025,Unicred,Sem experiência,Até 8º ano EF,6,escolaridade
+2025,Unicred,Sem experiência,EJA,1,escolaridade
+2025,Unicred,Sem experiência,EM concluído,4,escolaridade
+2025,Unimed,Com experiência,1º ano EM,6,escolaridade
+2025,Unimed,Com experiência,2º ano EM,21,escolaridade
+2025,Unimed,Com experiência,3º ano EM,36,escolaridade
+2025,Unimed,Com experiência,9º ano EF,3,escolaridade
+2025,Unimed,Com experiência,Até 8º ano EF,2,escolaridade
+2025,Unimed,Com experiência,EJA,10,escolaridade
+2025,Unimed,Com experiência,EM concluído,34,escolaridade
+2025,Unimed,Sem experiência,1º ano EM,50,escolaridade
+2025,Unimed,Sem experiência,2º ano EM,95,escolaridade
+2025,Unimed,Sem experiência,3º ano EM,44,escolaridade
+2025,Unimed,Sem experiência,9º ano EF,14,escolaridade
+2025,Unimed,Sem experiência,Até 8º ano EF,7,escolaridade
+2025,Unimed,Sem experiência,EJA,7,escolaridade
+2025,Unimed,Sem experiência,EM concluído,40,escolaridade
+2025,Yara,Com experiência,1º ano EM,5,escolaridade
+2025,Yara,Com experiência,2º ano EM,16,escolaridade
+2025,Yara,Com experiência,3º ano EM,25,escolaridade
+2025,Yara,Com experiência,EJA,9,escolaridade
+2025,Yara,Com experiência,EM concluído,111,escolaridade
+2025,Yara,Sem experiência,1º ano EM,36,escolaridade
+2025,Yara,Sem experiência,2º ano EM,49,escolaridade
+2025,Yara,Sem experiência,3º ano EM,35,escolaridade
+2025,Yara,Sem experiência,9º ano EF,5,escolaridade
+2025,Yara,Sem experiência,Até 8º ano EF,4,escolaridade
+2025,Yara,Sem experiência,EJA,7,escolaridade
+2025,Yara,Sem experiência,EM concluído,83,escolaridade
+2026,Ambientaly,Com experiência,1º ano EM,4,escolaridade
+2026,Ambientaly,Com experiência,2º ano EM,3,escolaridade
+2026,Ambientaly,Com experiência,3º ano EM,2,escolaridade
+2026,Ambientaly,Com experiência,EJA,2,escolaridade
+2026,Ambientaly,Com experiência,EM concluído,4,escolaridade
+2026,Ambientaly,Sem experiência,1º ano EM,45,escolaridade
+2026,Ambientaly,Sem experiência,2º ano EM,30,escolaridade
+2026,Ambientaly,Sem experiência,3º ano EM,6,escolaridade
+2026,Ambientaly,Sem experiência,9º ano EF,9,escolaridade
+2026,Ambientaly,Sem experiência,Até 8º ano EF,4,escolaridade
+2026,Ambientaly,Sem experiência,EJA,8,escolaridade
+2026,Ambientaly,Sem experiência,EM concluído,5,escolaridade
+2026,Banrisul,Com experiência,1º ano EM,19,escolaridade
+2026,Banrisul,Com experiência,2º ano EM,30,escolaridade
+2026,Banrisul,Com experiência,3º ano EM,30,escolaridade
+2026,Banrisul,Com experiência,9º ano EF,4,escolaridade
+2026,Banrisul,Com experiência,EJA,12,escolaridade
+2026,Banrisul,Com experiência,EM concluído,28,escolaridade
+2026,Banrisul,Sem experiência,1º ano EM,47,escolaridade
+2026,Banrisul,Sem experiência,2º ano EM,73,escolaridade
+2026,Banrisul,Sem experiência,3º ano EM,36,escolaridade
+2026,Banrisul,Sem experiência,9º ano EF,17,escolaridade
+2026,Banrisul,Sem experiência,Até 8º ano EF,9,escolaridade
+2026,Banrisul,Sem experiência,EJA,12,escolaridade
+2026,Banrisul,Sem experiência,EM concluído,13,escolaridade
+2026,CJT ESA,Com experiência,1º ano EM,8,escolaridade
+2026,CJT ESA,Com experiência,2º ano EM,15,escolaridade
+2026,CJT ESA,Com experiência,3º ano EM,10,escolaridade
+2026,CJT ESA,Com experiência,9º ano EF,4,escolaridade
+2026,CJT ESA,Com experiência,Até 8º ano EF,2,escolaridade
+2026,CJT ESA,Com experiência,EJA,3,escolaridade
+2026,CJT ESA,Com experiência,EM concluído,8,escolaridade
+2026,CJT ESA,Sem experiência,1º ano EM,32,escolaridade
+2026,CJT ESA,Sem experiência,2º ano EM,31,escolaridade
+2026,CJT ESA,Sem experiência,3º ano EM,13,escolaridade
+2026,CJT ESA,Sem experiência,9º ano EF,17,escolaridade
+2026,CJT ESA,Sem experiência,Até 8º ano EF,6,escolaridade
+2026,CJT ESA,Sem experiência,EJA,2,escolaridade
+2026,CJT ESA,Sem experiência,EM concluído,4,escolaridade
+2026,CJT TRT4,Com experiência,1º ano EM,18,escolaridade
+2026,CJT TRT4,Com experiência,2º ano EM,19,escolaridade
+2026,CJT TRT4,Com experiência,3º ano EM,26,escolaridade
+2026,CJT TRT4,Com experiência,9º ano EF,2,escolaridade
+2026,CJT TRT4,Com experiência,Até 8º ano EF,3,escolaridade
+2026,CJT TRT4,Com experiência,EJA,7,escolaridade
+2026,CJT TRT4,Com experiência,EM concluído,13,escolaridade
+2026,CJT TRT4,Sem experiência,1º ano EM,59,escolaridade
+2026,CJT TRT4,Sem experiência,2º ano EM,50,escolaridade
+2026,CJT TRT4,Sem experiência,3º ano EM,19,escolaridade
+2026,CJT TRT4,Sem experiência,9º ano EF,19,escolaridade
+2026,CJT TRT4,Sem experiência,Até 8º ano EF,10,escolaridade
+2026,CJT TRT4,Sem experiência,EJA,10,escolaridade
+2026,CJT TRT4,Sem experiência,EM concluído,5,escolaridade
+2026,Consórcio Cruz Alta,Com experiência,1º ano EM,2,escolaridade
+2026,Consórcio Cruz Alta,Com experiência,2º ano EM,3,escolaridade
+2026,Consórcio Cruz Alta,Com experiência,3º ano EM,6,escolaridade
+2026,Consórcio Cruz Alta,Com experiência,Até 8º ano EF,1,escolaridade
+2026,Consórcio Cruz Alta,Com experiência,EM concluído,5,escolaridade
+2026,Consórcio Cruz Alta,Não informado,3º ano EM,1,escolaridade
+2026,Consórcio Cruz Alta,Sem experiência,1º ano EM,26,escolaridade
+2026,Consórcio Cruz Alta,Sem experiência,2º ano EM,34,escolaridade
+2026,Consórcio Cruz Alta,Sem experiência,3º ano EM,15,escolaridade
+2026,Consórcio Cruz Alta,Sem experiência,9º ano EF,4,escolaridade
+2026,Consórcio Cruz Alta,Sem experiência,EM concluído,6,escolaridade
+2026,Consórcio Tupanciretã,Com experiência,1º ano EM,5,escolaridade
+2026,Consórcio Tupanciretã,Com experiência,2º ano EM,5,escolaridade
+2026,Consórcio Tupanciretã,Com experiência,3º ano EM,6,escolaridade
+2026,Consórcio Tupanciretã,Com experiência,Até 8º ano EF,1,escolaridade
+2026,Consórcio Tupanciretã,Com experiência,EJA,1,escolaridade
+2026,Consórcio Tupanciretã,Com experiência,EM concluído,2,escolaridade
+2026,Consórcio Tupanciretã,Sem experiência,1º ano EM,29,escolaridade
+2026,Consórcio Tupanciretã,Sem experiência,2º ano EM,13,escolaridade
+2026,Consórcio Tupanciretã,Sem experiência,3º ano EM,10,escolaridade
+2026,Consórcio Tupanciretã,Sem experiência,9º ano EF,7,escolaridade
+2026,Consórcio Tupanciretã,Sem experiência,Até 8º ano EF,1,escolaridade
+2026,Consórcio Tupanciretã,Sem experiência,EJA,2,escolaridade
+2026,Consórcio Tupanciretã,Sem experiência,EM concluído,1,escolaridade
+2026,Fundação Francisco Xavier Kunst,Com experiência,1º ano EM,7,escolaridade
+2026,Fundação Francisco Xavier Kunst,Com experiência,2º ano EM,10,escolaridade
+2026,Fundação Francisco Xavier Kunst,Com experiência,3º ano EM,8,escolaridade
+2026,Fundação Francisco Xavier Kunst,Com experiência,9º ano EF,1,escolaridade
+2026,Fundação Francisco Xavier Kunst,Com experiência,EJA,1,escolaridade
+2026,Fundação Francisco Xavier Kunst,Não informado,1º ano EM,1,escolaridade
+2026,Fundação Francisco Xavier Kunst,Sem experiência,1º ano EM,26,escolaridade
+2026,Fundação Francisco Xavier Kunst,Sem experiência,2º ano EM,21,escolaridade
+2026,Fundação Francisco Xavier Kunst,Sem experiência,3º ano EM,7,escolaridade
+2026,Fundação Francisco Xavier Kunst,Sem experiência,EJA,1,escolaridade
+2026,Fundação Francisco Xavier Kunst,Sem experiência,EM concluído,1,escolaridade
+2026,Grupo Fleury,Com experiência,1º ano EM,9,escolaridade
+2026,Grupo Fleury,Com experiência,2º ano EM,28,escolaridade
+2026,Grupo Fleury,Com experiência,3º ano EM,14,escolaridade
+2026,Grupo Fleury,Com experiência,9º ano EF,4,escolaridade
+2026,Grupo Fleury,Com experiência,Até 8º ano EF,1,escolaridade
+2026,Grupo Fleury,Com experiência,EJA,10,escolaridade
+2026,Grupo Fleury,Com experiência,EM concluído,13,escolaridade
+2026,Grupo Fleury,Sem experiência,1º ano EM,67,escolaridade
+2026,Grupo Fleury,Sem experiência,2º ano EM,50,escolaridade
+2026,Grupo Fleury,Sem experiência,3º ano EM,26,escolaridade
+2026,Grupo Fleury,Sem experiência,9º ano EF,24,escolaridade
+2026,Grupo Fleury,Sem experiência,Até 8º ano EF,7,escolaridade
+2026,Grupo Fleury,Sem experiência,EJA,8,escolaridade
+2026,Grupo Fleury,Sem experiência,EM concluído,13,escolaridade
+2026,Grupo Navegantes,Com experiência,1º ano EM,24,escolaridade
+2026,Grupo Navegantes,Com experiência,2º ano EM,34,escolaridade
+2026,Grupo Navegantes,Com experiência,3º ano EM,13,escolaridade
+2026,Grupo Navegantes,Com experiência,9º ano EF,11,escolaridade
+2026,Grupo Navegantes,Com experiência,Até 8º ano EF,2,escolaridade
+2026,Grupo Navegantes,Com experiência,EJA,5,escolaridade
+2026,Grupo Navegantes,Com experiência,EM concluído,13,escolaridade
+2026,Grupo Navegantes,Sem experiência,1º ano EM,49,escolaridade
+2026,Grupo Navegantes,Sem experiência,2º ano EM,35,escolaridade
+2026,Grupo Navegantes,Sem experiência,3º ano EM,8,escolaridade
+2026,Grupo Navegantes,Sem experiência,9º ano EF,19,escolaridade
+2026,Grupo Navegantes,Sem experiência,Até 8º ano EF,14,escolaridade
+2026,Grupo Navegantes,Sem experiência,EJA,12,escolaridade
+2026,Grupo Navegantes,Sem experiência,EM concluído,9,escolaridade
+2026,Grupo Panvel,Com experiência,1º ano EM,10,escolaridade
+2026,Grupo Panvel,Com experiência,2º ano EM,24,escolaridade
+2026,Grupo Panvel,Com experiência,3º ano EM,10,escolaridade
+2026,Grupo Panvel,Com experiência,9º ano EF,2,escolaridade
+2026,Grupo Panvel,Com experiência,EJA,2,escolaridade
+2026,Grupo Panvel,Com experiência,EM concluído,4,escolaridade
+2026,Grupo Panvel,Sem experiência,1º ano EM,54,escolaridade
+2026,Grupo Panvel,Sem experiência,2º ano EM,34,escolaridade
+2026,Grupo Panvel,Sem experiência,3º ano EM,5,escolaridade
+2026,Grupo Panvel,Sem experiência,9º ano EF,14,escolaridade
+2026,Grupo Panvel,Sem experiência,Até 8º ano EF,12,escolaridade
+2026,Grupo Panvel,Sem experiência,EJA,10,escolaridade
+2026,Grupo Panvel,Sem experiência,EM concluído,6,escolaridade
+2026,Hub - Assistente Administrativo,Com experiência,1º ano EM,21,escolaridade
+2026,Hub - Assistente Administrativo,Com experiência,2º ano EM,19,escolaridade
+2026,Hub - Assistente Administrativo,Com experiência,3º ano EM,20,escolaridade
+2026,Hub - Assistente Administrativo,Com experiência,9º ano EF,3,escolaridade
+2026,Hub - Assistente Administrativo,Com experiência,EJA,5,escolaridade
+2026,Hub - Assistente Administrativo,Com experiência,EM concluído,9,escolaridade
+2026,Hub - Assistente Administrativo,Sem experiência,1º ano EM,50,escolaridade
+2026,Hub - Assistente Administrativo,Sem experiência,2º ano EM,41,escolaridade
+2026,Hub - Assistente Administrativo,Sem experiência,3º ano EM,18,escolaridade
+2026,Hub - Assistente Administrativo,Sem experiência,9º ano EF,9,escolaridade
+2026,Hub - Assistente Administrativo,Sem experiência,Até 8º ano EF,6,escolaridade
+2026,Hub - Assistente Administrativo,Sem experiência,EJA,6,escolaridade
+2026,Hub - Assistente Administrativo,Sem experiência,EM concluído,12,escolaridade
+2026,Hub - Serviços de Comércio,Com experiência,1º ano EM,2,escolaridade
+2026,Hub - Serviços de Comércio,Com experiência,2º ano EM,4,escolaridade
+2026,Hub - Serviços de Comércio,Com experiência,3º ano EM,3,escolaridade
+2026,Hub - Serviços de Comércio,Com experiência,9º ano EF,2,escolaridade
+2026,Hub - Serviços de Comércio,Com experiência,EM concluído,3,escolaridade
+2026,Hub - Serviços de Comércio,Sem experiência,1º ano EM,16,escolaridade
+2026,Hub - Serviços de Comércio,Sem experiência,2º ano EM,10,escolaridade
+2026,Hub - Serviços de Comércio,Sem experiência,3º ano EM,3,escolaridade
+2026,Hub - Serviços de Comércio,Sem experiência,9º ano EF,4,escolaridade
+2026,Hub - Serviços de Comércio,Sem experiência,Até 8º ano EF,2,escolaridade
+2026,Hub - Serviços de Comércio,Sem experiência,EJA,5,escolaridade
+2026,Hub - Serviços de Comércio,Sem experiência,EM concluído,1,escolaridade
+2026,Ilha da Pintada,Com experiência,1º ano EM,14,escolaridade
+2026,Ilha da Pintada,Com experiência,2º ano EM,8,escolaridade
+2026,Ilha da Pintada,Com experiência,3º ano EM,7,escolaridade
+2026,Ilha da Pintada,Com experiência,9º ano EF,1,escolaridade
+2026,Ilha da Pintada,Com experiência,Até 8º ano EF,1,escolaridade
+2026,Ilha da Pintada,Com experiência,EJA,3,escolaridade
+2026,Ilha da Pintada,Com experiência,EM concluído,4,escolaridade
+2026,Ilha da Pintada,Sem experiência,1º ano EM,22,escolaridade
+2026,Ilha da Pintada,Sem experiência,2º ano EM,21,escolaridade
+2026,Ilha da Pintada,Sem experiência,3º ano EM,14,escolaridade
+2026,Ilha da Pintada,Sem experiência,9º ano EF,21,escolaridade
+2026,Ilha da Pintada,Sem experiência,Até 8º ano EF,7,escolaridade
+2026,Ilha da Pintada,Sem experiência,EJA,5,escolaridade
+2026,Ilha da Pintada,Sem experiência,EM concluído,2,escolaridade
+2026,InBetta,Com experiência,1º ano EM,9,escolaridade
+2026,InBetta,Com experiência,2º ano EM,7,escolaridade
+2026,InBetta,Com experiência,3º ano EM,10,escolaridade
+2026,InBetta,Com experiência,9º ano EF,1,escolaridade
+2026,InBetta,Com experiência,EJA,3,escolaridade
+2026,InBetta,Com experiência,EM concluído,7,escolaridade
+2026,InBetta,Sem experiência,1º ano EM,33,escolaridade
+2026,InBetta,Sem experiência,2º ano EM,37,escolaridade
+2026,InBetta,Sem experiência,3º ano EM,13,escolaridade
+2026,InBetta,Sem experiência,9º ano EF,8,escolaridade
+2026,InBetta,Sem experiência,Até 8º ano EF,4,escolaridade
+2026,InBetta,Sem experiência,EM concluído,2,escolaridade
+2026,Instituto Horizonte,Com experiência,1º ano EM,3,escolaridade
+2026,Instituto Horizonte,Com experiência,2º ano EM,3,escolaridade
+2026,Instituto Horizonte,Com experiência,3º ano EM,1,escolaridade
+2026,Instituto Horizonte,Com experiência,EJA,1,escolaridade
+2026,Instituto Horizonte,Com experiência,EM concluído,2,escolaridade
+2026,Instituto Horizonte,Sem experiência,1º ano EM,20,escolaridade
+2026,Instituto Horizonte,Sem experiência,2º ano EM,15,escolaridade
+2026,Instituto Horizonte,Sem experiência,3º ano EM,6,escolaridade
+2026,Instituto Horizonte,Sem experiência,9º ano EF,7,escolaridade
+2026,Instituto Horizonte,Sem experiência,Até 8º ano EF,4,escolaridade
+2026,Instituto Horizonte,Sem experiência,EJA,2,escolaridade
+2026,Instituto Horizonte,Sem experiência,EM concluído,4,escolaridade
+2026,Kaizen,Com experiência,2º ano EM,4,escolaridade
+2026,Kaizen,Com experiência,3º ano EM,2,escolaridade
+2026,Kaizen,Com experiência,9º ano EF,1,escolaridade
+2026,Kaizen,Com experiência,EM concluído,1,escolaridade
+2026,Kaizen,Sem experiência,1º ano EM,6,escolaridade
+2026,Kaizen,Sem experiência,2º ano EM,9,escolaridade
+2026,Kaizen,Sem experiência,3º ano EM,3,escolaridade
+2026,Kaizen,Sem experiência,9º ano EF,3,escolaridade
+2026,Kaizen,Sem experiência,Até 8º ano EF,1,escolaridade
+2026,Kaizen,Sem experiência,EJA,2,escolaridade
+2026,Linck Máquinas,Com experiência,1º ano EM,4,escolaridade
+2026,Linck Máquinas,Com experiência,2º ano EM,11,escolaridade
+2026,Linck Máquinas,Com experiência,3º ano EM,5,escolaridade
+2026,Linck Máquinas,Com experiência,9º ano EF,1,escolaridade
+2026,Linck Máquinas,Com experiência,EM concluído,5,escolaridade
+2026,Linck Máquinas,Sem experiência,1º ano EM,23,escolaridade
+2026,Linck Máquinas,Sem experiência,2º ano EM,15,escolaridade
+2026,Linck Máquinas,Sem experiência,3º ano EM,4,escolaridade
+2026,Linck Máquinas,Sem experiência,9º ano EF,8,escolaridade
+2026,Linck Máquinas,Sem experiência,Até 8º ano EF,5,escolaridade
+2026,Linck Máquinas,Sem experiência,EJA,2,escolaridade
+2026,Linck Máquinas,Sem experiência,EM concluído,1,escolaridade
+2026,Midea Carrier,Com experiência,1º ano EM,11,escolaridade
+2026,Midea Carrier,Com experiência,2º ano EM,26,escolaridade
+2026,Midea Carrier,Com experiência,3º ano EM,30,escolaridade
+2026,Midea Carrier,Com experiência,Até 8º ano EF,1,escolaridade
+2026,Midea Carrier,Com experiência,EJA,3,escolaridade
+2026,Midea Carrier,Com experiência,EM concluído,17,escolaridade
+2026,Midea Carrier,Sem experiência,1º ano EM,35,escolaridade
+2026,Midea Carrier,Sem experiência,2º ano EM,46,escolaridade
+2026,Midea Carrier,Sem experiência,3º ano EM,23,escolaridade
+2026,Midea Carrier,Sem experiência,9º ano EF,14,escolaridade
+2026,Midea Carrier,Sem experiência,Até 8º ano EF,2,escolaridade
+2026,Midea Carrier,Sem experiência,EJA,14,escolaridade
+2026,Midea Carrier,Sem experiência,EM concluído,9,escolaridade
+2026,Paróquia São José,Com experiência,1º ano EM,10,escolaridade
+2026,Paróquia São José,Com experiência,2º ano EM,23,escolaridade
+2026,Paróquia São José,Com experiência,3º ano EM,4,escolaridade
+2026,Paróquia São José,Com experiência,9º ano EF,2,escolaridade
+2026,Paróquia São José,Com experiência,Até 8º ano EF,1,escolaridade
+2026,Paróquia São José,Com experiência,EJA,2,escolaridade
+2026,Paróquia São José,Sem experiência,1º ano EM,48,escolaridade
+2026,Paróquia São José,Sem experiência,2º ano EM,19,escolaridade
+2026,Paróquia São José,Sem experiência,3º ano EM,5,escolaridade
+2026,Paróquia São José,Sem experiência,9º ano EF,17,escolaridade
+2026,Paróquia São José,Sem experiência,Até 8º ano EF,3,escolaridade
+2026,Paróquia São José,Sem experiência,EJA,2,escolaridade
+2026,Paróquia São José,Sem experiência,EM concluído,1,escolaridade
+2026,Procempa,Com experiência,1º ano EM,11,escolaridade
+2026,Procempa,Com experiência,2º ano EM,14,escolaridade
+2026,Procempa,Com experiência,3º ano EM,10,escolaridade
+2026,Procempa,Com experiência,EJA,1,escolaridade
+2026,Procempa,Com experiência,EM concluído,8,escolaridade
+2026,Procempa,Sem experiência,1º ano EM,50,escolaridade
+2026,Procempa,Sem experiência,2º ano EM,37,escolaridade
+2026,Procempa,Sem experiência,3º ano EM,11,escolaridade
+2026,Procempa,Sem experiência,9º ano EF,24,escolaridade
+2026,Procempa,Sem experiência,Até 8º ano EF,10,escolaridade
+2026,Procempa,Sem experiência,EJA,4,escolaridade
+2026,Procempa,Sem experiência,EM concluído,4,escolaridade
+2026,Soul,Com experiência,1º ano EM,14,escolaridade
+2026,Soul,Com experiência,2º ano EM,16,escolaridade
+2026,Soul,Com experiência,3º ano EM,14,escolaridade
+2026,Soul,Com experiência,9º ano EF,7,escolaridade
+2026,Soul,Com experiência,Até 8º ano EF,1,escolaridade
+2026,Soul,Com experiência,EJA,6,escolaridade
+2026,Soul,Com experiência,EM concluído,4,escolaridade
+2026,Soul,Sem experiência,1º ano EM,155,escolaridade
+2026,Soul,Sem experiência,2º ano EM,80,escolaridade
+2026,Soul,Sem experiência,3º ano EM,47,escolaridade
+2026,Soul,Sem experiência,9º ano EF,66,escolaridade
+2026,Soul,Sem experiência,Até 8º ano EF,36,escolaridade
+2026,Soul,Sem experiência,EJA,11,escolaridade
+2026,Soul,Sem experiência,EM concluído,13,escolaridade
+2026,Sulgás,Com experiência,1º ano EM,17,escolaridade
+2026,Sulgás,Com experiência,2º ano EM,19,escolaridade
+2026,Sulgás,Com experiência,3º ano EM,24,escolaridade
+2026,Sulgás,Com experiência,9º ano EF,8,escolaridade
+2026,Sulgás,Com experiência,EJA,8,escolaridade
+2026,Sulgás,Com experiência,EM concluído,10,escolaridade
+2026,Sulgás,Sem experiência,1º ano EM,36,escolaridade
+2026,Sulgás,Sem experiência,2º ano EM,55,escolaridade
+2026,Sulgás,Sem experiência,3º ano EM,22,escolaridade
+2026,Sulgás,Sem experiência,9º ano EF,15,escolaridade
+2026,Sulgás,Sem experiência,Até 8º ano EF,12,escolaridade
+2026,Sulgás,Sem experiência,EJA,10,escolaridade
+2026,Sulgás,Sem experiência,EM concluído,10,escolaridade
+2026,Tribunal de Justiça,Com experiência,1º ano EM,17,escolaridade
+2026,Tribunal de Justiça,Com experiência,2º ano EM,47,escolaridade
+2026,Tribunal de Justiça,Com experiência,3º ano EM,47,escolaridade
+2026,Tribunal de Justiça,Com experiência,9º ano EF,2,escolaridade
+2026,Tribunal de Justiça,Com experiência,Até 8º ano EF,1,escolaridade
+2026,Tribunal de Justiça,Com experiência,EJA,15,escolaridade
+2026,Tribunal de Justiça,Com experiência,EM concluído,46,escolaridade
+2026,Tribunal de Justiça,Sem experiência,1º ano EM,72,escolaridade
+2026,Tribunal de Justiça,Sem experiência,2º ano EM,125,escolaridade
+2026,Tribunal de Justiça,Sem experiência,3º ano EM,64,escolaridade
+2026,Tribunal de Justiça,Sem experiência,9º ano EF,17,escolaridade
+2026,Tribunal de Justiça,Sem experiência,Até 8º ano EF,12,escolaridade
+2026,Tribunal de Justiça,Sem experiência,EJA,11,escolaridade
+2026,Tribunal de Justiça,Sem experiência,EM concluído,34,escolaridade
+2026,Unicred,Com experiência,1º ano EM,17,escolaridade
+2026,Unicred,Com experiência,2º ano EM,21,escolaridade
+2026,Unicred,Com experiência,3º ano EM,10,escolaridade
+2026,Unicred,Com experiência,9º ano EF,3,escolaridade
+2026,Unicred,Com experiência,Até 8º ano EF,1,escolaridade
+2026,Unicred,Com experiência,EJA,3,escolaridade
+2026,Unicred,Com experiência,EM concluído,4,escolaridade
+2026,Unicred,Sem experiência,1º ano EM,55,escolaridade
+2026,Unicred,Sem experiência,2º ano EM,33,escolaridade
+2026,Unicred,Sem experiência,3º ano EM,20,escolaridade
+2026,Unicred,Sem experiência,9º ano EF,11,escolaridade
+2026,Unicred,Sem experiência,Até 8º ano EF,10,escolaridade
+2026,Unicred,Sem experiência,EJA,6,escolaridade
+2026,Unicred,Sem experiência,EM concluído,4,escolaridade
+2026,Unimed,Com experiência,1º ano EM,13,escolaridade
+2026,Unimed,Com experiência,2º ano EM,13,escolaridade
+2026,Unimed,Com experiência,3º ano EM,20,escolaridade
+2026,Unimed,Com experiência,9º ano EF,2,escolaridade
+2026,Unimed,Com experiência,EJA,3,escolaridade
+2026,Unimed,Com experiência,EM concluído,26,escolaridade
+2026,Unimed,Não informado,2º ano EM,1,escolaridade
+2026,Unimed,Sem experiência,1º ano EM,40,escolaridade
+2026,Unimed,Sem experiência,2º ano EM,60,escolaridade
+2026,Unimed,Sem experiência,3º ano EM,23,escolaridade
+2026,Unimed,Sem experiência,9º ano EF,15,escolaridade
+2026,Unimed,Sem experiência,Até 8º ano EF,6,escolaridade
+2026,Unimed,Sem experiência,EJA,6,escolaridade
+2026,Unimed,Sem experiência,EM concluído,28,escolaridade
+2026,Yara,Com experiência,1º ano EM,7,escolaridade
+2026,Yara,Com experiência,2º ano EM,8,escolaridade
+2026,Yara,Com experiência,3º ano EM,18,escolaridade
+2026,Yara,Com experiência,EJA,9,escolaridade
+2026,Yara,Com experiência,EM concluído,85,escolaridade
+2026,Yara,Sem experiência,1º ano EM,10,escolaridade
+2026,Yara,Sem experiência,2º ano EM,13,escolaridade
+2026,Yara,Sem experiência,3º ano EM,16,escolaridade
+2026,Yara,Sem experiência,9º ano EF,1,escolaridade
+2026,Yara,Sem experiência,EJA,11,escolaridade
+2026,Yara,Sem experiência,EM concluído,61,escolaridade
+2025,Ambientaly,Com experiência,Não,15,estuda
+2025,Ambientaly,Com experiência,Sim,30,estuda
+2025,Ambientaly,Sem experiência,Não,28,estuda
+2025,Ambientaly,Sem experiência,Sim,178,estuda
+2025,Banrisul,Com experiência,Não,17,estuda
+2025,Banrisul,Com experiência,Sim,51,estuda
+2025,Banrisul,Não informado,Sim,6,estuda
+2025,Banrisul,Sem experiência,Não,20,estuda
+2025,Banrisul,Sem experiência,Sim,304,estuda
+2025,CJT ESA,Com experiência,Não,12,estuda
+2025,CJT ESA,Com experiência,Sim,26,estuda
+2025,CJT ESA,Sem experiência,Não,6,estuda
+2025,CJT ESA,Sem experiência,Sim,109,estuda
+2025,CJT TRT4,Com experiência,Não,20,estuda
+2025,CJT TRT4,Com experiência,Sim,32,estuda
+2025,CJT TRT4,Sem experiência,Não,9,estuda
+2025,CJT TRT4,Sem experiência,Sim,130,estuda
+2025,Consórcio Cruz Alta,Com experiência,Não,3,estuda
+2025,Consórcio Cruz Alta,Com experiência,Sim,15,estuda
+2025,Consórcio Cruz Alta,Não informado,Sim,1,estuda
+2025,Consórcio Cruz Alta,Sem experiência,Não,9,estuda
+2025,Consórcio Cruz Alta,Sem experiência,Sim,80,estuda
+2025,Consórcio Tupanciretã,Com experiência,Não,1,estuda
+2025,Consórcio Tupanciretã,Com experiência,Sim,6,estuda
+2025,Consórcio Tupanciretã,Sem experiência,Não,3,estuda
+2025,Consórcio Tupanciretã,Sem experiência,Sim,43,estuda
+2025,Fundação Francisco Xavier Kunst,Com experiência,Não,3,estuda
+2025,Fundação Francisco Xavier Kunst,Com experiência,Sim,9,estuda
+2025,Fundação Francisco Xavier Kunst,Sem experiência,Não,2,estuda
+2025,Fundação Francisco Xavier Kunst,Sem experiência,Sim,55,estuda
+2025,Grupo Fleury,Com experiência,Não,24,estuda
+2025,Grupo Fleury,Com experiência,Sim,62,estuda
+2025,Grupo Fleury,Sem experiência,Não,14,estuda
+2025,Grupo Fleury,Sem experiência,Sim,190,estuda
+2025,Grupo Navegantes,Com experiência,Não,2,estuda
+2025,Grupo Navegantes,Com experiência,Sim,24,estuda
+2025,Grupo Navegantes,Não informado,Sim,2,estuda
+2025,Grupo Navegantes,Sem experiência,Não,9,estuda
+2025,Grupo Navegantes,Sem experiência,Sim,147,estuda
+2025,Grupo Panvel,Com experiência,Sim,9,estuda
+2025,Grupo Panvel,Não informado,Sim,4,estuda
+2025,Grupo Panvel,Sem experiência,Não,1,estuda
+2025,Grupo Panvel,Sem experiência,Sim,83,estuda
+2025,Ilha da Pintada,Com experiência,Não,3,estuda
+2025,Ilha da Pintada,Com experiência,Sim,58,estuda
+2025,Ilha da Pintada,Não informado,Sim,2,estuda
+2025,Ilha da Pintada,Sem experiência,Não,6,estuda
+2025,Ilha da Pintada,Sem experiência,Sim,230,estuda
+2025,InBetta,Com experiência,Não,7,estuda
+2025,InBetta,Com experiência,Sim,19,estuda
+2025,InBetta,Sem experiência,Não,8,estuda
+2025,InBetta,Sem experiência,Sim,116,estuda
+2025,Instituto Lojas Renner,Com experiência,Não,16,estuda
+2025,Instituto Lojas Renner,Com experiência,Sim,74,estuda
+2025,Instituto Lojas Renner,Sem experiência,Não,16,estuda
+2025,Instituto Lojas Renner,Sem experiência,Sim,272,estuda
+2025,Kaizen,Com experiência,Não,2,estuda
+2025,Kaizen,Com experiência,Sim,18,estuda
+2025,Kaizen,Sem experiência,Não,1,estuda
+2025,Kaizen,Sem experiência,Sim,35,estuda
+2025,Linck Máquinas,Com experiência,Sim,9,estuda
+2025,Linck Máquinas,Não informado,Sim,6,estuda
+2025,Linck Máquinas,Sem experiência,Não,6,estuda
+2025,Linck Máquinas,Sem experiência,Sim,70,estuda
+2025,Midea Carrier,Com experiência,Não,30,estuda
+2025,Midea Carrier,Com experiência,Sim,59,estuda
+2025,Midea Carrier,Sem experiência,Não,29,estuda
+2025,Midea Carrier,Sem experiência,Sim,147,estuda
+2025,Paróquia São José,Com experiência,Não,4,estuda
+2025,Paróquia São José,Com experiência,Sim,52,estuda
+2025,Paróquia São José,Sem experiência,Não,2,estuda
+2025,Paróquia São José,Sem experiência,Sim,108,estuda
+2025,Procempa,Com experiência,Não,9,estuda
+2025,Procempa,Com experiência,Sim,48,estuda
+2025,Procempa,Não informado,Sim,3,estuda
+2025,Procempa,Sem experiência,Não,10,estuda
+2025,Procempa,Sem experiência,Sim,232,estuda
+2025,Refinaria de Petróleo,Com experiência,Não,61,estuda
+2025,Refinaria de Petróleo,Com experiência,Sim,53,estuda
+2025,Refinaria de Petróleo,Sem experiência,Não,48,estuda
+2025,Refinaria de Petróleo,Sem experiência,Sim,85,estuda
+2025,Santa Teresinha,Com experiência,Não,3,estuda
+2025,Santa Teresinha,Com experiência,Sim,4,estuda
+2025,Santa Teresinha,Não informado,Não,3,estuda
+2025,Santa Teresinha,Não informado,Sim,1,estuda
+2025,Santa Teresinha,Sem experiência,Sim,39,estuda
+2025,Soul,Com experiência,Não,11,estuda
+2025,Soul,Com experiência,Sim,46,estuda
+2025,Soul,Sem experiência,Não,12,estuda
+2025,Soul,Sem experiência,Sim,436,estuda
+2025,Sulgás,Com experiência,Não,4,estuda
+2025,Sulgás,Com experiência,Sim,27,estuda
+2025,Sulgás,Sem experiência,Não,9,estuda
+2025,Sulgás,Sem experiência,Sim,148,estuda
+2025,Tribunal de Justiça,Com experiência,Não,2,estuda
+2025,Tribunal de Justiça,Com experiência,Sim,25,estuda
+2025,Tribunal de Justiça,Sem experiência,Não,7,estuda
+2025,Tribunal de Justiça,Sem experiência,Sim,189,estuda
+2025,Unicred,Com experiência,Sim,10,estuda
+2025,Unicred,Não informado,Sim,3,estuda
+2025,Unicred,Sem experiência,Não,4,estuda
+2025,Unicred,Sem experiência,Sim,59,estuda
+2025,Unimed,Com experiência,Não,27,estuda
+2025,Unimed,Com experiência,Sim,85,estuda
+2025,Unimed,Sem experiência,Não,30,estuda
+2025,Unimed,Sem experiência,Sim,227,estuda
+2025,Yara,Com experiência,Não,103,estuda
+2025,Yara,Com experiência,Sim,63,estuda
+2025,Yara,Sem experiência,Não,77,estuda
+2025,Yara,Sem experiência,Sim,142,estuda
+2026,Ambientaly,Com experiência,Não,2,estuda
+2026,Ambientaly,Com experiência,Sim,13,estuda
+2026,Ambientaly,Sem experiência,Não,5,estuda
+2026,Ambientaly,Sem experiência,Sim,102,estuda
+2026,Banrisul,Com experiência,Não,29,estuda
+2026,Banrisul,Com experiência,Sim,94,estuda
+2026,Banrisul,Sem experiência,Não,11,estuda
+2026,Banrisul,Sem experiência,Sim,196,estuda
+2026,CJT ESA,Com experiência,Não,10,estuda
+2026,CJT ESA,Com experiência,Sim,40,estuda
+2026,CJT ESA,Sem experiência,Não,4,estuda
+2026,CJT ESA,Sem experiência,Sim,101,estuda
+2026,CJT TRT4,Com experiência,Não,12,estuda
+2026,CJT TRT4,Com experiência,Sim,76,estuda
+2026,CJT TRT4,Sem experiência,Não,5,estuda
+2026,CJT TRT4,Sem experiência,Sim,167,estuda
+2026,Consórcio Cruz Alta,Com experiência,Não,6,estuda
+2026,Consórcio Cruz Alta,Com experiência,Sim,11,estuda
+2026,Consórcio Cruz Alta,Não informado,Sim,1,estuda
+2026,Consórcio Cruz Alta,Sem experiência,Não,5,estuda
+2026,Consórcio Cruz Alta,Sem experiência,Sim,80,estuda
+2026,Consórcio Tupanciretã,Com experiência,Não,2,estuda
+2026,Consórcio Tupanciretã,Com experiência,Sim,18,estuda
+2026,Consórcio Tupanciretã,Sem experiência,Não,2,estuda
+2026,Consórcio Tupanciretã,Sem experiência,Sim,61,estuda
+2026,Fundação Francisco Xavier Kunst,Com experiência,Não,2,estuda
+2026,Fundação Francisco Xavier Kunst,Com experiência,Sim,25,estuda
+2026,Fundação Francisco Xavier Kunst,Não informado,Sim,1,estuda
+2026,Fundação Francisco Xavier Kunst,Sem experiência,Sim,56,estuda
+2026,Grupo Fleury,Com experiência,Não,15,estuda
+2026,Grupo Fleury,Com experiência,Sim,64,estuda
+2026,Grupo Fleury,Sem experiência,Não,16,estuda
+2026,Grupo Fleury,Sem experiência,Sim,179,estuda
+2026,Grupo Navegantes,Com experiência,Não,13,estuda
+2026,Grupo Navegantes,Com experiência,Sim,89,estuda
+2026,Grupo Navegantes,Sem experiência,Não,10,estuda
+2026,Grupo Navegantes,Sem experiência,Sim,136,estuda
+2026,Grupo Panvel,Com experiência,Não,6,estuda
+2026,Grupo Panvel,Com experiência,Sim,46,estuda
+2026,Grupo Panvel,Sem experiência,Não,13,estuda
+2026,Grupo Panvel,Sem experiência,Sim,122,estuda
+2026,Hub - Assistente Administrativo,Com experiência,Não,10,estuda
+2026,Hub - Assistente Administrativo,Com experiência,Sim,67,estuda
+2026,Hub - Assistente Administrativo,Sem experiência,Não,12,estuda
+2026,Hub - Assistente Administrativo,Sem experiência,Sim,130,estuda
+2026,Hub - Serviços de Comércio,Com experiência,Não,3,estuda
+2026,Hub - Serviços de Comércio,Com experiência,Sim,11,estuda
+2026,Hub - Serviços de Comércio,Sem experiência,Não,1,estuda
+2026,Hub - Serviços de Comércio,Sem experiência,Sim,40,estuda
+2026,Ilha da Pintada,Com experiência,Não,3,estuda
+2026,Ilha da Pintada,Com experiência,Sim,35,estuda
+2026,Ilha da Pintada,Sem experiência,Não,1,estuda
+2026,Ilha da Pintada,Sem experiência,Sim,91,estuda
+2026,InBetta,Com experiência,Não,7,estuda
+2026,InBetta,Com experiência,Sim,30,estuda
+2026,InBetta,Sem experiência,Não,3,estuda
+2026,InBetta,Sem experiência,Sim,94,estuda
+2026,Instituto Horizonte,Com experiência,Não,3,estuda
+2026,Instituto Horizonte,Com experiência,Sim,7,estuda
+2026,Instituto Horizonte,Sem experiência,Não,3,estuda
+2026,Instituto Horizonte,Sem experiência,Sim,55,estuda
+2026,Kaizen,Com experiência,Não,2,estuda
+2026,Kaizen,Com experiência,Sim,6,estuda
+2026,Kaizen,Sem experiência,Sim,24,estuda
+2026,Linck Máquinas,Com experiência,Não,3,estuda
+2026,Linck Máquinas,Com experiência,Sim,23,estuda
+2026,Linck Máquinas,Sem experiência,Não,3,estuda
+2026,Linck Máquinas,Sem experiência,Sim,55,estuda
+2026,Midea Carrier,Com experiência,Não,17,estuda
+2026,Midea Carrier,Com experiência,Sim,71,estuda
+2026,Midea Carrier,Sem experiência,Não,9,estuda
+2026,Midea Carrier,Sem experiência,Sim,134,estuda
+2026,Paróquia São José,Com experiência,Não,2,estuda
+2026,Paróquia São José,Com experiência,Sim,40,estuda
+2026,Paróquia São José,Sem experiência,Não,4,estuda
+2026,Paróquia São José,Sem experiência,Sim,91,estuda
+2026,Procempa,Com experiência,Não,8,estuda
+2026,Procempa,Com experiência,Sim,36,estuda
+2026,Procempa,Sem experiência,Não,5,estuda
+2026,Procempa,Sem experiência,Sim,135,estuda
+2026,Soul,Com experiência,Não,5,estuda
+2026,Soul,Com experiência,Sim,57,estuda
+2026,Soul,Sem experiência,Não,20,estuda
+2026,Soul,Sem experiência,Sim,388,estuda
+2026,Sulgás,Com experiência,Não,9,estuda
+2026,Sulgás,Com experiência,Sim,77,estuda
+2026,Sulgás,Sem experiência,Não,11,estuda
+2026,Sulgás,Sem experiência,Sim,149,estuda
+2026,Tribunal de Justiça,Com experiência,Não,46,estuda
+2026,Tribunal de Justiça,Com experiência,Sim,129,estuda
+2026,Tribunal de Justiça,Sem experiência,Não,31,estuda
+2026,Tribunal de Justiça,Sem experiência,Sim,306,estuda
+2026,Unicred,Com experiência,Não,6,estuda
+2026,Unicred,Com experiência,Sim,53,estuda
+2026,Unicred,Sem experiência,Não,6,estuda
+2026,Unicred,Sem experiência,Sim,133,estuda
+2026,Unimed,Com experiência,Não,18,estuda
+2026,Unimed,Com experiência,Sim,59,estuda
+2026,Unimed,Não informado,Sim,1,estuda
+2026,Unimed,Sem experiência,Não,26,estuda
+2026,Unimed,Sem experiência,Sim,152,estuda
+2026,Yara,Com experiência,Não,66,estuda
+2026,Yara,Com experiência,Sim,61,estuda
+2026,Yara,Sem experiência,Não,53,estuda
+2026,Yara,Sem experiência,Sim,59,estuda
