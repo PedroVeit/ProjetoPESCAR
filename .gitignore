@@ -1,14 +1,4 @@
-﻿# Planilhas com dados pessoais (não versionar)
-data/**/*.xlsx
-data/**/*.xlsm
-data/**/*.zip
-
-# Python
+# planilhas originais tem dados pessoais e nao vao para o github
+dados/brutos/
 __pycache__/
-*.pyc
 .venv/
-venv/
-
-# Sistema
-.DS_Store
-Thumbs.db
