@@ -7,7 +7,7 @@ por quais canais eles chegam às unidades.
 
 **Grupo:** Caihan Garcia, Pedro da Costa Peccolo, Pedro Passero Veit
 
-**Dashboard online:** _(colocar aqui o link do Streamlit Cloud)_
+**Dashboard online:** https://pescar-em-dados.streamlit.app/
 
 ## Perguntas de negócio
 
