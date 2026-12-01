@@ -28,7 +28,8 @@ app.py                  dashboard (Streamlit + Plotly)
 preprocessamento.py     lê as planilhas originais e gera as tabelas agregadas
 dados/brutos/           planilhas originais (NÃO vão para o GitHub - LGPD)
 dados/processados/      tabelas agregadas usadas pelo dashboard
-img/                    logo da Fundação
+img/                    logos oficiais da Fundação (MIV 2026: horizontal com selo de 50 anos, vertical e ícone)
+.streamlit/config.toml  cores do tema (azul Pescar #004E89, do manual de identidade visual)
 ```
 
 ## Como rodar
@@ -63,8 +64,35 @@ streamlit run app.py
   Nenhum dado individual vai para o repositório.
 
 Para incluir um novo ano basta colocar as planilhas novas com o mesmo padrão de
-nome e rodar `python preprocessamento.py` de novo. Se aparecer uma unidade nova
-no NIGE com nome diferente, é só acrescentar uma linha na lista `DE_PARA`.
+nome (`.xlsx` ou `.csv`), incluir o salário mínimo do ano em `SALARIO_MINIMO` e rodar
+`python preprocessamento.py` de novo. Se aparecer uma unidade nova no NIGE com nome
+diferente, é só acrescentar uma linha na lista `DE_PARA`.
+
+## Carregar planilhas de Excel pelo dashboard
+
+A Fundação pode atualizar o painel sem instalar nada:
+
+1. Na barra lateral, abrir **Carregar planilhas de Excel** e enviar as planilhas de
+   inscrição (`.xlsx`, `.xlsm`, `.xls` ou `.csv`). O nome de cada arquivo precisa ter a
+   unidade e o ano, por exemplo `Banrisul 2027.xlsx`.
+2. (Opcional) Enviar o Controle NIGE para ter vagas, matriculados e desistências.
+3. Se o ano for novo, informar o salário mínimo do ano.
+4. O painel roda o mesmo pré-processamento do `preprocessamento.py` na memória e o ano
+   aparece em todos os filtros e comparações. Nenhum dado pessoal é salvo.
+5. Para deixar o ano fixo, clicar em **Baixar dados tratados (CSV)** e colocar os arquivos
+   em `dados/processados/`.
+
+## Anos e arquivos CSV no dashboard
+
+- Os anos disponíveis saem dos próprios CSVs de `dados/processados/`; nada no código
+  depende de 2025 ou 2026. O filtro "Anos da seleção" mostra o nome do CSV de cada ano.
+- Cada tabela pode ficar em um arquivo único (`unidades.csv`) ou em arquivos por ano
+  (`unidades_2027.csv`): o dashboard junta todos os arquivos que começam com o nome da tabela.
+- Também é possível enviar CSVs pela barra lateral ("Adicionar CSV de outro ano"). Se o
+  ano já existir, o arquivo enviado substitui os dados desse ano.
+- A aba "Visão geral" calcula tudo a partir dos CSVs carregados (indicadores, evolução entre
+  os anos e comparação automática com o ano anterior quando um único ano é selecionado).
+- A aba "1. Experiência e concorrência" permite escolher quais dois anos comparar.
 
 ## Publicação
 

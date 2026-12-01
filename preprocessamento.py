@@ -59,8 +59,11 @@ def achar_coluna(colunas, chave):
 
 def nome_da_unidade(arquivo):
     # pega o nome da unidade e o ano pelo nome do arquivo
-    nome = os.path.basename(arquivo).replace(".xlsx", "")
+    nome = os.path.splitext(os.path.basename(arquivo))[0]
     m = re.match(r"(.+?)\s+(20\d\d)", nome)
+    if not m:
+        raise ValueError(f"O arquivo \"{os.path.basename(arquivo)}\" precisa ter o nome da unidade e o "
+                         "ano no nome, por exemplo \"Banrisul 2027.xlsx\".")
     unidade = " ".join(m.group(1).split())
     unidade = unidade.replace("Instituto lojas Renner", "Instituto Lojas Renner")
     unidade = unidade.replace("Linck máquinas", "Linck Máquinas")
@@ -68,12 +71,27 @@ def nome_da_unidade(arquivo):
     return unidade, int(m.group(2))
 
 
-def ler_inscritos():
+def ler_planilha(arquivo):
+    # aceita excel (.xlsx, .xlsm, .xls) e csv (separador , ou ; detectado sozinho)
+    if arquivo.lower().endswith(".csv"):
+        for cod in ("utf-8-sig", "latin-1"):
+            try:
+                return pd.read_csv(arquivo, sep=None, engine="python", encoding=cod)
+            except UnicodeDecodeError:
+                continue
+    planilhas = pd.read_excel(arquivo, sheet_name=None)
+    # algumas planilhas tem uma aba vazia entao usamos a aba com mais linhas
+    return max(planilhas.values(), key=len)
+
+
+def ler_inscritos(arquivos=None):
+    # sem lista de arquivos le a pasta dados/brutos/inscritos (uso pelo terminal)
     tabelas = []
-    for arquivo in sorted(glob.glob(os.path.join(PASTA_INSCRITOS, "*.xlsx"))):
-        planilhas = pd.read_excel(arquivo, sheet_name=None)
-        # algumas planilhas tem uma aba vazia entao usamos a aba com mais linhas
-        df = max(planilhas.values(), key=len)
+    if arquivos is None:
+        arquivos = [a for a in glob.glob(os.path.join(PASTA_INSCRITOS, "*"))
+                    if a.lower().endswith((".xlsx", ".xlsm", ".xls", ".csv"))]
+    for arquivo in sorted(arquivos):
+        df = ler_planilha(arquivo)
         df.columns = [sem_acento(c) for c in df.columns]
 
         novo = pd.DataFrame()
@@ -89,6 +107,7 @@ def ler_inscritos():
         unidade, ano = nome_da_unidade(arquivo)
         novo["unidade"] = unidade
         novo["ano"] = ano
+        novo["arquivo_origem"] = os.path.basename(arquivo)
         tabelas.append(novo)
         print(f"  {os.path.basename(arquivo):45s} {len(novo):4d} linhas")
     return pd.concat(tabelas, ignore_index=True)
@@ -155,7 +174,9 @@ def numero(v):
     if isinstance(v, (int, float)):
         return float(v)
     v = re.sub(r"[^0-9,\.]", "", str(v))
-    if v.count(".") == 1 and len(v.split(".")[1]) == 3:  # ponto de milhar
+    if "." in v and "," in v:  # formato brasileiro 1.234,56
+        v = v.replace(".", "")
+    elif v.count(".") == 1 and len(v.split(".")[1]) == 3:  # ponto de milhar
         v = v.replace(".", "")
     v = v.replace(",", ".")
     try:
@@ -208,6 +229,10 @@ def limpar(df):
 
     # renda per capita em salarios minimos do ano
     df["renda_pc"] = df["renda"] / (df["moradores"] + 1)
+    faltando = sorted(set(df["ano"]) - set(SALARIO_MINIMO))
+    if faltando:
+        print(f"  ATENCAO: inclua o salario minimo de {faltando} em SALARIO_MINIMO "
+              "(sem ele a renda em salarios minimos desses anos fica vazia)")
     df["renda_pc_sm"] = df["renda_pc"] / df["ano"].map(SALARIO_MINIMO)
     df["faixa_renda"] = df["renda_pc_sm"].apply(faixa_renda)
 
@@ -279,12 +304,12 @@ def unidade_nige(nome):
     return None
 
 
-def ler_turmas():
-    t = pd.read_excel(ARQUIVO_NIGE, sheet_name="Controle de Turma", header=1)
+def ler_turmas(arquivo=ARQUIVO_NIGE):
+    t = pd.read_excel(arquivo, sheet_name="Controle de Turma", header=1)
     t = t.rename(columns={"Ano Letivo:": "ano", "Nº de Vagas": "vagas",
                           "Nº Matriculados": "matriculados", "Município": "municipio"})
     t["unidade"] = t["Unidade"].apply(unidade_nige)
-    t = t[t["unidade"].notna() & t["ano"].isin(SALARIO_MINIMO.keys())]
+    t = t[t["unidade"].notna() & (t["ano"] >= min(SALARIO_MINIMO))]
     t["municipio"] = t["municipio"].str.strip().str.title().str.replace(" Do ", " do ")
     t["municipio"] = t["municipio"].replace({"Guaiba": "Guaíba", "Tupaciretã": "Tupanciretã"})
     resumo = t.groupby(["ano", "unidade"]).agg(
@@ -301,8 +326,8 @@ MESES = ["JANEIRO", "FEVEREIRO", "MARCO", "ABRIL", "MAIO", "JUNHO", "JULHO",
          "AGOSTO", "SETEMBRO", "OUTUBRO", "NOVEMBRO", "DEZEMBRO"]
 
 
-def ler_desistencias():
-    d = pd.read_excel(ARQUIVO_NIGE, sheet_name="Registro DD", header=1)
+def ler_desistencias(arquivo=ARQUIVO_NIGE):
+    d = pd.read_excel(arquivo, sheet_name="Registro DD", header=1)
     d = d[d["Unidade:"].notna()]  # a primeira linha e um total sem unidade
     d["mes"] = d["Mês"].map(lambda m: MESES.index(sem_acento(m)) + 1 if sem_acento(m) in MESES else np.nan)
     d["motivo"] = d["Motivo"].fillna("Não informado")
@@ -396,6 +421,34 @@ def tabela_completude(df):
     campos = ["experiencia", "sexo", "idade", "renda_pc_sm", "moradia", "escolaridade", "estuda", "canal"]
     return (df.groupby("ano")[campos].apply(lambda g: g.notna().mean() * 100).round(1)
               .reset_index().melt(id_vars="ano", var_name="campo", value_name="pct_preenchido"))
+
+
+def processar(arquivos_inscritos, arquivo_nige=None, municipios=None, salarios=None):
+    # usado pelo dashboard quando a Fundacao envia as planilhas de Excel pela tela.
+    # tudo acontece na memoria: nenhum dado individual e salvo.
+    # devolve as mesmas tabelas agregadas que o terminal salva em dados/processados/
+    if salarios:
+        SALARIO_MINIMO.update({int(k): v for k, v in salarios.items()})
+    df = limpar(ler_inscritos(arquivos_inscritos))
+    origem = df.groupby(["ano", "unidade"])["arquivo_origem"].first()
+    vazio_turmas = pd.DataFrame({"ano": pd.Series(dtype="int64"), "unidade": pd.Series(dtype=object),
+                                 "vagas": pd.Series(dtype=float), "matriculados": pd.Series(dtype=float),
+                                 "turmas": pd.Series(dtype=float), "status": pd.Series(dtype=object)})
+    turmas, munis = (ler_turmas(arquivo_nige) if arquivo_nige else (vazio_turmas, pd.Series(dtype=str)))
+    if municipios is not None:
+        munis = pd.concat([munis, pd.Series(municipios)]).groupby(level=0).first()
+    tabelas = {
+        "unidades": tabela_unidades(df, turmas, munis),
+        "perfil": tabela_perfil(df),
+        "canais": tabela_canais(df),
+        "renda": tabela_renda(df),
+        "completude": tabela_completude(df),
+    }
+    tabelas["unidades"]["arquivo"] = [origem.get((a, u), "") for a, u in
+                                      zip(tabelas["unidades"]["ano"], tabelas["unidades"]["unidade"])]
+    if arquivo_nige:
+        tabelas["desistencias"] = ler_desistencias(arquivo_nige)
+    return tabelas
 
 
 if __name__ == "__main__":
